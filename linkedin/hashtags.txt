@@ -1,0 +1,50 @@
+## Primary Hashtags (High Engagement)
+#DataScience
+#Python
+#DataAnalysis
+#DataVisualization
+#MachineLearning
+
+## Project-Specific
+#UnemploymentAnalysis
+#COVID19
+#EconomicAnalysis
+#TimeSeries
+#EDA
+#PolicyAnalysis
+#IndiaEconomy
+
+## Technical Tags
+#pandas
+#matplotlib
+#seaborn
+#scipy
+#JupyterNotebook
+#DataEngineering
+#FeatureEngineering
+
+## Career/Portfolio
+#Portfolio
+#OpenSource
+#DataDrivenInsights
+#GitHub
+
+## Community
+#100DaysOfCode
+#BuildInPublic
+#TechCommunity
+#DataDriven
+#PublicData
+
+---
+
+## Recommended Combinations
+
+### For maximum reach:
+#DataScience #Python #DataAnalysis #COVID19 #Portfolio
+
+### For technical audience:
+#pandas #matplotlib #EDA #TimeSeries #Python
+
+### For policy/economics audience:
+#UnemploymentAnalysis #EconomicAnalysis #IndiaEconomy #COVID19 #DataDriven

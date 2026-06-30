@@ -1,0 +1,25 @@
+{
+  "national_avg_unemp": 15.096,
+  "top5_high_unemployment": {
+    "Arunachal Pradesh": 22.2639,
+    "Jammu & Kashmir": 22.0406,
+    "Kerala": 21.824,
+    "Lakshadweep": 21.7451,
+    "Haryana": 21.05
+  },
+  "top5_low_unemployment": {
+    "Karnataka": 8.7318,
+    "Delhi": 9.4001,
+    "Chandigarh": 9.4315,
+    "Gujarat": 9.8056,
+    "Sikkim": 10.0308
+  },
+  "covid_impact_summary": 69.14,
+  "key_recommendations": [
+    "Target high-unemployment states for employment programs",
+    "Strengthen rural employment schemes post-COVID",
+    "Invest in skill development for manufacturing sector recovery",
+    "Implement region-specific economic stimulus packages",
+    "Improve labour participation rate in low-engagement states"
+  ]
+}

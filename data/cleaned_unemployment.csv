@@ -1,0 +1,2593 @@
+Region,Date,Frequency,Estimated Unemployment Rate (%),Estimated Employed,Estimated Labour Participation Rate (%),Area
+Andhra Pradesh,2019-01-01,Monthly,6.76,29563547,48.2,Rural
+Andhra Pradesh,2019-01-01,Monthly,11.01,3669995,49.86,Urban
+Arunachal Pradesh,2019-01-01,Monthly,15.97,15091261,50.6,Rural
+Arunachal Pradesh,2019-01-01,Monthly,18.33,23335235,40.55,Urban
+Assam,2019-01-01,Monthly,12.84,45528071,52.11,Rural
+Assam,2019-01-01,Monthly,16.39,23373627,36.36,Urban
+Bihar,2019-01-01,Monthly,9.57,25584529,51.19,Rural
+Bihar,2019-01-01,Monthly,13.11,38049111,45.7,Urban
+Chhattisgarh,2019-01-01,Monthly,4.46,2285160,43.89,Rural
+Chhattisgarh,2019-01-01,Monthly,6.77,39727468,37.24,Urban
+Goa,2019-01-01,Monthly,4.65,45054178,58.71,Rural
+Goa,2019-01-01,Monthly,8.89,20009001,45.75,Urban
+Gujarat,2019-01-01,Monthly,1.61,5545583,46.12,Rural
+Gujarat,2019-01-01,Monthly,7.69,42542436,56.89,Urban
+Haryana,2019-01-01,Monthly,14.79,15881728,46.49,Rural
+Haryana,2019-01-01,Monthly,18.36,13722094,56.4,Urban
+Himachal Pradesh,2019-01-01,Monthly,10.7,23944510,42.68,Rural
+Himachal Pradesh,2019-01-01,Monthly,15.65,40443226,50.68,Urban
+Jharkhand,2019-01-01,Monthly,11.59,1769598,61.87,Rural
+Jharkhand,2019-01-01,Monthly,15.86,29433648,44.43,Urban
+Karnataka,2019-01-01,Monthly,3.01,46816038,47.31,Rural
+Karnataka,2019-01-01,Monthly,6.3,24841962,41.09,Urban
+Kerala,2019-01-01,Monthly,15.69,32288562,39.84,Rural
+Kerala,2019-01-01,Monthly,20.07,34598017,53.73,Urban
+Madhya Pradesh,2019-01-01,Monthly,13.17,15643995,59.11,Rural
+Madhya Pradesh,2019-01-01,Monthly,17.4,45066131,61.78,Urban
+Maharashtra,2019-01-01,Monthly,6.07,24477595,45.69,Rural
+Maharashtra,2019-01-01,Monthly,9.11,3484413,38.3,Urban
+Manipur,2019-01-01,Monthly,4.23,24685747,45.58,Rural
+Manipur,2019-01-01,Monthly,7.37,34957122,35.21,Urban
+Meghalaya,2019-01-01,Monthly,2.44,15421668,55.77,Rural
+Meghalaya,2019-01-01,Monthly,8.84,17266473,45.13,Urban
+Mizoram,2019-01-01,Monthly,6.13,14596255,51.74,Rural
+Mizoram,2019-01-01,Monthly,10.58,19273392,36.95,Urban
+Nagaland,2019-01-01,Monthly,8.67,38814054,49.92,Rural
+Nagaland,2019-01-01,Monthly,12.69,18194096,39.44,Urban
+Odisha,2019-01-01,Monthly,8.0,8734102,43.36,Rural
+Odisha,2019-01-01,Monthly,12.32,9658144,54.03,Urban
+Punjab,2019-01-01,Monthly,6.35,45165849,64.57,Rural
+Punjab,2019-01-01,Monthly,11.66,33986527,52.78,Urban
+Rajasthan,2019-01-01,Monthly,10.39,34436048,56.85,Rural
+Rajasthan,2019-01-01,Monthly,14.01,37112663,49.11,Urban
+Sikkim,2019-01-01,Monthly,3.92,17887294,37.71,Rural
+Sikkim,2019-01-01,Monthly,8.13,31827104,39.52,Urban
+Tamil Nadu,2019-01-01,Monthly,7.64,25435642,41.61,Rural
+Tamil Nadu,2019-01-01,Monthly,10.15,35465113,50.36,Urban
+Telangana,2019-01-01,Monthly,7.65,11700595,63.22,Rural
+Telangana,2019-01-01,Monthly,10.15,30837223,46.6,Urban
+Tripura,2019-01-01,Monthly,7.76,13105878,51.24,Rural
+Tripura,2019-01-01,Monthly,12.13,36581225,42.74,Urban
+Uttar Pradesh,2019-01-01,Monthly,13.83,36759096,50.5,Rural
+Uttar Pradesh,2019-01-01,Monthly,17.41,47510960,42.26,Urban
+Uttarakhand,2019-01-01,Monthly,5.0,47835720,43.37,Rural
+Uttarakhand,2019-01-01,Monthly,9.42,31948143,60.4,Urban
+West Bengal,2019-01-01,Monthly,8.97,7041495,60.53,Rural
+West Bengal,2019-01-01,Monthly,14.05,24101383,58.56,Urban
+Andaman & Nicobar Island,2019-01-01,Monthly,10.98,34163773,63.2,Rural
+Andaman & Nicobar Island,2019-01-01,Monthly,15.72,22104792,35.15,Urban
+Chandigarh,2019-01-01,Monthly,2.79,19877237,48.45,Rural
+Chandigarh,2019-01-01,Monthly,5.68,44303868,41.73,Urban
+Dadra and Nagar Haveli,2019-01-01,Monthly,9.73,30840175,57.39,Rural
+Dadra and Nagar Haveli,2019-01-01,Monthly,15.14,39688639,57.33,Urban
+Daman & Diu,2019-01-01,Monthly,3.62,49491183,37.81,Rural
+Daman & Diu,2019-01-01,Monthly,9.27,36823474,54.09,Urban
+Delhi,2019-01-01,Monthly,3.34,44563237,46.79,Rural
+Delhi,2019-01-01,Monthly,5.71,7105525,62.18,Urban
+Jammu & Kashmir,2019-01-01,Monthly,13.74,20234400,52.31,Rural
+Jammu & Kashmir,2019-01-01,Monthly,18.61,35972607,60.93,Urban
+Lakshadweep,2019-01-01,Monthly,15.52,41820227,35.73,Rural
+Lakshadweep,2019-01-01,Monthly,18.26,21818992,36.31,Urban
+Puducherry,2019-01-01,Monthly,13.31,37998516,61.5,Rural
+Puducherry,2019-01-01,Monthly,17.47,28674903,44.92,Urban
+Andhra Pradesh,2019-02-01,Monthly,9.69,40769056,37.26,Rural
+Andhra Pradesh,2019-02-01,Monthly,13.23,38890300,46.55,Urban
+Arunachal Pradesh,2019-02-01,Monthly,15.7,43632984,46.84,Rural
+Arunachal Pradesh,2019-02-01,Monthly,20.75,2989173,55.88,Urban
+Assam,2019-02-01,Monthly,12.29,25190239,55.13,Rural
+Assam,2019-02-01,Monthly,17.12,18882750,50.55,Urban
+Bihar,2019-02-01,Monthly,11.42,41869792,39.1,Rural
+Bihar,2019-02-01,Monthly,15.58,25850677,45.78,Urban
+Chhattisgarh,2019-02-01,Monthly,5.66,27658609,61.01,Rural
+Chhattisgarh,2019-02-01,Monthly,8.45,31024204,37.45,Urban
+Goa,2019-02-01,Monthly,4.49,43392022,35.83,Rural
+Goa,2019-02-01,Monthly,8.83,4177825,37.82,Urban
+Gujarat,2019-02-01,Monthly,3.17,49939582,64.46,Rural
+Gujarat,2019-02-01,Monthly,7.63,47422165,52.72,Urban
+Haryana,2019-02-01,Monthly,14.5,9849851,44.8,Rural
+Haryana,2019-02-01,Monthly,19.75,19762804,43.15,Urban
+Himachal Pradesh,2019-02-01,Monthly,11.13,21644716,40.83,Rural
+Himachal Pradesh,2019-02-01,Monthly,15.58,22921117,51.22,Urban
+Jharkhand,2019-02-01,Monthly,13.75,31503180,64.09,Rural
+Jharkhand,2019-02-01,Monthly,17.33,45910237,36.23,Urban
+Karnataka,2019-02-01,Monthly,1.99,42522233,37.35,Rural
+Karnataka,2019-02-01,Monthly,5.45,42771748,40.53,Urban
+Kerala,2019-02-01,Monthly,16.22,5294539,47.27,Rural
+Kerala,2019-02-01,Monthly,19.69,7095929,62.46,Urban
+Madhya Pradesh,2019-02-01,Monthly,13.17,1529525,56.44,Rural
+Madhya Pradesh,2019-02-01,Monthly,18.13,17953831,63.04,Urban
+Maharashtra,2019-02-01,Monthly,5.94,4699391,51.63,Rural
+Maharashtra,2019-02-01,Monthly,11.52,11074901,56.9,Urban
+Manipur,2019-02-01,Monthly,5.36,11292658,57.74,Rural
+Manipur,2019-02-01,Monthly,8.82,29766157,37.75,Urban
+Meghalaya,2019-02-01,Monthly,5.09,47216125,56.11,Rural
+Meghalaya,2019-02-01,Monthly,8.83,24295179,35.51,Urban
+Mizoram,2019-02-01,Monthly,7.57,11970723,40.2,Rural
+Mizoram,2019-02-01,Monthly,11.49,40293284,46.96,Urban
+Nagaland,2019-02-01,Monthly,11.33,47787763,46.24,Rural
+Nagaland,2019-02-01,Monthly,15.16,4693305,63.0,Urban
+Odisha,2019-02-01,Monthly,11.35,29709379,53.48,Rural
+Odisha,2019-02-01,Monthly,12.86,28451727,54.27,Urban
+Punjab,2019-02-01,Monthly,6.88,12726298,59.03,Rural
+Punjab,2019-02-01,Monthly,10.52,23734731,46.65,Urban
+Rajasthan,2019-02-01,Monthly,10.82,35958762,63.24,Rural
+Rajasthan,2019-02-01,Monthly,17.0,48685442,59.61,Urban
+Sikkim,2019-02-01,Monthly,3.79,36803420,37.08,Rural
+Sikkim,2019-02-01,Monthly,9.18,31185054,46.32,Urban
+Tamil Nadu,2019-02-01,Monthly,6.93,37203222,37.14,Rural
+Tamil Nadu,2019-02-01,Monthly,10.5,28812615,46.56,Urban
+Telangana,2019-02-01,Monthly,6.98,46932658,43.46,Rural
+Telangana,2019-02-01,Monthly,12.9,38752003,55.79,Urban
+Tripura,2019-02-01,Monthly,9.56,35086263,57.05,Rural
+Tripura,2019-02-01,Monthly,12.99,29372244,64.03,Urban
+Uttar Pradesh,2019-02-01,Monthly,11.97,26856919,59.21,Rural
+Uttar Pradesh,2019-02-01,Monthly,18.85,27328752,56.95,Urban
+Uttarakhand,2019-02-01,Monthly,5.25,11389599,45.22,Rural
+Uttarakhand,2019-02-01,Monthly,9.11,39149309,51.86,Urban
+West Bengal,2019-02-01,Monthly,10.56,24767318,57.64,Rural
+West Bengal,2019-02-01,Monthly,13.06,41260456,46.33,Urban
+Andaman & Nicobar Island,2019-02-01,Monthly,10.78,33425301,43.93,Rural
+Andaman & Nicobar Island,2019-02-01,Monthly,17.65,27778642,46.68,Urban
+Chandigarh,2019-02-01,Monthly,3.18,22023454,63.52,Rural
+Chandigarh,2019-02-01,Monthly,6.91,47977874,49.79,Urban
+Dadra and Nagar Haveli,2019-02-01,Monthly,12.15,42244116,57.57,Rural
+Dadra and Nagar Haveli,2019-02-01,Monthly,16.97,45362902,58.44,Urban
+Daman & Diu,2019-02-01,Monthly,6.59,11164811,55.64,Rural
+Daman & Diu,2019-02-01,Monthly,9.46,38962681,53.55,Urban
+Delhi,2019-02-01,Monthly,3.31,41201137,61.76,Rural
+Delhi,2019-02-01,Monthly,7.82,26683137,37.44,Urban
+Jammu & Kashmir,2019-02-01,Monthly,14.88,2286643,42.1,Rural
+Jammu & Kashmir,2019-02-01,Monthly,18.91,7200646,64.58,Urban
+Lakshadweep,2019-02-01,Monthly,15.74,24088542,49.45,Rural
+Lakshadweep,2019-02-01,Monthly,21.36,13831595,51.75,Urban
+Puducherry,2019-02-01,Monthly,14.75,8827494,48.03,Rural
+Puducherry,2019-02-01,Monthly,17.94,16814828,35.34,Urban
+Andhra Pradesh,2019-03-01,Monthly,8.0,41557019,58.02,Rural
+Andhra Pradesh,2019-03-01,Monthly,12.5,45196734,54.48,Urban
+Arunachal Pradesh,2019-03-01,Monthly,17.02,39858941,47.01,Rural
+Arunachal Pradesh,2019-03-01,Monthly,21.84,39503931,43.57,Urban
+Assam,2019-03-01,Monthly,13.27,44368581,59.06,Rural
+Assam,2019-03-01,Monthly,17.91,40301804,64.1,Urban
+Bihar,2019-03-01,Monthly,11.86,49518372,42.59,Rural
+Bihar,2019-03-01,Monthly,15.69,34978002,64.08,Urban
+Chhattisgarh,2019-03-01,Monthly,7.3,36427853,43.83,Rural
+Chhattisgarh,2019-03-01,Monthly,9.81,11986868,55.91,Urban
+Goa,2019-03-01,Monthly,6.63,39673354,43.43,Rural
+Goa,2019-03-01,Monthly,8.92,48196943,61.71,Urban
+Gujarat,2019-03-01,Monthly,5.86,3667867,54.41,Rural
+Gujarat,2019-03-01,Monthly,7.47,42241273,41.88,Urban
+Haryana,2019-03-01,Monthly,14.79,43734307,64.59,Rural
+Haryana,2019-03-01,Monthly,18.36,46791733,35.97,Urban
+Himachal Pradesh,2019-03-01,Monthly,11.2,39791628,55.54,Rural
+Himachal Pradesh,2019-03-01,Monthly,14.43,28345820,39.0,Urban
+Jharkhand,2019-03-01,Monthly,14.56,20857417,62.98,Rural
+Jharkhand,2019-03-01,Monthly,15.83,29728561,51.55,Urban
+Karnataka,2019-03-01,Monthly,3.34,13460255,64.56,Rural
+Karnataka,2019-03-01,Monthly,6.65,8468810,52.82,Urban
+Kerala,2019-03-01,Monthly,17.15,29267184,60.15,Rural
+Kerala,2019-03-01,Monthly,20.81,24930984,47.44,Urban
+Madhya Pradesh,2019-03-01,Monthly,14.87,23966789,55.75,Rural
+Madhya Pradesh,2019-03-01,Monthly,18.91,14298372,64.99,Urban
+Maharashtra,2019-03-01,Monthly,6.28,15441444,56.78,Rural
+Maharashtra,2019-03-01,Monthly,10.31,31413513,60.49,Urban
+Manipur,2019-03-01,Monthly,5.59,18864557,42.54,Rural
+Manipur,2019-03-01,Monthly,8.57,40113388,53.19,Urban
+Meghalaya,2019-03-01,Monthly,6.44,38594911,36.41,Rural
+Meghalaya,2019-03-01,Monthly,8.97,14088862,38.41,Urban
+Mizoram,2019-03-01,Monthly,7.75,29747893,59.94,Rural
+Mizoram,2019-03-01,Monthly,13.2,47824753,60.57,Urban
+Nagaland,2019-03-01,Monthly,12.29,8102173,58.75,Rural
+Nagaland,2019-03-01,Monthly,16.05,39720111,49.4,Urban
+Odisha,2019-03-01,Monthly,10.46,5100673,59.15,Rural
+Odisha,2019-03-01,Monthly,13.03,49840101,53.52,Urban
+Punjab,2019-03-01,Monthly,7.42,7953757,51.64,Rural
+Punjab,2019-03-01,Monthly,11.57,33843745,45.45,Urban
+Rajasthan,2019-03-01,Monthly,13.07,26416699,43.94,Rural
+Rajasthan,2019-03-01,Monthly,15.92,35262121,60.87,Urban
+Sikkim,2019-03-01,Monthly,5.24,36409403,36.99,Rural
+Sikkim,2019-03-01,Monthly,9.89,49458273,53.62,Urban
+Tamil Nadu,2019-03-01,Monthly,6.47,7549546,42.2,Rural
+Tamil Nadu,2019-03-01,Monthly,10.91,26827438,38.87,Urban
+Telangana,2019-03-01,Monthly,8.72,43971495,55.9,Rural
+Telangana,2019-03-01,Monthly,11.68,24240984,61.9,Urban
+Tripura,2019-03-01,Monthly,11.33,2910705,53.06,Rural
+Tripura,2019-03-01,Monthly,13.43,22900338,36.23,Urban
+Uttar Pradesh,2019-03-01,Monthly,13.87,23056764,35.95,Rural
+Uttar Pradesh,2019-03-01,Monthly,17.66,8904069,38.62,Urban
+Uttarakhand,2019-03-01,Monthly,4.95,22023265,38.86,Rural
+Uttarakhand,2019-03-01,Monthly,9.94,9480473,55.71,Urban
+West Bengal,2019-03-01,Monthly,9.94,4125354,62.63,Rural
+West Bengal,2019-03-01,Monthly,14.67,12145552,43.31,Urban
+Andaman & Nicobar Island,2019-03-01,Monthly,12.08,9083123,41.28,Rural
+Andaman & Nicobar Island,2019-03-01,Monthly,16.2,48661694,62.72,Urban
+Chandigarh,2019-03-01,Monthly,4.56,1067661,48.88,Rural
+Chandigarh,2019-03-01,Monthly,7.33,24335437,39.43,Urban
+Dadra and Nagar Haveli,2019-03-01,Monthly,12.12,3966422,50.35,Rural
+Dadra and Nagar Haveli,2019-03-01,Monthly,15.18,4708654,35.91,Urban
+Daman & Diu,2019-03-01,Monthly,5.4,29084082,42.27,Rural
+Daman & Diu,2019-03-01,Monthly,10.41,16540184,57.12,Urban
+Delhi,2019-03-01,Monthly,4.42,36747046,37.68,Rural
+Delhi,2019-03-01,Monthly,7.18,18547389,38.59,Urban
+Jammu & Kashmir,2019-03-01,Monthly,16.76,32041091,45.65,Rural
+Jammu & Kashmir,2019-03-01,Monthly,21.31,36209448,49.95,Urban
+Lakshadweep,2019-03-01,Monthly,16.88,38435425,51.73,Rural
+Lakshadweep,2019-03-01,Monthly,20.13,37122535,47.95,Urban
+Puducherry,2019-03-01,Monthly,14.31,16922693,61.99,Rural
+Puducherry,2019-03-01,Monthly,18.08,36555041,42.33,Urban
+Andhra Pradesh,2019-04-01,Monthly,7.08,13248352,35.23,Rural
+Andhra Pradesh,2019-04-01,Monthly,12.73,29272916,39.59,Urban
+Arunachal Pradesh,2019-04-01,Monthly,16.29,42930173,43.55,Rural
+Arunachal Pradesh,2019-04-01,Monthly,20.42,7436446,36.67,Urban
+Assam,2019-04-01,Monthly,14.39,23763342,59.51,Rural
+Assam,2019-04-01,Monthly,17.86,34942384,49.72,Urban
+Bihar,2019-04-01,Monthly,12.53,43468174,51.05,Rural
+Bihar,2019-04-01,Monthly,16.33,34799193,43.4,Urban
+Chhattisgarh,2019-04-01,Monthly,5.15,49014453,56.33,Rural
+Chhattisgarh,2019-04-01,Monthly,10.14,33686304,57.09,Urban
+Goa,2019-04-01,Monthly,7.16,10253517,43.66,Rural
+Goa,2019-04-01,Monthly,9.9,14371172,50.18,Urban
+Gujarat,2019-04-01,Monthly,4.15,1571650,36.55,Rural
+Gujarat,2019-04-01,Monthly,8.69,37418225,48.63,Urban
+Haryana,2019-04-01,Monthly,17.22,43321932,55.54,Rural
+Haryana,2019-04-01,Monthly,21.21,42846355,42.64,Urban
+Himachal Pradesh,2019-04-01,Monthly,12.8,9112074,49.19,Rural
+Himachal Pradesh,2019-04-01,Monthly,16.53,25012790,58.83,Urban
+Jharkhand,2019-04-01,Monthly,12.97,48515508,56.93,Rural
+Jharkhand,2019-04-01,Monthly,18.62,4609736,41.15,Urban
+Karnataka,2019-04-01,Monthly,4.32,13225855,52.23,Rural
+Karnataka,2019-04-01,Monthly,7.64,2135964,39.19,Urban
+Kerala,2019-04-01,Monthly,16.6,32808285,59.75,Rural
+Kerala,2019-04-01,Monthly,21.55,9910852,42.07,Urban
+Madhya Pradesh,2019-04-01,Monthly,15.75,16876696,61.32,Rural
+Madhya Pradesh,2019-04-01,Monthly,19.35,8817304,55.49,Urban
+Maharashtra,2019-04-01,Monthly,7.89,39837023,48.88,Rural
+Maharashtra,2019-04-01,Monthly,10.15,20339685,51.19,Urban
+Manipur,2019-04-01,Monthly,7.64,39438112,46.74,Rural
+Manipur,2019-04-01,Monthly,8.78,3609089,51.31,Urban
+Meghalaya,2019-04-01,Monthly,6.26,33311218,47.95,Rural
+Meghalaya,2019-04-01,Monthly,10.68,21146754,53.83,Urban
+Mizoram,2019-04-01,Monthly,7.06,16586926,53.6,Rural
+Mizoram,2019-04-01,Monthly,11.44,10496563,57.24,Urban
+Nagaland,2019-04-01,Monthly,11.51,42108406,39.29,Rural
+Nagaland,2019-04-01,Monthly,15.65,7097091,52.1,Urban
+Odisha,2019-04-01,Monthly,9.93,40367797,59.64,Rural
+Odisha,2019-04-01,Monthly,13.81,6397662,46.36,Urban
+Punjab,2019-04-01,Monthly,9.38,10828366,58.92,Rural
+Punjab,2019-04-01,Monthly,10.83,40910660,49.59,Urban
+Rajasthan,2019-04-01,Monthly,13.2,3244702,52.95,Rural
+Rajasthan,2019-04-01,Monthly,15.69,13920739,51.28,Urban
+Sikkim,2019-04-01,Monthly,4.83,42758730,63.77,Rural
+Sikkim,2019-04-01,Monthly,8.46,23620709,41.82,Urban
+Tamil Nadu,2019-04-01,Monthly,6.25,24945578,39.6,Rural
+Tamil Nadu,2019-04-01,Monthly,11.11,35809996,39.17,Urban
+Telangana,2019-04-01,Monthly,8.41,32549031,61.16,Rural
+Telangana,2019-04-01,Monthly,12.28,44994571,38.07,Urban
+Tripura,2019-04-01,Monthly,9.4,28580296,47.72,Rural
+Tripura,2019-04-01,Monthly,14.93,9887324,38.13,Urban
+Uttar Pradesh,2019-04-01,Monthly,14.23,40816537,60.17,Rural
+Uttar Pradesh,2019-04-01,Monthly,18.12,41225750,62.63,Urban
+Uttarakhand,2019-04-01,Monthly,6.34,36981972,46.38,Rural
+Uttarakhand,2019-04-01,Monthly,11.17,43411316,45.06,Urban
+West Bengal,2019-04-01,Monthly,9.89,27395160,60.91,Rural
+West Bengal,2019-04-01,Monthly,13.38,5661029,45.39,Urban
+Andaman & Nicobar Island,2019-04-01,Monthly,12.81,39410879,41.74,Rural
+Andaman & Nicobar Island,2019-04-01,Monthly,15.14,28915002,39.23,Urban
+Chandigarh,2019-04-01,Monthly,4.14,12292148,62.45,Rural
+Chandigarh,2019-04-01,Monthly,7.09,13966064,58.41,Urban
+Dadra and Nagar Haveli,2019-04-01,Monthly,11.28,42041777,54.91,Rural
+Dadra and Nagar Haveli,2019-04-01,Monthly,15.43,27461126,64.27,Urban
+Daman & Diu,2019-04-01,Monthly,7.71,6398869,37.56,Rural
+Daman & Diu,2019-04-01,Monthly,8.58,10427504,43.99,Urban
+Delhi,2019-04-01,Monthly,3.71,22105074,41.3,Rural
+Delhi,2019-04-01,Monthly,7.12,32908562,45.48,Urban
+Jammu & Kashmir,2019-04-01,Monthly,18.59,12707868,49.16,Rural
+Jammu & Kashmir,2019-04-01,Monthly,20.33,11055079,52.62,Urban
+Lakshadweep,2019-04-01,Monthly,17.85,38646529,51.03,Rural
+Lakshadweep,2019-04-01,Monthly,20.22,44542641,49.91,Urban
+Puducherry,2019-04-01,Monthly,14.53,27791175,60.85,Rural
+Puducherry,2019-04-01,Monthly,19.01,38003110,57.6,Urban
+Andhra Pradesh,2019-05-01,Monthly,8.95,48044769,47.26,Rural
+Andhra Pradesh,2019-05-01,Monthly,12.31,42924694,64.37,Urban
+Arunachal Pradesh,2019-05-01,Monthly,17.59,17701250,41.93,Rural
+Arunachal Pradesh,2019-05-01,Monthly,18.87,1076218,50.17,Urban
+Assam,2019-05-01,Monthly,12.18,30822180,40.36,Rural
+Assam,2019-05-01,Monthly,18.36,43290779,42.15,Urban
+Bihar,2019-05-01,Monthly,11.49,16105101,53.1,Rural
+Bihar,2019-05-01,Monthly,15.38,43842925,59.91,Urban
+Chhattisgarh,2019-05-01,Monthly,6.8,8985620,47.19,Rural
+Chhattisgarh,2019-05-01,Monthly,8.68,25527791,37.61,Urban
+Goa,2019-05-01,Monthly,6.57,19803796,35.8,Rural
+Goa,2019-05-01,Monthly,10.1,42061756,61.29,Urban
+Gujarat,2019-05-01,Monthly,5.21,19786176,59.52,Rural
+Gujarat,2019-05-01,Monthly,8.88,34246730,42.78,Urban
+Haryana,2019-05-01,Monthly,16.48,11473867,59.92,Rural
+Haryana,2019-05-01,Monthly,18.02,7193956,47.28,Urban
+Himachal Pradesh,2019-05-01,Monthly,10.05,4266402,63.45,Rural
+Himachal Pradesh,2019-05-01,Monthly,17.07,21886096,61.05,Urban
+Jharkhand,2019-05-01,Monthly,13.99,13800127,40.46,Rural
+Jharkhand,2019-05-01,Monthly,17.19,2732465,35.67,Urban
+Karnataka,2019-05-01,Monthly,3.83,37413676,47.08,Rural
+Karnataka,2019-05-01,Monthly,6.22,20023125,60.05,Urban
+Kerala,2019-05-01,Monthly,16.89,16985249,43.17,Rural
+Kerala,2019-05-01,Monthly,21.16,12878474,59.68,Urban
+Madhya Pradesh,2019-05-01,Monthly,16.03,37207525,37.02,Rural
+Madhya Pradesh,2019-05-01,Monthly,19.05,47365848,49.92,Urban
+Maharashtra,2019-05-01,Monthly,5.82,41345400,42.99,Rural
+Maharashtra,2019-05-01,Monthly,10.52,16732903,42.52,Urban
+Manipur,2019-05-01,Monthly,5.77,47361481,62.43,Rural
+Manipur,2019-05-01,Monthly,11.68,35954715,58.13,Urban
+Meghalaya,2019-05-01,Monthly,4.38,24631669,57.14,Rural
+Meghalaya,2019-05-01,Monthly,9.08,21073266,37.71,Urban
+Mizoram,2019-05-01,Monthly,7.38,40787171,56.57,Rural
+Mizoram,2019-05-01,Monthly,12.52,2059622,53.31,Urban
+Nagaland,2019-05-01,Monthly,10.54,5131479,63.1,Rural
+Nagaland,2019-05-01,Monthly,15.09,19409209,35.94,Urban
+Odisha,2019-05-01,Monthly,9.83,20545578,60.39,Rural
+Odisha,2019-05-01,Monthly,12.13,10068026,52.91,Urban
+Punjab,2019-05-01,Monthly,8.3,3721864,37.25,Rural
+Punjab,2019-05-01,Monthly,10.81,41539152,47.38,Urban
+Rajasthan,2019-05-01,Monthly,12.48,29160024,42.39,Rural
+Rajasthan,2019-05-01,Monthly,17.15,29356738,37.33,Urban
+Sikkim,2019-05-01,Monthly,6.04,39542128,39.1,Rural
+Sikkim,2019-05-01,Monthly,8.78,14143608,48.38,Urban
+Tamil Nadu,2019-05-01,Monthly,7.53,37045138,56.97,Rural
+Tamil Nadu,2019-05-01,Monthly,10.32,42601684,57.77,Urban
+Telangana,2019-05-01,Monthly,9.1,22689432,54.4,Rural
+Telangana,2019-05-01,Monthly,13.52,25374842,64.63,Urban
+Tripura,2019-05-01,Monthly,10.03,38367702,51.67,Rural
+Tripura,2019-05-01,Monthly,13.85,20156053,62.46,Urban
+Uttar Pradesh,2019-05-01,Monthly,14.65,10913841,47.65,Rural
+Uttar Pradesh,2019-05-01,Monthly,18.12,24468625,57.35,Urban
+Uttarakhand,2019-05-01,Monthly,6.04,30246906,59.87,Rural
+Uttarakhand,2019-05-01,Monthly,9.56,25728848,54.51,Urban
+West Bengal,2019-05-01,Monthly,11.22,43942594,55.89,Rural
+West Bengal,2019-05-01,Monthly,12.89,16170521,56.74,Urban
+Andaman & Nicobar Island,2019-05-01,Monthly,11.44,36396080,51.15,Rural
+Andaman & Nicobar Island,2019-05-01,Monthly,15.24,24215061,44.56,Urban
+Chandigarh,2019-05-01,Monthly,4.64,28866537,61.3,Rural
+Chandigarh,2019-05-01,Monthly,8.18,49344513,35.73,Urban
+Dadra and Nagar Haveli,2019-05-01,Monthly,11.87,7733215,62.98,Rural
+Dadra and Nagar Haveli,2019-05-01,Monthly,16.66,33339834,64.94,Urban
+Daman & Diu,2019-05-01,Monthly,6.66,49558556,36.13,Rural
+Daman & Diu,2019-05-01,Monthly,9.14,48379179,53.83,Urban
+Delhi,2019-05-01,Monthly,3.85,30610323,57.13,Rural
+Delhi,2019-05-01,Monthly,9.37,19907101,35.1,Urban
+Jammu & Kashmir,2019-05-01,Monthly,15.09,39963185,43.89,Rural
+Jammu & Kashmir,2019-05-01,Monthly,20.34,48173924,36.26,Urban
+Lakshadweep,2019-05-01,Monthly,15.27,34381719,38.73,Rural
+Lakshadweep,2019-05-01,Monthly,19.85,15133434,63.5,Urban
+Puducherry,2019-05-01,Monthly,15.4,32061293,53.02,Rural
+Puducherry,2019-05-01,Monthly,18.45,18336140,64.68,Urban
+Andhra Pradesh,2019-06-01,Monthly,7.92,48052359,63.28,Rural
+Andhra Pradesh,2019-06-01,Monthly,12.04,39747710,41.92,Urban
+Arunachal Pradesh,2019-06-01,Monthly,15.96,24544744,40.59,Rural
+Arunachal Pradesh,2019-06-01,Monthly,19.66,28381509,59.02,Urban
+Assam,2019-06-01,Monthly,12.0,12318792,62.83,Rural
+Assam,2019-06-01,Monthly,17.46,46238137,50.75,Urban
+Bihar,2019-06-01,Monthly,11.22,30254481,55.88,Rural
+Bihar,2019-06-01,Monthly,13.76,30253634,59.47,Urban
+Chhattisgarh,2019-06-01,Monthly,4.37,25586222,36.05,Rural
+Chhattisgarh,2019-06-01,Monthly,8.37,19453059,52.4,Urban
+Goa,2019-06-01,Monthly,4.44,11851224,60.57,Rural
+Goa,2019-06-01,Monthly,8.62,18920169,59.29,Urban
+Gujarat,2019-06-01,Monthly,4.09,39060986,43.44,Rural
+Gujarat,2019-06-01,Monthly,9.17,12377787,46.18,Urban
+Haryana,2019-06-01,Monthly,15.58,6809041,37.43,Rural
+Haryana,2019-06-01,Monthly,18.12,7155579,38.28,Urban
+Himachal Pradesh,2019-06-01,Monthly,11.89,38877058,45.43,Rural
+Himachal Pradesh,2019-06-01,Monthly,15.19,27376033,51.31,Urban
+Jharkhand,2019-06-01,Monthly,12.99,25203479,58.92,Rural
+Jharkhand,2019-06-01,Monthly,17.17,10456807,42.36,Urban
+Karnataka,2019-06-01,Monthly,2.83,26271052,60.11,Rural
+Karnataka,2019-06-01,Monthly,6.82,43827096,62.9,Urban
+Kerala,2019-06-01,Monthly,16.58,8393979,39.76,Rural
+Kerala,2019-06-01,Monthly,19.83,26214698,63.84,Urban
+Madhya Pradesh,2019-06-01,Monthly,15.24,23098345,38.87,Rural
+Madhya Pradesh,2019-06-01,Monthly,18.33,31038378,41.86,Urban
+Maharashtra,2019-06-01,Monthly,6.98,38316107,35.19,Rural
+Maharashtra,2019-06-01,Monthly,10.0,25859871,37.52,Urban
+Manipur,2019-06-01,Monthly,5.82,28783527,42.79,Rural
+Manipur,2019-06-01,Monthly,7.78,39679227,35.27,Urban
+Meghalaya,2019-06-01,Monthly,5.14,9989138,57.83,Rural
+Meghalaya,2019-06-01,Monthly,9.47,44020873,47.97,Urban
+Mizoram,2019-06-01,Monthly,6.73,33737614,62.96,Rural
+Mizoram,2019-06-01,Monthly,11.9,38622748,58.66,Urban
+Nagaland,2019-06-01,Monthly,10.51,43081603,44.03,Rural
+Nagaland,2019-06-01,Monthly,13.6,22677072,58.13,Urban
+Odisha,2019-06-01,Monthly,8.61,48439893,53.63,Rural
+Odisha,2019-06-01,Monthly,14.27,38214417,61.15,Urban
+Punjab,2019-06-01,Monthly,6.38,36490172,46.51,Rural
+Punjab,2019-06-01,Monthly,11.13,14426716,35.66,Urban
+Rajasthan,2019-06-01,Monthly,11.21,21540338,42.58,Rural
+Rajasthan,2019-06-01,Monthly,13.69,5421590,48.38,Urban
+Sikkim,2019-06-01,Monthly,3.54,32670310,50.81,Rural
+Sikkim,2019-06-01,Monthly,6.94,27552476,43.95,Urban
+Tamil Nadu,2019-06-01,Monthly,7.21,49548947,54.64,Rural
+Tamil Nadu,2019-06-01,Monthly,11.3,33790042,61.04,Urban
+Telangana,2019-06-01,Monthly,8.22,49943187,46.93,Rural
+Telangana,2019-06-01,Monthly,12.07,37894648,48.27,Urban
+Tripura,2019-06-01,Monthly,8.24,25363941,41.9,Rural
+Tripura,2019-06-01,Monthly,12.2,43862524,41.01,Urban
+Uttar Pradesh,2019-06-01,Monthly,14.06,2074961,60.93,Rural
+Uttar Pradesh,2019-06-01,Monthly,18.29,20155151,51.3,Urban
+Uttarakhand,2019-06-01,Monthly,5.21,48123764,39.61,Rural
+Uttarakhand,2019-06-01,Monthly,9.16,3442266,60.34,Urban
+West Bengal,2019-06-01,Monthly,10.46,27821567,43.83,Rural
+West Bengal,2019-06-01,Monthly,15.01,24991831,62.63,Urban
+Andaman & Nicobar Island,2019-06-01,Monthly,12.04,6290717,38.52,Rural
+Andaman & Nicobar Island,2019-06-01,Monthly,15.44,1797968,53.22,Urban
+Chandigarh,2019-06-01,Monthly,3.69,30163439,49.75,Rural
+Chandigarh,2019-06-01,Monthly,6.14,8339838,54.55,Urban
+Dadra and Nagar Haveli,2019-06-01,Monthly,11.97,49841287,44.31,Rural
+Dadra and Nagar Haveli,2019-06-01,Monthly,13.88,9998604,39.49,Urban
+Daman & Diu,2019-06-01,Monthly,6.71,22131601,49.4,Rural
+Daman & Diu,2019-06-01,Monthly,8.83,27931806,56.66,Urban
+Delhi,2019-06-01,Monthly,4.63,7737320,36.19,Rural
+Delhi,2019-06-01,Monthly,8.25,49018519,39.38,Urban
+Jammu & Kashmir,2019-06-01,Monthly,16.16,12779534,49.97,Rural
+Jammu & Kashmir,2019-06-01,Monthly,19.3,38712981,41.31,Urban
+Lakshadweep,2019-06-01,Monthly,17.22,17052465,44.79,Rural
+Lakshadweep,2019-06-01,Monthly,19.74,9962049,51.03,Urban
+Puducherry,2019-06-01,Monthly,13.69,42208934,38.98,Rural
+Puducherry,2019-06-01,Monthly,18.93,22650278,41.03,Urban
+Andhra Pradesh,2019-07-01,Monthly,7.98,43664041,40.02,Rural
+Andhra Pradesh,2019-07-01,Monthly,11.69,47462256,63.55,Urban
+Arunachal Pradesh,2019-07-01,Monthly,16.67,16329502,51.24,Rural
+Arunachal Pradesh,2019-07-01,Monthly,20.42,26492849,63.06,Urban
+Assam,2019-07-01,Monthly,12.36,10331795,45.18,Rural
+Assam,2019-07-01,Monthly,16.67,10986298,49.53,Urban
+Bihar,2019-07-01,Monthly,10.9,17002437,59.52,Rural
+Bihar,2019-07-01,Monthly,15.96,13681730,36.22,Urban
+Chhattisgarh,2019-07-01,Monthly,4.01,27098641,36.81,Rural
+Chhattisgarh,2019-07-01,Monthly,7.21,42528843,39.79,Urban
+Goa,2019-07-01,Monthly,3.93,31559798,49.11,Rural
+Goa,2019-07-01,Monthly,8.52,43537644,40.46,Urban
+Gujarat,2019-07-01,Monthly,3.31,24289643,51.66,Rural
+Gujarat,2019-07-01,Monthly,7.72,2940369,54.6,Urban
+Haryana,2019-07-01,Monthly,14.53,39233146,54.51,Rural
+Haryana,2019-07-01,Monthly,16.53,36876898,41.62,Urban
+Himachal Pradesh,2019-07-01,Monthly,9.34,41793419,40.23,Rural
+Himachal Pradesh,2019-07-01,Monthly,14.12,33880340,56.82,Urban
+Jharkhand,2019-07-01,Monthly,11.53,10384451,57.06,Rural
+Jharkhand,2019-07-01,Monthly,17.17,10014653,64.63,Urban
+Karnataka,2019-07-01,Monthly,1.04,28950196,46.87,Rural
+Karnataka,2019-07-01,Monthly,7.89,18066318,62.02,Urban
+Kerala,2019-07-01,Monthly,14.27,12186361,62.37,Rural
+Kerala,2019-07-01,Monthly,19.12,33371979,46.52,Urban
+Madhya Pradesh,2019-07-01,Monthly,14.65,7086368,38.95,Rural
+Madhya Pradesh,2019-07-01,Monthly,17.55,12950831,53.06,Urban
+Maharashtra,2019-07-01,Monthly,3.86,40092598,47.39,Rural
+Maharashtra,2019-07-01,Monthly,10.13,29487589,49.77,Urban
+Manipur,2019-07-01,Monthly,4.98,34523310,52.79,Rural
+Manipur,2019-07-01,Monthly,8.25,6540070,45.78,Urban
+Meghalaya,2019-07-01,Monthly,3.64,2960826,44.36,Rural
+Meghalaya,2019-07-01,Monthly,8.82,37167707,42.74,Urban
+Mizoram,2019-07-01,Monthly,5.22,34707431,52.96,Rural
+Mizoram,2019-07-01,Monthly,11.19,26919139,64.09,Urban
+Nagaland,2019-07-01,Monthly,8.1,48230658,48.26,Rural
+Nagaland,2019-07-01,Monthly,13.13,12872847,50.59,Urban
+Odisha,2019-07-01,Monthly,8.84,39708480,48.48,Rural
+Odisha,2019-07-01,Monthly,11.65,42916167,53.51,Urban
+Punjab,2019-07-01,Monthly,5.41,49830419,46.38,Rural
+Punjab,2019-07-01,Monthly,10.49,9705956,45.7,Urban
+Rajasthan,2019-07-01,Monthly,11.76,10709175,59.17,Rural
+Rajasthan,2019-07-01,Monthly,14.71,32049883,60.93,Urban
+Sikkim,2019-07-01,Monthly,5.22,13617619,43.09,Rural
+Sikkim,2019-07-01,Monthly,9.8,44859585,38.69,Urban
+Tamil Nadu,2019-07-01,Monthly,5.1,35941412,63.02,Rural
+Tamil Nadu,2019-07-01,Monthly,10.59,16702852,38.1,Urban
+Telangana,2019-07-01,Monthly,8.5,30008147,64.6,Rural
+Telangana,2019-07-01,Monthly,11.75,22217066,35.52,Urban
+Tripura,2019-07-01,Monthly,7.15,27220970,49.67,Rural
+Tripura,2019-07-01,Monthly,12.79,46587883,50.97,Urban
+Uttar Pradesh,2019-07-01,Monthly,12.41,4646804,37.82,Rural
+Uttar Pradesh,2019-07-01,Monthly,17.4,4122951,39.68,Urban
+Uttarakhand,2019-07-01,Monthly,5.44,43439798,63.34,Rural
+Uttarakhand,2019-07-01,Monthly,7.82,49846793,35.53,Urban
+West Bengal,2019-07-01,Monthly,9.73,23479150,52.12,Rural
+West Bengal,2019-07-01,Monthly,12.79,17040922,62.93,Urban
+Andaman & Nicobar Island,2019-07-01,Monthly,11.18,15497054,54.77,Rural
+Andaman & Nicobar Island,2019-07-01,Monthly,15.24,14913140,55.01,Urban
+Chandigarh,2019-07-01,Monthly,1.17,14045697,64.98,Rural
+Chandigarh,2019-07-01,Monthly,7.41,6742533,44.54,Urban
+Dadra and Nagar Haveli,2019-07-01,Monthly,10.24,32935646,57.15,Rural
+Dadra and Nagar Haveli,2019-07-01,Monthly,14.67,16099203,54.52,Urban
+Daman & Diu,2019-07-01,Monthly,5.11,13417420,58.93,Rural
+Daman & Diu,2019-07-01,Monthly,8.28,41912236,59.54,Urban
+Delhi,2019-07-01,Monthly,3.01,25733272,44.85,Rural
+Delhi,2019-07-01,Monthly,6.09,23371392,45.99,Urban
+Jammu & Kashmir,2019-07-01,Monthly,16.56,7978140,48.46,Rural
+Jammu & Kashmir,2019-07-01,Monthly,18.61,14611312,51.37,Urban
+Lakshadweep,2019-07-01,Monthly,15.28,39382858,53.1,Rural
+Lakshadweep,2019-07-01,Monthly,19.49,9379341,53.58,Urban
+Puducherry,2019-07-01,Monthly,11.52,18002265,63.54,Rural
+Puducherry,2019-07-01,Monthly,16.77,15677441,49.38,Urban
+Andhra Pradesh,2019-08-01,Monthly,5.38,9793380,42.38,Rural
+Andhra Pradesh,2019-08-01,Monthly,9.18,35125539,53.24,Urban
+Arunachal Pradesh,2019-08-01,Monthly,15.1,11302330,50.64,Rural
+Arunachal Pradesh,2019-08-01,Monthly,19.02,43491924,40.87,Urban
+Assam,2019-08-01,Monthly,11.3,23160074,46.4,Rural
+Assam,2019-08-01,Monthly,15.81,42464131,63.03,Urban
+Bihar,2019-08-01,Monthly,9.03,7428540,53.52,Rural
+Bihar,2019-08-01,Monthly,13.41,33039284,43.55,Urban
+Chhattisgarh,2019-08-01,Monthly,4.21,34978658,52.43,Rural
+Chhattisgarh,2019-08-01,Monthly,6.94,5117923,56.53,Urban
+Goa,2019-08-01,Monthly,3.69,46844569,38.66,Rural
+Goa,2019-08-01,Monthly,7.38,40833034,38.7,Urban
+Gujarat,2019-08-01,Monthly,2.33,26431622,43.86,Rural
+Gujarat,2019-08-01,Monthly,6.38,21668329,40.56,Urban
+Haryana,2019-08-01,Monthly,13.26,39285173,59.18,Rural
+Haryana,2019-08-01,Monthly,18.01,15394752,46.21,Urban
+Himachal Pradesh,2019-08-01,Monthly,8.86,12098252,53.05,Rural
+Himachal Pradesh,2019-08-01,Monthly,13.72,29728437,50.46,Urban
+Jharkhand,2019-08-01,Monthly,12.22,26687822,53.33,Rural
+Jharkhand,2019-08-01,Monthly,15.5,21523385,45.82,Urban
+Karnataka,2019-08-01,Monthly,1.68,42927728,42.11,Rural
+Karnataka,2019-08-01,Monthly,5.75,23271555,43.24,Urban
+Kerala,2019-08-01,Monthly,14.59,49532681,59.29,Rural
+Kerala,2019-08-01,Monthly,19.83,5428690,53.72,Urban
+Madhya Pradesh,2019-08-01,Monthly,14.68,4696176,57.11,Rural
+Madhya Pradesh,2019-08-01,Monthly,15.91,15697697,49.19,Urban
+Maharashtra,2019-08-01,Monthly,3.17,6783182,41.91,Rural
+Maharashtra,2019-08-01,Monthly,8.34,14147590,51.4,Urban
+Manipur,2019-08-01,Monthly,3.35,4119612,36.75,Rural
+Manipur,2019-08-01,Monthly,6.7,5936600,64.63,Urban
+Meghalaya,2019-08-01,Monthly,4.15,23406697,47.85,Rural
+Meghalaya,2019-08-01,Monthly,7.2,25768424,55.77,Urban
+Mizoram,2019-08-01,Monthly,5.75,2124905,62.17,Rural
+Mizoram,2019-08-01,Monthly,9.08,31055020,37.38,Urban
+Nagaland,2019-08-01,Monthly,8.13,34957754,45.31,Rural
+Nagaland,2019-08-01,Monthly,11.78,34418214,37.08,Urban
+Odisha,2019-08-01,Monthly,6.69,15952964,37.1,Rural
+Odisha,2019-08-01,Monthly,11.32,38632148,43.13,Urban
+Punjab,2019-08-01,Monthly,6.68,17035897,44.99,Rural
+Punjab,2019-08-01,Monthly,10.02,24467137,64.82,Urban
+Rajasthan,2019-08-01,Monthly,10.37,39020566,48.96,Rural
+Rajasthan,2019-08-01,Monthly,15.37,11093205,51.87,Urban
+Sikkim,2019-08-01,Monthly,2.41,20661007,47.28,Rural
+Sikkim,2019-08-01,Monthly,7.71,4496605,48.51,Urban
+Tamil Nadu,2019-08-01,Monthly,4.75,38201803,64.44,Rural
+Tamil Nadu,2019-08-01,Monthly,10.33,27356226,62.82,Urban
+Telangana,2019-08-01,Monthly,5.95,19903669,64.77,Rural
+Telangana,2019-08-01,Monthly,9.25,23015847,58.06,Urban
+Tripura,2019-08-01,Monthly,8.25,31267797,37.67,Rural
+Tripura,2019-08-01,Monthly,10.71,23636262,60.94,Urban
+Uttar Pradesh,2019-08-01,Monthly,12.37,14116915,56.26,Rural
+Uttar Pradesh,2019-08-01,Monthly,18.22,22089933,38.53,Urban
+Uttarakhand,2019-08-01,Monthly,3.5,26381224,37.63,Rural
+Uttarakhand,2019-08-01,Monthly,7.11,21101880,51.61,Urban
+West Bengal,2019-08-01,Monthly,7.77,42672086,63.27,Rural
+West Bengal,2019-08-01,Monthly,11.17,1233782,39.85,Urban
+Andaman & Nicobar Island,2019-08-01,Monthly,9.84,18503547,60.54,Rural
+Andaman & Nicobar Island,2019-08-01,Monthly,14.67,24130601,50.03,Urban
+Chandigarh,2019-08-01,Monthly,2.61,13670380,46.42,Rural
+Chandigarh,2019-08-01,Monthly,4.07,13774615,50.97,Urban
+Dadra and Nagar Haveli,2019-08-01,Monthly,9.19,39042630,44.14,Rural
+Dadra and Nagar Haveli,2019-08-01,Monthly,14.1,13001352,44.68,Urban
+Daman & Diu,2019-08-01,Monthly,4.21,33318232,49.38,Rural
+Daman & Diu,2019-08-01,Monthly,7.73,6272864,62.68,Urban
+Delhi,2019-08-01,Monthly,4.13,6185773,40.25,Rural
+Delhi,2019-08-01,Monthly,5.92,12021186,63.58,Urban
+Jammu & Kashmir,2019-08-01,Monthly,14.94,25362375,49.35,Rural
+Jammu & Kashmir,2019-08-01,Monthly,19.33,27231747,39.05,Urban
+Lakshadweep,2019-08-01,Monthly,14.81,46624927,52.83,Rural
+Lakshadweep,2019-08-01,Monthly,19.19,27379085,61.28,Urban
+Puducherry,2019-08-01,Monthly,13.15,2428127,41.48,Rural
+Puducherry,2019-08-01,Monthly,16.2,44864317,53.08,Urban
+Andhra Pradesh,2019-09-01,Monthly,4.89,9336900,58.42,Rural
+Andhra Pradesh,2019-09-01,Monthly,8.69,29670729,41.35,Urban
+Arunachal Pradesh,2019-09-01,Monthly,15.32,44476894,55.85,Rural
+Arunachal Pradesh,2019-09-01,Monthly,17.93,37344790,42.18,Urban
+Assam,2019-09-01,Monthly,10.46,21020303,55.75,Rural
+Assam,2019-09-01,Monthly,14.71,38266016,50.28,Urban
+Bihar,2019-09-01,Monthly,7.85,19321829,47.78,Rural
+Bihar,2019-09-01,Monthly,13.81,25525886,58.76,Urban
+Chhattisgarh,2019-09-01,Monthly,4.26,46038050,46.03,Rural
+Chhattisgarh,2019-09-01,Monthly,6.04,34843291,49.45,Urban
+Goa,2019-09-01,Monthly,2.56,46944452,35.33,Rural
+Goa,2019-09-01,Monthly,5.96,43537345,39.01,Urban
+Gujarat,2019-09-01,Monthly,2.61,18279636,57.81,Rural
+Gujarat,2019-09-01,Monthly,5.21,10426807,51.06,Urban
+Haryana,2019-09-01,Monthly,12.03,5657851,54.38,Rural
+Haryana,2019-09-01,Monthly,16.8,3607411,42.98,Urban
+Himachal Pradesh,2019-09-01,Monthly,8.8,48612497,49.28,Rural
+Himachal Pradesh,2019-09-01,Monthly,13.56,4815144,53.42,Urban
+Jharkhand,2019-09-01,Monthly,10.37,14302313,61.76,Rural
+Jharkhand,2019-09-01,Monthly,15.43,10490536,38.06,Urban
+Karnataka,2019-09-01,Monthly,1.36,1442939,37.29,Rural
+Karnataka,2019-09-01,Monthly,5.12,37266225,36.15,Urban
+Kerala,2019-09-01,Monthly,14.21,48575798,54.78,Rural
+Kerala,2019-09-01,Monthly,19.02,20296186,48.5,Urban
+Madhya Pradesh,2019-09-01,Monthly,12.65,12952983,61.47,Rural
+Madhya Pradesh,2019-09-01,Monthly,16.15,14137311,64.65,Urban
+Maharashtra,2019-09-01,Monthly,3.19,30084871,37.54,Rural
+Maharashtra,2019-09-01,Monthly,7.61,12963776,37.16,Urban
+Manipur,2019-09-01,Monthly,2.17,26568906,64.12,Rural
+Manipur,2019-09-01,Monthly,6.47,21681938,54.84,Urban
+Meghalaya,2019-09-01,Monthly,2.91,20952900,51.49,Rural
+Meghalaya,2019-09-01,Monthly,6.92,11348533,57.93,Urban
+Mizoram,2019-09-01,Monthly,5.76,32099208,46.46,Rural
+Mizoram,2019-09-01,Monthly,8.35,12004849,35.31,Urban
+Nagaland,2019-09-01,Monthly,7.36,30009512,54.32,Rural
+Nagaland,2019-09-01,Monthly,11.34,41824950,36.26,Urban
+Odisha,2019-09-01,Monthly,7.91,23089615,59.35,Rural
+Odisha,2019-09-01,Monthly,12.19,1981883,39.7,Urban
+Punjab,2019-09-01,Monthly,4.11,5264423,47.96,Rural
+Punjab,2019-09-01,Monthly,8.94,9181883,46.66,Urban
+Rajasthan,2019-09-01,Monthly,8.86,28670483,38.65,Rural
+Rajasthan,2019-09-01,Monthly,12.66,43822943,49.88,Urban
+Sikkim,2019-09-01,Monthly,1.68,19333734,60.4,Rural
+Sikkim,2019-09-01,Monthly,7.56,10625105,54.08,Urban
+Tamil Nadu,2019-09-01,Monthly,5.09,38450390,54.68,Rural
+Tamil Nadu,2019-09-01,Monthly,10.07,24853258,44.6,Urban
+Telangana,2019-09-01,Monthly,5.17,36674971,36.3,Rural
+Telangana,2019-09-01,Monthly,10.56,37785617,38.24,Urban
+Tripura,2019-09-01,Monthly,6.6,45609118,49.65,Rural
+Tripura,2019-09-01,Monthly,11.3,44169174,60.22,Urban
+Uttar Pradesh,2019-09-01,Monthly,11.94,39864224,50.25,Rural
+Uttar Pradesh,2019-09-01,Monthly,17.06,3892478,38.18,Urban
+Uttarakhand,2019-09-01,Monthly,4.3,17413806,39.83,Rural
+Uttarakhand,2019-09-01,Monthly,7.66,48963321,35.28,Urban
+West Bengal,2019-09-01,Monthly,8.56,32932864,43.34,Rural
+West Bengal,2019-09-01,Monthly,11.16,28719138,47.04,Urban
+Andaman & Nicobar Island,2019-09-01,Monthly,8.53,36261449,57.27,Rural
+Andaman & Nicobar Island,2019-09-01,Monthly,13.47,12245869,53.48,Urban
+Chandigarh,2019-09-01,Monthly,0.94,11916876,51.16,Rural
+Chandigarh,2019-09-01,Monthly,4.46,37653987,35.16,Urban
+Dadra and Nagar Haveli,2019-09-01,Monthly,8.58,22253537,57.76,Rural
+Dadra and Nagar Haveli,2019-09-01,Monthly,13.73,28933715,44.81,Urban
+Daman & Diu,2019-09-01,Monthly,2.72,8089975,50.06,Rural
+Daman & Diu,2019-09-01,Monthly,6.43,39373507,46.56,Urban
+Delhi,2019-09-01,Monthly,2.58,4868452,54.89,Rural
+Delhi,2019-09-01,Monthly,6.11,9074037,55.87,Urban
+Jammu & Kashmir,2019-09-01,Monthly,14.92,44281526,61.23,Rural
+Jammu & Kashmir,2019-09-01,Monthly,17.53,44420892,54.27,Urban
+Lakshadweep,2019-09-01,Monthly,14.32,26464695,53.1,Rural
+Lakshadweep,2019-09-01,Monthly,17.67,20726497,52.98,Urban
+Puducherry,2019-09-01,Monthly,11.77,42266066,49.95,Rural
+Puducherry,2019-09-01,Monthly,16.07,36969234,36.76,Urban
+Andhra Pradesh,2019-10-01,Monthly,6.64,20567589,41.3,Rural
+Andhra Pradesh,2019-10-01,Monthly,9.22,8061183,50.61,Urban
+Arunachal Pradesh,2019-10-01,Monthly,13.09,5855920,48.02,Rural
+Arunachal Pradesh,2019-10-01,Monthly,17.57,45991633,46.14,Urban
+Assam,2019-10-01,Monthly,11.37,12031669,54.28,Rural
+Assam,2019-10-01,Monthly,15.45,49006403,49.88,Urban
+Bihar,2019-10-01,Monthly,9.32,29997166,60.19,Rural
+Bihar,2019-10-01,Monthly,12.13,38937226,57.2,Urban
+Chhattisgarh,2019-10-01,Monthly,2.97,39844162,35.79,Rural
+Chhattisgarh,2019-10-01,Monthly,6.72,37793968,52.57,Urban
+Goa,2019-10-01,Monthly,4.03,34251322,43.96,Rural
+Goa,2019-10-01,Monthly,7.27,14654772,36.68,Urban
+Gujarat,2019-10-01,Monthly,0.98,9221252,60.26,Rural
+Gujarat,2019-10-01,Monthly,5.74,25774704,48.06,Urban
+Haryana,2019-10-01,Monthly,12.75,27502745,37.42,Rural
+Haryana,2019-10-01,Monthly,16.89,40467750,62.12,Urban
+Himachal Pradesh,2019-10-01,Monthly,9.0,31190179,57.97,Rural
+Himachal Pradesh,2019-10-01,Monthly,13.03,12416757,41.76,Urban
+Jharkhand,2019-10-01,Monthly,10.19,4212883,54.71,Rural
+Jharkhand,2019-10-01,Monthly,13.61,15987811,35.4,Urban
+Karnataka,2019-10-01,Monthly,1.5,27133385,43.16,Rural
+Karnataka,2019-10-01,Monthly,4.23,41365237,47.87,Urban
+Kerala,2019-10-01,Monthly,13.69,1566088,49.63,Rural
+Kerala,2019-10-01,Monthly,18.65,11151607,36.4,Urban
+Madhya Pradesh,2019-10-01,Monthly,13.0,10322004,50.97,Rural
+Madhya Pradesh,2019-10-01,Monthly,17.78,21811680,58.16,Urban
+Maharashtra,2019-10-01,Monthly,3.35,33382711,51.45,Rural
+Maharashtra,2019-10-01,Monthly,7.28,13834263,51.81,Urban
+Manipur,2019-10-01,Monthly,1.8,44405476,64.44,Rural
+Manipur,2019-10-01,Monthly,6.62,29046417,39.35,Urban
+Meghalaya,2019-10-01,Monthly,2.4,44542832,48.92,Rural
+Meghalaya,2019-10-01,Monthly,7.56,14981528,63.41,Urban
+Mizoram,2019-10-01,Monthly,4.1,34354320,64.42,Rural
+Mizoram,2019-10-01,Monthly,8.63,38192252,60.8,Urban
+Nagaland,2019-10-01,Monthly,7.61,21229717,51.47,Rural
+Nagaland,2019-10-01,Monthly,11.97,16140449,37.45,Urban
+Odisha,2019-10-01,Monthly,5.69,41907604,39.23,Rural
+Odisha,2019-10-01,Monthly,8.21,35093077,60.5,Urban
+Punjab,2019-10-01,Monthly,4.22,24689071,48.8,Rural
+Punjab,2019-10-01,Monthly,10.19,41104523,36.87,Urban
+Rajasthan,2019-10-01,Monthly,10.18,27263177,64.34,Rural
+Rajasthan,2019-10-01,Monthly,13.11,22595966,49.92,Urban
+Sikkim,2019-10-01,Monthly,3.13,9976766,57.75,Rural
+Sikkim,2019-10-01,Monthly,6.16,18642355,50.58,Urban
+Tamil Nadu,2019-10-01,Monthly,4.85,20678933,39.85,Rural
+Tamil Nadu,2019-10-01,Monthly,8.39,24593741,42.16,Urban
+Telangana,2019-10-01,Monthly,5.88,28434009,51.74,Rural
+Telangana,2019-10-01,Monthly,9.6,25217665,36.96,Urban
+Tripura,2019-10-01,Monthly,7.59,33005216,46.72,Rural
+Tripura,2019-10-01,Monthly,10.82,7310114,38.16,Urban
+Uttar Pradesh,2019-10-01,Monthly,12.32,24278769,37.8,Rural
+Uttar Pradesh,2019-10-01,Monthly,15.9,16342276,63.93,Urban
+Uttarakhand,2019-10-01,Monthly,3.39,26288599,45.7,Rural
+Uttarakhand,2019-10-01,Monthly,6.14,33134440,52.33,Urban
+West Bengal,2019-10-01,Monthly,8.65,23958638,40.88,Rural
+West Bengal,2019-10-01,Monthly,12.13,28199725,50.99,Urban
+Andaman & Nicobar Island,2019-10-01,Monthly,9.18,43023297,44.5,Rural
+Andaman & Nicobar Island,2019-10-01,Monthly,12.12,17001900,62.18,Urban
+Chandigarh,2019-10-01,Monthly,0.88,19546183,61.82,Rural
+Chandigarh,2019-10-01,Monthly,4.83,34833647,39.56,Urban
+Dadra and Nagar Haveli,2019-10-01,Monthly,10.66,23931189,60.71,Rural
+Dadra and Nagar Haveli,2019-10-01,Monthly,12.15,36515016,59.11,Urban
+Daman & Diu,2019-10-01,Monthly,3.3,5226156,64.52,Rural
+Daman & Diu,2019-10-01,Monthly,6.89,28640477,54.04,Urban
+Delhi,2019-10-01,Monthly,0.5,3592536,59.69,Rural
+Delhi,2019-10-01,Monthly,5.21,29466841,37.38,Urban
+Jammu & Kashmir,2019-10-01,Monthly,13.14,29190067,62.55,Rural
+Jammu & Kashmir,2019-10-01,Monthly,18.26,6898885,56.31,Urban
+Lakshadweep,2019-10-01,Monthly,13.78,40242670,54.55,Rural
+Lakshadweep,2019-10-01,Monthly,16.45,7703560,45.73,Urban
+Puducherry,2019-10-01,Monthly,12.86,31421467,50.76,Rural
+Puducherry,2019-10-01,Monthly,15.8,43799087,56.36,Urban
+Andhra Pradesh,2019-11-01,Monthly,5.49,19001960,57.19,Rural
+Andhra Pradesh,2019-11-01,Monthly,9.62,17150865,57.46,Urban
+Arunachal Pradesh,2019-11-01,Monthly,14.98,38043861,57.14,Rural
+Arunachal Pradesh,2019-11-01,Monthly,19.23,41032875,49.14,Urban
+Assam,2019-11-01,Monthly,10.98,6432019,57.18,Rural
+Assam,2019-11-01,Monthly,15.06,11392034,55.59,Urban
+Bihar,2019-11-01,Monthly,8.76,39294471,37.18,Rural
+Bihar,2019-11-01,Monthly,13.5,10693374,45.21,Urban
+Chhattisgarh,2019-11-01,Monthly,2.62,5307086,41.38,Rural
+Chhattisgarh,2019-11-01,Monthly,7.23,9329442,57.89,Urban
+Goa,2019-11-01,Monthly,4.05,2888806,59.22,Rural
+Goa,2019-11-01,Monthly,6.47,38516108,61.97,Urban
+Gujarat,2019-11-01,Monthly,2.2,1809178,51.81,Rural
+Gujarat,2019-11-01,Monthly,5.79,7934106,46.69,Urban
+Haryana,2019-11-01,Monthly,11.78,29398068,51.4,Rural
+Haryana,2019-11-01,Monthly,16.36,24195170,47.38,Urban
+Himachal Pradesh,2019-11-01,Monthly,9.04,11200944,36.26,Rural
+Himachal Pradesh,2019-11-01,Monthly,14.25,24747415,35.82,Urban
+Jharkhand,2019-11-01,Monthly,11.05,49687387,35.54,Rural
+Jharkhand,2019-11-01,Monthly,15.32,42598278,53.64,Urban
+Karnataka,2019-11-01,Monthly,2.62,7124152,43.45,Rural
+Karnataka,2019-11-01,Monthly,5.74,14767053,41.55,Urban
+Kerala,2019-11-01,Monthly,12.92,20789002,37.23,Rural
+Kerala,2019-11-01,Monthly,18.7,33648168,44.0,Urban
+Madhya Pradesh,2019-11-01,Monthly,13.12,8204776,64.67,Rural
+Madhya Pradesh,2019-11-01,Monthly,17.72,6051646,37.37,Urban
+Maharashtra,2019-11-01,Monthly,4.26,15689949,47.88,Rural
+Maharashtra,2019-11-01,Monthly,7.15,10241354,64.86,Urban
+Manipur,2019-11-01,Monthly,3.3,5900164,42.57,Rural
+Manipur,2019-11-01,Monthly,8.18,7336356,52.97,Urban
+Meghalaya,2019-11-01,Monthly,3.48,5989904,36.94,Rural
+Meghalaya,2019-11-01,Monthly,7.78,12594207,52.15,Urban
+Mizoram,2019-11-01,Monthly,2.8,20097931,62.32,Rural
+Mizoram,2019-11-01,Monthly,9.5,49568493,58.22,Urban
+Nagaland,2019-11-01,Monthly,8.76,26254492,40.12,Rural
+Nagaland,2019-11-01,Monthly,12.23,46562388,53.94,Urban
+Odisha,2019-11-01,Monthly,8.06,14136003,55.29,Rural
+Odisha,2019-11-01,Monthly,11.34,29748123,38.13,Urban
+Punjab,2019-11-01,Monthly,4.57,26528279,53.02,Rural
+Punjab,2019-11-01,Monthly,6.86,40594934,64.52,Urban
+Rajasthan,2019-11-01,Monthly,8.77,4672277,42.63,Rural
+Rajasthan,2019-11-01,Monthly,12.03,11643344,36.19,Urban
+Sikkim,2019-11-01,Monthly,3.3,20248594,43.3,Rural
+Sikkim,2019-11-01,Monthly,6.82,12951552,48.51,Urban
+Tamil Nadu,2019-11-01,Monthly,6.63,5268173,53.32,Rural
+Tamil Nadu,2019-11-01,Monthly,8.39,24787347,41.21,Urban
+Telangana,2019-11-01,Monthly,5.67,33916781,36.48,Rural
+Telangana,2019-11-01,Monthly,9.84,23299783,36.1,Urban
+Tripura,2019-11-01,Monthly,6.84,25527188,48.16,Rural
+Tripura,2019-11-01,Monthly,10.48,27507881,43.8,Urban
+Uttar Pradesh,2019-11-01,Monthly,11.57,39516260,43.54,Rural
+Uttar Pradesh,2019-11-01,Monthly,16.23,25509968,38.42,Urban
+Uttarakhand,2019-11-01,Monthly,3.58,40391628,55.26,Rural
+Uttarakhand,2019-11-01,Monthly,5.77,37257426,48.52,Urban
+West Bengal,2019-11-01,Monthly,9.08,32175239,62.23,Rural
+West Bengal,2019-11-01,Monthly,11.33,47847988,42.75,Urban
+Andaman & Nicobar Island,2019-11-01,Monthly,8.04,9312934,63.62,Rural
+Andaman & Nicobar Island,2019-11-01,Monthly,13.82,12353540,35.05,Urban
+Chandigarh,2019-11-01,Monthly,0.96,33672748,59.89,Rural
+Chandigarh,2019-11-01,Monthly,5.47,40980720,53.11,Urban
+Dadra and Nagar Haveli,2019-11-01,Monthly,8.64,38962717,59.01,Rural
+Dadra and Nagar Haveli,2019-11-01,Monthly,13.48,28550115,46.07,Urban
+Daman & Diu,2019-11-01,Monthly,2.92,6059667,62.01,Rural
+Daman & Diu,2019-11-01,Monthly,6.3,9826233,44.63,Urban
+Delhi,2019-11-01,Monthly,1.19,24498524,55.36,Rural
+Delhi,2019-11-01,Monthly,6.82,11930625,61.64,Urban
+Jammu & Kashmir,2019-11-01,Monthly,14.03,31223477,38.47,Rural
+Jammu & Kashmir,2019-11-01,Monthly,20.02,23432851,54.14,Urban
+Lakshadweep,2019-11-01,Monthly,14.39,4834242,51.02,Rural
+Lakshadweep,2019-11-01,Monthly,19.57,7494503,59.6,Urban
+Puducherry,2019-11-01,Monthly,12.27,49761066,49.58,Rural
+Puducherry,2019-11-01,Monthly,17.54,38554126,36.31,Urban
+Andhra Pradesh,2019-12-01,Monthly,6.62,45768534,59.5,Rural
+Andhra Pradesh,2019-12-01,Monthly,9.67,21978981,60.37,Urban
+Arunachal Pradesh,2019-12-01,Monthly,14.04,5688482,37.33,Rural
+Arunachal Pradesh,2019-12-01,Monthly,19.98,49465992,44.19,Urban
+Assam,2019-12-01,Monthly,11.29,7465377,46.53,Rural
+Assam,2019-12-01,Monthly,16.64,5902059,62.5,Urban
+Bihar,2019-12-01,Monthly,8.18,18496623,35.37,Rural
+Bihar,2019-12-01,Monthly,13.08,46858810,53.03,Urban
+Chhattisgarh,2019-12-01,Monthly,4.26,46570487,39.97,Rural
+Chhattisgarh,2019-12-01,Monthly,8.34,22970950,39.28,Urban
+Goa,2019-12-01,Monthly,3.19,43188444,50.52,Rural
+Goa,2019-12-01,Monthly,8.06,17794513,54.11,Urban
+Gujarat,2019-12-01,Monthly,1.61,15512253,52.88,Rural
+Gujarat,2019-12-01,Monthly,5.9,33254832,55.31,Urban
+Haryana,2019-12-01,Monthly,12.07,10004471,64.64,Rural
+Haryana,2019-12-01,Monthly,18.39,4765056,38.16,Urban
+Himachal Pradesh,2019-12-01,Monthly,8.77,24846553,36.17,Rural
+Himachal Pradesh,2019-12-01,Monthly,13.74,17159082,46.64,Urban
+Jharkhand,2019-12-01,Monthly,10.96,35337309,38.9,Rural
+Jharkhand,2019-12-01,Monthly,16.44,32590521,38.48,Urban
+Karnataka,2019-12-01,Monthly,1.46,29465797,53.09,Rural
+Karnataka,2019-12-01,Monthly,5.72,44279132,43.65,Urban
+Kerala,2019-12-01,Monthly,14.74,46148268,64.12,Rural
+Kerala,2019-12-01,Monthly,19.19,34989909,51.24,Urban
+Madhya Pradesh,2019-12-01,Monthly,13.05,45903073,40.05,Rural
+Madhya Pradesh,2019-12-01,Monthly,15.96,24729530,60.16,Urban
+Maharashtra,2019-12-01,Monthly,5.07,26291884,40.84,Rural
+Maharashtra,2019-12-01,Monthly,7.85,47267888,50.22,Urban
+Manipur,2019-12-01,Monthly,2.9,12010186,51.73,Rural
+Manipur,2019-12-01,Monthly,8.39,16148530,39.96,Urban
+Meghalaya,2019-12-01,Monthly,4.08,18970147,47.05,Rural
+Meghalaya,2019-12-01,Monthly,7.53,41687888,57.04,Urban
+Mizoram,2019-12-01,Monthly,4.67,49410263,53.62,Rural
+Mizoram,2019-12-01,Monthly,8.55,20382100,39.44,Urban
+Nagaland,2019-12-01,Monthly,8.96,3975605,41.83,Rural
+Nagaland,2019-12-01,Monthly,13.21,47831679,52.79,Urban
+Odisha,2019-12-01,Monthly,5.95,23941230,61.1,Rural
+Odisha,2019-12-01,Monthly,12.21,25276628,57.38,Urban
+Punjab,2019-12-01,Monthly,4.78,39143159,43.27,Rural
+Punjab,2019-12-01,Monthly,9.39,9978989,36.03,Urban
+Rajasthan,2019-12-01,Monthly,9.09,20847987,60.91,Rural
+Rajasthan,2019-12-01,Monthly,13.84,46554686,44.07,Urban
+Sikkim,2019-12-01,Monthly,5.81,1909245,57.85,Rural
+Sikkim,2019-12-01,Monthly,6.21,49427722,62.56,Urban
+Tamil Nadu,2019-12-01,Monthly,6.43,17439220,64.42,Rural
+Tamil Nadu,2019-12-01,Monthly,8.67,6730385,48.3,Urban
+Telangana,2019-12-01,Monthly,7.59,42722758,63.68,Rural
+Telangana,2019-12-01,Monthly,11.74,44860083,35.1,Urban
+Tripura,2019-12-01,Monthly,6.53,26801543,36.87,Rural
+Tripura,2019-12-01,Monthly,12.41,37355877,42.68,Urban
+Uttar Pradesh,2019-12-01,Monthly,12.82,35761183,62.88,Rural
+Uttar Pradesh,2019-12-01,Monthly,15.55,17994986,61.16,Urban
+Uttarakhand,2019-12-01,Monthly,5.84,17515348,45.76,Rural
+Uttarakhand,2019-12-01,Monthly,8.41,33479425,45.0,Urban
+West Bengal,2019-12-01,Monthly,8.62,39067502,64.72,Rural
+West Bengal,2019-12-01,Monthly,13.83,22244167,64.84,Urban
+Andaman & Nicobar Island,2019-12-01,Monthly,9.44,34957412,57.21,Rural
+Andaman & Nicobar Island,2019-12-01,Monthly,13.26,10557540,35.17,Urban
+Chandigarh,2019-12-01,Monthly,2.04,19163905,38.13,Rural
+Chandigarh,2019-12-01,Monthly,6.02,37400662,49.63,Urban
+Dadra and Nagar Haveli,2019-12-01,Monthly,9.63,4678621,35.73,Rural
+Dadra and Nagar Haveli,2019-12-01,Monthly,13.16,40781450,45.46,Urban
+Daman & Diu,2019-12-01,Monthly,3.72,44757228,55.93,Rural
+Daman & Diu,2019-12-01,Monthly,7.53,27150956,63.65,Urban
+Delhi,2019-12-01,Monthly,0.65,16275664,50.02,Rural
+Delhi,2019-12-01,Monthly,6.33,34742203,56.21,Urban
+Jammu & Kashmir,2019-12-01,Monthly,13.25,18290529,43.43,Rural
+Jammu & Kashmir,2019-12-01,Monthly,17.92,29380039,43.78,Urban
+Lakshadweep,2019-12-01,Monthly,14.39,28496053,44.64,Rural
+Lakshadweep,2019-12-01,Monthly,18.21,34015348,60.27,Urban
+Puducherry,2019-12-01,Monthly,11.39,11390284,53.1,Rural
+Puducherry,2019-12-01,Monthly,16.77,43397458,54.43,Urban
+Andhra Pradesh,2020-01-01,Monthly,4.83,34242121,59.64,Rural
+Andhra Pradesh,2020-01-01,Monthly,11.39,34424949,37.15,Urban
+Arunachal Pradesh,2020-01-01,Monthly,14.43,47504347,42.04,Rural
+Arunachal Pradesh,2020-01-01,Monthly,19.94,28140148,59.12,Urban
+Assam,2020-01-01,Monthly,13.1,10667788,62.5,Rural
+Assam,2020-01-01,Monthly,18.46,9182535,43.14,Urban
+Bihar,2020-01-01,Monthly,8.91,38917521,59.71,Rural
+Bihar,2020-01-01,Monthly,14.36,13762750,36.63,Urban
+Chhattisgarh,2020-01-01,Monthly,3.53,1578526,40.67,Rural
+Chhattisgarh,2020-01-01,Monthly,9.08,8587676,36.41,Urban
+Goa,2020-01-01,Monthly,4.95,1814422,52.5,Rural
+Goa,2020-01-01,Monthly,7.36,17406440,45.21,Urban
+Gujarat,2020-01-01,Monthly,2.96,31807713,44.4,Rural
+Gujarat,2020-01-01,Monthly,5.97,33995939,62.22,Urban
+Haryana,2020-01-01,Monthly,14.04,10937093,46.32,Rural
+Haryana,2020-01-01,Monthly,18.64,48044555,55.25,Urban
+Himachal Pradesh,2020-01-01,Monthly,11.01,3141912,56.12,Rural
+Himachal Pradesh,2020-01-01,Monthly,14.5,19740105,39.17,Urban
+Jharkhand,2020-01-01,Monthly,12.35,47953572,63.98,Rural
+Jharkhand,2020-01-01,Monthly,15.62,48406955,38.89,Urban
+Karnataka,2020-01-01,Monthly,2.61,15358216,38.16,Rural
+Karnataka,2020-01-01,Monthly,6.41,3464722,54.03,Urban
+Kerala,2020-01-01,Monthly,13.64,28681791,47.98,Rural
+Kerala,2020-01-01,Monthly,19.55,20647790,38.33,Urban
+Madhya Pradesh,2020-01-01,Monthly,14.67,13374888,36.57,Rural
+Madhya Pradesh,2020-01-01,Monthly,18.16,9343528,40.58,Urban
+Maharashtra,2020-01-01,Monthly,3.24,4881857,41.36,Rural
+Maharashtra,2020-01-01,Monthly,10.04,5739400,61.09,Urban
+Manipur,2020-01-01,Monthly,5.22,26504364,57.62,Rural
+Manipur,2020-01-01,Monthly,9.59,21137708,43.86,Urban
+Meghalaya,2020-01-01,Monthly,4.87,19135313,57.11,Rural
+Meghalaya,2020-01-01,Monthly,7.85,26090373,54.34,Urban
+Mizoram,2020-01-01,Monthly,7.5,5510784,61.71,Rural
+Mizoram,2020-01-01,Monthly,9.65,27455291,36.29,Urban
+Nagaland,2020-01-01,Monthly,10.15,4287093,50.48,Rural
+Nagaland,2020-01-01,Monthly,13.76,9451115,38.0,Urban
+Odisha,2020-01-01,Monthly,7.18,21696165,45.12,Rural
+Odisha,2020-01-01,Monthly,12.68,16902677,56.28,Urban
+Punjab,2020-01-01,Monthly,5.39,6934261,43.0,Rural
+Punjab,2020-01-01,Monthly,11.03,27227228,48.92,Urban
+Rajasthan,2020-01-01,Monthly,10.58,25340709,57.87,Rural
+Rajasthan,2020-01-01,Monthly,15.0,8704694,58.22,Urban
+Sikkim,2020-01-01,Monthly,4.05,32197881,60.71,Rural
+Sikkim,2020-01-01,Monthly,9.19,6680820,37.29,Urban
+Tamil Nadu,2020-01-01,Monthly,4.87,43366372,42.97,Rural
+Tamil Nadu,2020-01-01,Monthly,9.01,9277983,44.96,Urban
+Telangana,2020-01-01,Monthly,8.12,20384838,45.44,Rural
+Telangana,2020-01-01,Monthly,10.47,36002379,35.04,Urban
+Tripura,2020-01-01,Monthly,9.18,24383686,61.38,Rural
+Tripura,2020-01-01,Monthly,11.3,16913266,35.71,Urban
+Uttar Pradesh,2020-01-01,Monthly,13.13,43495479,48.74,Rural
+Uttar Pradesh,2020-01-01,Monthly,17.19,32698133,39.57,Urban
+Uttarakhand,2020-01-01,Monthly,5.03,41981729,49.52,Rural
+Uttarakhand,2020-01-01,Monthly,9.25,22731798,55.15,Urban
+West Bengal,2020-01-01,Monthly,9.32,21546166,58.56,Rural
+West Bengal,2020-01-01,Monthly,13.22,30862495,54.53,Urban
+Andaman & Nicobar Island,2020-01-01,Monthly,10.97,49546069,45.97,Rural
+Andaman & Nicobar Island,2020-01-01,Monthly,15.88,29481082,56.77,Urban
+Chandigarh,2020-01-01,Monthly,3.32,15793752,58.44,Rural
+Chandigarh,2020-01-01,Monthly,6.85,1744748,43.29,Urban
+Dadra and Nagar Haveli,2020-01-01,Monthly,10.52,1734275,46.64,Rural
+Dadra and Nagar Haveli,2020-01-01,Monthly,14.81,10686427,54.28,Urban
+Daman & Diu,2020-01-01,Monthly,5.38,33482872,61.7,Rural
+Daman & Diu,2020-01-01,Monthly,7.67,20741160,55.7,Urban
+Delhi,2020-01-01,Monthly,3.27,26433907,41.91,Rural
+Delhi,2020-01-01,Monthly,7.07,40835189,47.47,Urban
+Jammu & Kashmir,2020-01-01,Monthly,16.11,46173471,50.02,Rural
+Jammu & Kashmir,2020-01-01,Monthly,18.66,34265940,63.87,Urban
+Lakshadweep,2020-01-01,Monthly,16.04,47619069,48.79,Rural
+Lakshadweep,2020-01-01,Monthly,19.67,37219181,47.98,Urban
+Puducherry,2020-01-01,Monthly,12.18,14331690,55.23,Rural
+Puducherry,2020-01-01,Monthly,17.1,46553994,58.79,Urban
+Andhra Pradesh,2020-02-01,Monthly,7.65,33220741,38.27,Rural
+Andhra Pradesh,2020-02-01,Monthly,12.46,45857903,47.2,Urban
+Arunachal Pradesh,2020-02-01,Monthly,16.08,2578315,42.79,Rural
+Arunachal Pradesh,2020-02-01,Monthly,20.56,19126806,37.19,Urban
+Assam,2020-02-01,Monthly,13.13,12199747,59.88,Rural
+Assam,2020-02-01,Monthly,17.03,8081530,45.65,Urban
+Bihar,2020-02-01,Monthly,10.46,37755905,64.01,Rural
+Bihar,2020-02-01,Monthly,16.4,10314823,39.85,Urban
+Chhattisgarh,2020-02-01,Monthly,6.38,22945770,55.0,Rural
+Chhattisgarh,2020-02-01,Monthly,8.78,28701434,63.81,Urban
+Goa,2020-02-01,Monthly,5.38,41004651,35.36,Rural
+Goa,2020-02-01,Monthly,9.27,39819913,58.53,Urban
+Gujarat,2020-02-01,Monthly,4.28,34836286,54.03,Rural
+Gujarat,2020-02-01,Monthly,5.87,15284503,59.24,Urban
+Haryana,2020-02-01,Monthly,14.92,49964527,37.86,Rural
+Haryana,2020-02-01,Monthly,17.82,30321828,42.37,Urban
+Himachal Pradesh,2020-02-01,Monthly,11.87,2901740,38.56,Rural
+Himachal Pradesh,2020-02-01,Monthly,14.99,33791816,39.61,Urban
+Jharkhand,2020-02-01,Monthly,15.46,45855106,46.77,Rural
+Jharkhand,2020-02-01,Monthly,15.49,19317940,35.98,Urban
+Karnataka,2020-02-01,Monthly,2.97,43618713,45.71,Rural
+Karnataka,2020-02-01,Monthly,6.5,28054353,64.77,Urban
+Kerala,2020-02-01,Monthly,17.32,41174673,54.7,Rural
+Kerala,2020-02-01,Monthly,18.8,26872497,62.07,Urban
+Madhya Pradesh,2020-02-01,Monthly,13.76,14722816,40.26,Rural
+Madhya Pradesh,2020-02-01,Monthly,19.0,32762785,55.39,Urban
+Maharashtra,2020-02-01,Monthly,5.43,2760511,48.1,Rural
+Maharashtra,2020-02-01,Monthly,8.55,9434610,47.83,Urban
+Manipur,2020-02-01,Monthly,6.04,14698156,45.59,Rural
+Manipur,2020-02-01,Monthly,8.92,15900526,62.11,Urban
+Meghalaya,2020-02-01,Monthly,5.06,46787926,49.29,Rural
+Meghalaya,2020-02-01,Monthly,10.2,7679155,41.13,Urban
+Mizoram,2020-02-01,Monthly,6.32,1225391,60.65,Rural
+Mizoram,2020-02-01,Monthly,10.19,17968603,54.08,Urban
+Nagaland,2020-02-01,Monthly,8.97,20312610,50.21,Rural
+Nagaland,2020-02-01,Monthly,13.35,14580994,37.85,Urban
+Odisha,2020-02-01,Monthly,9.52,39021655,54.64,Rural
+Odisha,2020-02-01,Monthly,13.39,48116098,50.47,Urban
+Punjab,2020-02-01,Monthly,6.34,38706355,47.76,Rural
+Punjab,2020-02-01,Monthly,10.79,28148868,46.75,Urban
+Rajasthan,2020-02-01,Monthly,12.65,45306168,36.84,Rural
+Rajasthan,2020-02-01,Monthly,17.26,13031301,36.64,Urban
+Sikkim,2020-02-01,Monthly,3.83,34218943,35.04,Rural
+Sikkim,2020-02-01,Monthly,7.83,46504302,40.73,Urban
+Tamil Nadu,2020-02-01,Monthly,7.73,1045475,57.26,Rural
+Tamil Nadu,2020-02-01,Monthly,10.11,21080580,57.77,Urban
+Telangana,2020-02-01,Monthly,8.56,24737188,56.38,Rural
+Telangana,2020-02-01,Monthly,12.07,19380186,43.14,Urban
+Tripura,2020-02-01,Monthly,8.85,43170229,47.17,Rural
+Tripura,2020-02-01,Monthly,12.48,8466511,57.63,Urban
+Uttar Pradesh,2020-02-01,Monthly,14.91,21462320,46.42,Rural
+Uttar Pradesh,2020-02-01,Monthly,16.37,36303414,51.33,Urban
+Uttarakhand,2020-02-01,Monthly,4.88,9466685,52.51,Rural
+Uttarakhand,2020-02-01,Monthly,9.96,15749151,36.27,Urban
+West Bengal,2020-02-01,Monthly,10.47,31749806,56.43,Rural
+West Bengal,2020-02-01,Monthly,12.75,39677396,51.8,Urban
+Andaman & Nicobar Island,2020-02-01,Monthly,11.61,1920114,46.08,Rural
+Andaman & Nicobar Island,2020-02-01,Monthly,15.81,48458792,48.46,Urban
+Chandigarh,2020-02-01,Monthly,3.12,20262886,48.85,Rural
+Chandigarh,2020-02-01,Monthly,7.1,31474646,38.75,Urban
+Dadra and Nagar Haveli,2020-02-01,Monthly,10.92,44791098,36.56,Rural
+Dadra and Nagar Haveli,2020-02-01,Monthly,16.01,7637640,45.36,Urban
+Daman & Diu,2020-02-01,Monthly,5.49,36677259,55.13,Rural
+Daman & Diu,2020-02-01,Monthly,9.76,42191606,51.48,Urban
+Delhi,2020-02-01,Monthly,3.51,29658787,58.59,Rural
+Delhi,2020-02-01,Monthly,6.09,1296063,62.2,Urban
+Jammu & Kashmir,2020-02-01,Monthly,16.24,29075808,64.11,Rural
+Jammu & Kashmir,2020-02-01,Monthly,19.78,1692924,37.93,Urban
+Lakshadweep,2020-02-01,Monthly,16.31,14177733,51.39,Rural
+Lakshadweep,2020-02-01,Monthly,22.61,41735911,36.55,Urban
+Puducherry,2020-02-01,Monthly,15.52,15025093,38.55,Rural
+Puducherry,2020-02-01,Monthly,18.1,37027631,59.0,Urban
+Andhra Pradesh,2020-03-01,Monthly,22.38,26429449,59.26,Rural
+Andhra Pradesh,2020-03-01,Monthly,28.44,1125355,43.7,Urban
+Arunachal Pradesh,2020-03-01,Monthly,35.91,3009606,44.39,Rural
+Arunachal Pradesh,2020-03-01,Monthly,40.33,30765233,59.98,Urban
+Assam,2020-03-01,Monthly,32.48,28413629,46.72,Rural
+Assam,2020-03-01,Monthly,27.33,24216267,53.64,Urban
+Bihar,2020-03-01,Monthly,23.19,26139317,42.41,Rural
+Bihar,2020-03-01,Monthly,29.18,25887345,47.98,Urban
+Chhattisgarh,2020-03-01,Monthly,21.36,28664038,63.33,Rural
+Chhattisgarh,2020-03-01,Monthly,25.05,32276622,38.49,Urban
+Goa,2020-03-01,Monthly,23.23,26713043,43.34,Rural
+Goa,2020-03-01,Monthly,21.87,44567817,62.44,Urban
+Gujarat,2020-03-01,Monthly,12.57,41249665,64.12,Rural
+Gujarat,2020-03-01,Monthly,17.44,38024424,57.14,Urban
+Haryana,2020-03-01,Monthly,30.4,31010571,37.22,Rural
+Haryana,2020-03-01,Monthly,33.95,6003361,49.49,Urban
+Himachal Pradesh,2020-03-01,Monthly,23.7,15246041,53.11,Rural
+Himachal Pradesh,2020-03-01,Monthly,23.61,16664622,63.54,Urban
+Jharkhand,2020-03-01,Monthly,24.94,34843566,51.6,Rural
+Jharkhand,2020-03-01,Monthly,32.26,3866069,63.95,Urban
+Karnataka,2020-03-01,Monthly,15.55,3716207,52.51,Rural
+Karnataka,2020-03-01,Monthly,22.71,17828923,35.06,Urban
+Kerala,2020-03-01,Monthly,26.86,13383028,63.34,Rural
+Kerala,2020-03-01,Monthly,36.91,35333231,35.2,Urban
+Madhya Pradesh,2020-03-01,Monthly,31.07,16521772,47.24,Rural
+Madhya Pradesh,2020-03-01,Monthly,28.28,21620355,63.09,Urban
+Maharashtra,2020-03-01,Monthly,21.38,22617567,55.17,Rural
+Maharashtra,2020-03-01,Monthly,31.16,35974352,49.94,Urban
+Manipur,2020-03-01,Monthly,23.34,27527060,62.44,Rural
+Manipur,2020-03-01,Monthly,22.79,38416206,59.52,Urban
+Meghalaya,2020-03-01,Monthly,20.23,33843945,56.03,Rural
+Meghalaya,2020-03-01,Monthly,19.1,26209588,61.32,Urban
+Mizoram,2020-03-01,Monthly,23.86,22123873,36.88,Rural
+Mizoram,2020-03-01,Monthly,24.37,15369952,55.19,Urban
+Nagaland,2020-03-01,Monthly,20.02,47538170,43.5,Rural
+Nagaland,2020-03-01,Monthly,32.46,30305218,53.5,Urban
+Odisha,2020-03-01,Monthly,26.38,26592498,58.12,Rural
+Odisha,2020-03-01,Monthly,27.85,14281788,52.53,Urban
+Punjab,2020-03-01,Monthly,21.21,21276917,60.79,Rural
+Punjab,2020-03-01,Monthly,18.69,27299578,48.63,Urban
+Rajasthan,2020-03-01,Monthly,28.09,25594425,49.98,Rural
+Rajasthan,2020-03-01,Monthly,29.47,17160362,63.09,Urban
+Sikkim,2020-03-01,Monthly,13.58,28571338,52.97,Rural
+Sikkim,2020-03-01,Monthly,20.35,12301119,47.23,Urban
+Tamil Nadu,2020-03-01,Monthly,21.81,11854520,42.81,Rural
+Tamil Nadu,2020-03-01,Monthly,20.5,19093039,50.49,Urban
+Telangana,2020-03-01,Monthly,26.51,38371474,38.31,Rural
+Telangana,2020-03-01,Monthly,24.34,12536523,42.5,Urban
+Tripura,2020-03-01,Monthly,22.15,44117886,37.3,Rural
+Tripura,2020-03-01,Monthly,32.58,47904630,41.48,Urban
+Uttar Pradesh,2020-03-01,Monthly,32.46,25198505,43.14,Rural
+Uttar Pradesh,2020-03-01,Monthly,30.06,27237808,38.08,Urban
+Uttarakhand,2020-03-01,Monthly,18.95,28329173,50.65,Rural
+Uttarakhand,2020-03-01,Monthly,30.02,41271958,60.14,Urban
+West Bengal,2020-03-01,Monthly,28.49,6032661,43.88,Rural
+West Bengal,2020-03-01,Monthly,29.28,21803158,40.38,Urban
+Andaman & Nicobar Island,2020-03-01,Monthly,27.59,39802832,57.22,Rural
+Andaman & Nicobar Island,2020-03-01,Monthly,33.71,3744804,56.97,Urban
+Chandigarh,2020-03-01,Monthly,17.9,46188745,54.04,Rural
+Chandigarh,2020-03-01,Monthly,23.28,39826657,50.58,Urban
+Dadra and Nagar Haveli,2020-03-01,Monthly,26.0,4452814,57.48,Rural
+Dadra and Nagar Haveli,2020-03-01,Monthly,30.22,9038762,51.71,Urban
+Daman & Diu,2020-03-01,Monthly,19.75,39353225,47.36,Rural
+Daman & Diu,2020-03-01,Monthly,24.86,3328476,50.0,Urban
+Delhi,2020-03-01,Monthly,17.42,6386159,63.35,Rural
+Delhi,2020-03-01,Monthly,25.31,49656628,38.52,Urban
+Jammu & Kashmir,2020-03-01,Monthly,28.98,14430854,38.43,Rural
+Jammu & Kashmir,2020-03-01,Monthly,37.12,31162370,41.13,Urban
+Lakshadweep,2020-03-01,Monthly,30.67,29114456,55.2,Rural
+Lakshadweep,2020-03-01,Monthly,33.68,46611548,53.85,Urban
+Puducherry,2020-03-01,Monthly,31.1,35328384,48.95,Rural
+Puducherry,2020-03-01,Monthly,38.51,2337768,49.55,Urban
+Andhra Pradesh,2020-04-01,Monthly,20.56,35783890,60.65,Rural
+Andhra Pradesh,2020-04-01,Monthly,32.48,15986157,46.63,Urban
+Arunachal Pradesh,2020-04-01,Monthly,34.42,20214047,36.26,Rural
+Arunachal Pradesh,2020-04-01,Monthly,34.61,43298094,51.25,Urban
+Assam,2020-04-01,Monthly,33.52,3014017,50.4,Rural
+Assam,2020-04-01,Monthly,37.17,22672156,51.77,Urban
+Bihar,2020-04-01,Monthly,23.23,27687546,56.2,Rural
+Bihar,2020-04-01,Monthly,27.42,44408955,56.68,Urban
+Chhattisgarh,2020-04-01,Monthly,22.09,23821211,53.96,Rural
+Chhattisgarh,2020-04-01,Monthly,17.92,43642935,51.45,Urban
+Goa,2020-04-01,Monthly,14.85,4049316,50.63,Rural
+Goa,2020-04-01,Monthly,23.05,25045023,50.54,Urban
+Gujarat,2020-04-01,Monthly,14.86,34836572,46.6,Rural
+Gujarat,2020-04-01,Monthly,25.48,14798270,61.71,Urban
+Haryana,2020-04-01,Monthly,32.78,15625666,47.99,Rural
+Haryana,2020-04-01,Monthly,37.17,38945833,52.36,Urban
+Himachal Pradesh,2020-04-01,Monthly,27.43,42457930,43.13,Rural
+Himachal Pradesh,2020-04-01,Monthly,25.37,6698618,40.56,Urban
+Jharkhand,2020-04-01,Monthly,29.36,48469903,37.31,Rural
+Jharkhand,2020-04-01,Monthly,34.46,34495435,48.32,Urban
+Karnataka,2020-04-01,Monthly,17.13,11598461,55.77,Rural
+Karnataka,2020-04-01,Monthly,19.39,7736549,57.45,Urban
+Kerala,2020-04-01,Monthly,28.82,43905492,55.84,Rural
+Kerala,2020-04-01,Monthly,31.79,7671203,59.71,Urban
+Madhya Pradesh,2020-04-01,Monthly,24.4,37068831,57.83,Rural
+Madhya Pradesh,2020-04-01,Monthly,29.83,45066131,58.21,Urban
+Maharashtra,2020-04-01,Monthly,23.12,47665380,42.79,Rural
+Maharashtra,2020-04-01,Monthly,18.47,18977748,61.65,Urban
+Manipur,2020-04-01,Monthly,24.72,11833583,44.69,Rural
+Manipur,2020-04-01,Monthly,29.11,8962366,62.03,Urban
+Meghalaya,2020-04-01,Monthly,26.29,1917472,52.3,Rural
+Meghalaya,2020-04-01,Monthly,19.13,6016239,59.8,Urban
+Mizoram,2020-04-01,Monthly,28.56,31731663,47.34,Rural
+Mizoram,2020-04-01,Monthly,20.38,30209587,61.75,Urban
+Nagaland,2020-04-01,Monthly,28.88,10007611,54.63,Rural
+Nagaland,2020-04-01,Monthly,25.6,7548894,57.93,Urban
+Odisha,2020-04-01,Monthly,25.34,4845474,63.15,Rural
+Odisha,2020-04-01,Monthly,27.4,38845129,46.72,Urban
+Punjab,2020-04-01,Monthly,17.49,19255297,56.22,Rural
+Punjab,2020-04-01,Monthly,24.89,44488531,52.08,Urban
+Rajasthan,2020-04-01,Monthly,29.3,40307803,50.83,Rural
+Rajasthan,2020-04-01,Monthly,25.49,49344626,48.29,Urban
+Sikkim,2020-04-01,Monthly,19.29,11444453,52.79,Rural
+Sikkim,2020-04-01,Monthly,18.99,8040906,59.98,Urban
+Tamil Nadu,2020-04-01,Monthly,20.1,33279894,55.73,Rural
+Tamil Nadu,2020-04-01,Monthly,28.48,35419688,37.09,Urban
+Telangana,2020-04-01,Monthly,23.89,33544960,40.38,Rural
+Telangana,2020-04-01,Monthly,29.57,9791765,52.39,Urban
+Tripura,2020-04-01,Monthly,23.18,8505191,59.08,Rural
+Tripura,2020-04-01,Monthly,32.4,21122242,54.17,Urban
+Uttar Pradesh,2020-04-01,Monthly,34.11,25339376,43.31,Rural
+Uttar Pradesh,2020-04-01,Monthly,38.32,22757465,57.22,Urban
+Uttarakhand,2020-04-01,Monthly,16.74,18298460,47.7,Rural
+Uttarakhand,2020-04-01,Monthly,19.91,30804883,61.43,Urban
+West Bengal,2020-04-01,Monthly,28.39,16555628,64.29,Rural
+West Bengal,2020-04-01,Monthly,31.4,2894554,57.12,Urban
+Andaman & Nicobar Island,2020-04-01,Monthly,23.46,15058702,60.42,Rural
+Andaman & Nicobar Island,2020-04-01,Monthly,24.6,31726419,45.43,Urban
+Chandigarh,2020-04-01,Monthly,18.68,6446441,63.14,Rural
+Chandigarh,2020-04-01,Monthly,16.37,46516298,58.68,Urban
+Dadra and Nagar Haveli,2020-04-01,Monthly,24.92,36852337,43.06,Rural
+Dadra and Nagar Haveli,2020-04-01,Monthly,24.2,49280115,48.15,Urban
+Daman & Diu,2020-04-01,Monthly,19.92,24969983,43.98,Rural
+Daman & Diu,2020-04-01,Monthly,20.29,21096059,59.8,Urban
+Delhi,2020-04-01,Monthly,15.71,29446755,41.32,Rural
+Delhi,2020-04-01,Monthly,25.32,28045086,58.3,Urban
+Jammu & Kashmir,2020-04-01,Monthly,26.38,42859263,52.42,Rural
+Jammu & Kashmir,2020-04-01,Monthly,36.05,15833901,44.35,Urban
+Lakshadweep,2020-04-01,Monthly,25.15,19238528,48.79,Rural
+Lakshadweep,2020-04-01,Monthly,32.62,43439480,56.46,Urban
+Puducherry,2020-04-01,Monthly,25.28,15226520,52.23,Rural
+Puducherry,2020-04-01,Monthly,34.42,35152336,60.87,Urban
+Andhra Pradesh,2020-05-01,Monthly,21.29,22801808,57.95,Rural
+Andhra Pradesh,2020-05-01,Monthly,31.94,1851161,40.85,Urban
+Arunachal Pradesh,2020-05-01,Monthly,30.44,44402450,54.74,Rural
+Arunachal Pradesh,2020-05-01,Monthly,31.38,13210223,47.2,Urban
+Assam,2020-05-01,Monthly,26.74,5303677,62.1,Rural
+Assam,2020-05-01,Monthly,36.01,24005168,40.26,Urban
+Bihar,2020-05-01,Monthly,26.21,18696350,47.08,Rural
+Bihar,2020-05-01,Monthly,37.47,45872775,46.17,Urban
+Chhattisgarh,2020-05-01,Monthly,21.6,39879284,43.36,Rural
+Chhattisgarh,2020-05-01,Monthly,19.23,48084780,47.2,Urban
+Goa,2020-05-01,Monthly,25.43,38625927,46.14,Rural
+Goa,2020-05-01,Monthly,28.41,13019231,58.93,Urban
+Gujarat,2020-05-01,Monthly,16.61,6887774,52.2,Rural
+Gujarat,2020-05-01,Monthly,19.49,18809715,55.18,Urban
+Haryana,2020-05-01,Monthly,26.4,47420350,42.9,Rural
+Haryana,2020-05-01,Monthly,27.19,49507518,53.01,Urban
+Himachal Pradesh,2020-05-01,Monthly,19.3,23327776,51.63,Rural
+Himachal Pradesh,2020-05-01,Monthly,25.62,8539769,42.11,Urban
+Jharkhand,2020-05-01,Monthly,32.71,12370810,42.14,Rural
+Jharkhand,2020-05-01,Monthly,36.57,28639012,48.99,Urban
+Karnataka,2020-05-01,Monthly,20.68,35833105,50.39,Rural
+Karnataka,2020-05-01,Monthly,23.07,17423519,46.27,Urban
+Kerala,2020-05-01,Monthly,34.99,6683860,36.36,Rural
+Kerala,2020-05-01,Monthly,36.41,35321874,53.45,Urban
+Madhya Pradesh,2020-05-01,Monthly,34.29,15465494,53.79,Rural
+Madhya Pradesh,2020-05-01,Monthly,33.44,40651128,48.15,Urban
+Maharashtra,2020-05-01,Monthly,23.1,12765518,48.97,Rural
+Maharashtra,2020-05-01,Monthly,27.31,38434360,53.25,Urban
+Manipur,2020-05-01,Monthly,16.88,20631335,41.0,Rural
+Manipur,2020-05-01,Monthly,17.61,26619046,38.76,Urban
+Meghalaya,2020-05-01,Monthly,23.74,15094164,60.05,Rural
+Meghalaya,2020-05-01,Monthly,28.1,28963733,36.98,Urban
+Mizoram,2020-05-01,Monthly,15.87,42313512,43.48,Rural
+Mizoram,2020-05-01,Monthly,25.62,49388951,35.9,Urban
+Nagaland,2020-05-01,Monthly,30.59,16214586,53.34,Rural
+Nagaland,2020-05-01,Monthly,30.94,22688293,43.87,Urban
+Odisha,2020-05-01,Monthly,24.91,29618453,43.32,Rural
+Odisha,2020-05-01,Monthly,26.75,44960377,48.67,Urban
+Punjab,2020-05-01,Monthly,21.87,25626669,58.83,Rural
+Punjab,2020-05-01,Monthly,23.18,8001837,37.37,Urban
+Rajasthan,2020-05-01,Monthly,24.52,28688743,51.23,Rural
+Rajasthan,2020-05-01,Monthly,34.68,7427095,46.18,Urban
+Sikkim,2020-05-01,Monthly,24.65,43293719,45.24,Rural
+Sikkim,2020-05-01,Monthly,21.72,30990398,50.05,Urban
+Tamil Nadu,2020-05-01,Monthly,20.01,6055769,54.43,Rural
+Tamil Nadu,2020-05-01,Monthly,22.37,23838482,62.13,Urban
+Telangana,2020-05-01,Monthly,25.48,42175390,45.7,Rural
+Telangana,2020-05-01,Monthly,30.92,6918806,43.97,Urban
+Tripura,2020-05-01,Monthly,20.3,12685762,45.26,Rural
+Tripura,2020-05-01,Monthly,26.49,13129712,59.67,Urban
+Uttar Pradesh,2020-05-01,Monthly,23.55,45144380,49.78,Rural
+Uttar Pradesh,2020-05-01,Monthly,29.86,11015667,57.02,Urban
+Uttarakhand,2020-05-01,Monthly,20.24,49883781,62.07,Rural
+Uttarakhand,2020-05-01,Monthly,23.32,11356675,52.44,Urban
+West Bengal,2020-05-01,Monthly,19.82,34335234,47.33,Rural
+West Bengal,2020-05-01,Monthly,30.09,23158515,35.32,Urban
+Andaman & Nicobar Island,2020-05-01,Monthly,29.41,47629174,45.85,Rural
+Andaman & Nicobar Island,2020-05-01,Monthly,24.77,30864805,41.44,Urban
+Chandigarh,2020-05-01,Monthly,13.97,6125819,53.51,Rural
+Chandigarh,2020-05-01,Monthly,26.79,19520171,38.1,Urban
+Dadra and Nagar Haveli,2020-05-01,Monthly,20.48,4503548,42.39,Rural
+Dadra and Nagar Haveli,2020-05-01,Monthly,29.35,42535944,35.95,Urban
+Daman & Diu,2020-05-01,Monthly,22.61,28171358,36.58,Rural
+Daman & Diu,2020-05-01,Monthly,25.65,21633014,41.55,Urban
+Delhi,2020-05-01,Monthly,23.22,6422569,45.78,Rural
+Delhi,2020-05-01,Monthly,26.27,36202256,37.29,Urban
+Jammu & Kashmir,2020-05-01,Monthly,34.94,22092112,44.85,Rural
+Jammu & Kashmir,2020-05-01,Monthly,31.43,29189328,60.04,Urban
+Lakshadweep,2020-05-01,Monthly,29.22,47374413,46.43,Rural
+Lakshadweep,2020-05-01,Monthly,39.19,48775541,57.86,Urban
+Puducherry,2020-05-01,Monthly,31.3,5858939,38.56,Rural
+Puducherry,2020-05-01,Monthly,37.29,2383640,53.05,Urban
+Andhra Pradesh,2020-06-01,Monthly,26.36,1685503,53.58,Rural
+Andhra Pradesh,2020-06-01,Monthly,23.32,27744056,56.44,Urban
+Arunachal Pradesh,2020-06-01,Monthly,24.11,15692370,58.21,Rural
+Arunachal Pradesh,2020-06-01,Monthly,28.42,26061794,37.3,Urban
+Assam,2020-06-01,Monthly,23.51,24703983,36.4,Rural
+Assam,2020-06-01,Monthly,29.75,3906492,46.2,Urban
+Bihar,2020-06-01,Monthly,21.96,30731980,50.95,Rural
+Bihar,2020-06-01,Monthly,28.96,33676719,41.51,Urban
+Chhattisgarh,2020-06-01,Monthly,16.02,5290447,36.26,Rural
+Chhattisgarh,2020-06-01,Monthly,22.01,12386719,61.38,Urban
+Goa,2020-06-01,Monthly,19.63,22444808,44.39,Rural
+Goa,2020-06-01,Monthly,25.71,15342726,63.03,Urban
+Gujarat,2020-06-01,Monthly,23.66,11298825,44.44,Rural
+Gujarat,2020-06-01,Monthly,17.22,29273372,46.95,Urban
+Haryana,2020-06-01,Monthly,28.45,35613597,51.21,Rural
+Haryana,2020-06-01,Monthly,37.61,41487405,38.23,Urban
+Himachal Pradesh,2020-06-01,Monthly,26.11,3561913,50.42,Rural
+Himachal Pradesh,2020-06-01,Monthly,26.88,46278419,41.46,Urban
+Jharkhand,2020-06-01,Monthly,32.28,42751338,64.35,Rural
+Jharkhand,2020-06-01,Monthly,36.43,20457475,42.02,Urban
+Karnataka,2020-06-01,Monthly,13.79,14200674,63.4,Rural
+Karnataka,2020-06-01,Monthly,20.08,9796015,53.58,Urban
+Kerala,2020-06-01,Monthly,29.64,40122449,38.61,Rural
+Kerala,2020-06-01,Monthly,38.5,40978774,36.97,Urban
+Madhya Pradesh,2020-06-01,Monthly,32.97,46922006,47.52,Rural
+Madhya Pradesh,2020-06-01,Monthly,26.16,13541175,47.54,Urban
+Maharashtra,2020-06-01,Monthly,22.14,5155304,36.57,Rural
+Maharashtra,2020-06-01,Monthly,19.46,33204847,39.89,Urban
+Manipur,2020-06-01,Monthly,16.49,20708747,36.08,Rural
+Manipur,2020-06-01,Monthly,28.13,46411322,36.18,Urban
+Meghalaya,2020-06-01,Monthly,19.92,23021977,63.4,Rural
+Meghalaya,2020-06-01,Monthly,26.63,6181930,44.19,Urban
+Mizoram,2020-06-01,Monthly,14.11,22691366,35.19,Rural
+Mizoram,2020-06-01,Monthly,20.95,18686426,56.28,Urban
+Nagaland,2020-06-01,Monthly,21.16,13857261,40.83,Rural
+Nagaland,2020-06-01,Monthly,23.84,19235532,59.97,Urban
+Odisha,2020-06-01,Monthly,25.9,21638676,37.63,Rural
+Odisha,2020-06-01,Monthly,21.31,25693539,48.5,Urban
+Punjab,2020-06-01,Monthly,19.42,19978796,61.12,Rural
+Punjab,2020-06-01,Monthly,27.32,38706524,45.03,Urban
+Rajasthan,2020-06-01,Monthly,23.06,41784489,41.26,Rural
+Rajasthan,2020-06-01,Monthly,26.96,20553590,39.62,Urban
+Sikkim,2020-06-01,Monthly,13.85,10472917,38.77,Rural
+Sikkim,2020-06-01,Monthly,17.68,15700387,52.55,Urban
+Tamil Nadu,2020-06-01,Monthly,18.39,32278965,42.79,Rural
+Tamil Nadu,2020-06-01,Monthly,30.07,22753779,44.36,Urban
+Telangana,2020-06-01,Monthly,17.59,1506995,55.17,Rural
+Telangana,2020-06-01,Monthly,29.15,6227528,51.37,Urban
+Tripura,2020-06-01,Monthly,18.5,17760394,45.81,Rural
+Tripura,2020-06-01,Monthly,28.89,22556188,64.69,Urban
+Uttar Pradesh,2020-06-01,Monthly,22.3,34952323,64.32,Rural
+Uttar Pradesh,2020-06-01,Monthly,32.91,14627775,57.85,Urban
+Uttarakhand,2020-06-01,Monthly,19.34,39405257,47.82,Rural
+Uttarakhand,2020-06-01,Monthly,22.71,8438096,50.02,Urban
+West Bengal,2020-06-01,Monthly,25.64,47270592,38.88,Rural
+West Bengal,2020-06-01,Monthly,22.84,41553798,35.49,Urban
+Andaman & Nicobar Island,2020-06-01,Monthly,29.4,13998017,53.07,Rural
+Andaman & Nicobar Island,2020-06-01,Monthly,28.6,5102553,43.63,Urban
+Chandigarh,2020-06-01,Monthly,11.71,12859039,41.79,Rural
+Chandigarh,2020-06-01,Monthly,23.43,49617184,53.76,Urban
+Dadra and Nagar Haveli,2020-06-01,Monthly,28.45,25465875,56.04,Rural
+Dadra and Nagar Haveli,2020-06-01,Monthly,23.83,42997785,52.82,Urban
+Daman & Diu,2020-06-01,Monthly,19.03,28381819,58.32,Rural
+Daman & Diu,2020-06-01,Monthly,25.59,24641763,40.24,Urban
+Delhi,2020-06-01,Monthly,15.39,16211804,59.18,Rural
+Delhi,2020-06-01,Monthly,22.83,42450835,51.92,Urban
+Jammu & Kashmir,2020-06-01,Monthly,28.7,48322239,60.89,Rural
+Jammu & Kashmir,2020-06-01,Monthly,30.69,34691077,56.44,Urban
+Lakshadweep,2020-06-01,Monthly,29.31,42399651,53.16,Rural
+Lakshadweep,2020-06-01,Monthly,32.16,41397740,55.39,Urban
+Puducherry,2020-06-01,Monthly,32.71,24985603,44.77,Rural
+Puducherry,2020-06-01,Monthly,27.03,21901606,35.49,Urban
+Andhra Pradesh,2020-07-01,Monthly,24.92,42675917,38.82,Rural
+Andhra Pradesh,2020-07-01,Monthly,19.76,5013582,37.83,Urban
+Arunachal Pradesh,2020-07-01,Monthly,33.47,42592940,61.83,Rural
+Arunachal Pradesh,2020-07-01,Monthly,35.57,31071551,58.39,Urban
+Assam,2020-07-01,Monthly,20.63,39866902,59.46,Rural
+Assam,2020-07-01,Monthly,34.37,48701715,51.97,Urban
+Bihar,2020-07-01,Monthly,24.63,22384981,54.99,Rural
+Bihar,2020-07-01,Monthly,33.57,30969114,42.21,Urban
+Chhattisgarh,2020-07-01,Monthly,12.82,22569098,59.89,Rural
+Chhattisgarh,2020-07-01,Monthly,27.68,3670492,37.63,Urban
+Goa,2020-07-01,Monthly,12.9,33329598,44.81,Rural
+Goa,2020-07-01,Monthly,20.63,21017857,55.18,Urban
+Gujarat,2020-07-01,Monthly,18.37,32766658,57.16,Rural
+Gujarat,2020-07-01,Monthly,22.49,44752811,55.8,Urban
+Haryana,2020-07-01,Monthly,30.96,45277522,56.91,Rural
+Haryana,2020-07-01,Monthly,33.85,8845772,35.77,Urban
+Himachal Pradesh,2020-07-01,Monthly,23.5,27668885,41.98,Rural
+Himachal Pradesh,2020-07-01,Monthly,24.32,18935559,63.9,Urban
+Jharkhand,2020-07-01,Monthly,23.25,44484059,58.15,Rural
+Jharkhand,2020-07-01,Monthly,31.22,19434799,38.16,Urban
+Karnataka,2020-07-01,Monthly,16.08,33502170,62.98,Rural
+Karnataka,2020-07-01,Monthly,20.77,27463506,55.68,Urban
+Kerala,2020-07-01,Monthly,27.34,32397440,64.31,Rural
+Kerala,2020-07-01,Monthly,32.88,46905971,56.91,Urban
+Madhya Pradesh,2020-07-01,Monthly,25.62,11463128,56.01,Rural
+Madhya Pradesh,2020-07-01,Monthly,36.63,40418507,45.76,Urban
+Maharashtra,2020-07-01,Monthly,23.09,17268917,53.84,Rural
+Maharashtra,2020-07-01,Monthly,29.12,19167814,48.63,Urban
+Manipur,2020-07-01,Monthly,17.67,3455918,45.37,Rural
+Manipur,2020-07-01,Monthly,25.55,49018898,37.3,Urban
+Meghalaya,2020-07-01,Monthly,14.56,21465389,45.64,Rural
+Meghalaya,2020-07-01,Monthly,20.8,25787022,48.56,Urban
+Mizoram,2020-07-01,Monthly,25.44,28156985,36.84,Rural
+Mizoram,2020-07-01,Monthly,29.8,13901865,56.91,Urban
+Nagaland,2020-07-01,Monthly,18.55,35603398,50.76,Rural
+Nagaland,2020-07-01,Monthly,22.29,38771226,45.14,Urban
+Odisha,2020-07-01,Monthly,16.67,46499011,41.26,Rural
+Odisha,2020-07-01,Monthly,20.46,24584256,36.26,Urban
+Punjab,2020-07-01,Monthly,17.76,5961914,55.35,Rural
+Punjab,2020-07-01,Monthly,24.37,34223032,46.89,Urban
+Rajasthan,2020-07-01,Monthly,22.06,47800058,46.15,Rural
+Rajasthan,2020-07-01,Monthly,29.88,35524710,63.19,Urban
+Sikkim,2020-07-01,Monthly,21.98,9855197,44.45,Rural
+Sikkim,2020-07-01,Monthly,25.7,41966411,59.86,Urban
+Tamil Nadu,2020-07-01,Monthly,23.65,46525374,61.25,Rural
+Tamil Nadu,2020-07-01,Monthly,29.66,23671084,46.82,Urban
+Telangana,2020-07-01,Monthly,22.26,4354513,52.42,Rural
+Telangana,2020-07-01,Monthly,31.49,2613560,61.85,Urban
+Tripura,2020-07-01,Monthly,18.6,35390420,35.39,Rural
+Tripura,2020-07-01,Monthly,24.13,19866922,38.97,Urban
+Uttar Pradesh,2020-07-01,Monthly,25.26,34030069,38.81,Rural
+Uttar Pradesh,2020-07-01,Monthly,28.49,27656465,46.5,Urban
+Uttarakhand,2020-07-01,Monthly,14.91,35306425,48.23,Rural
+Uttarakhand,2020-07-01,Monthly,19.13,41170352,50.11,Urban
+West Bengal,2020-07-01,Monthly,16.07,34891894,42.42,Rural
+West Bengal,2020-07-01,Monthly,30.39,36985062,53.15,Urban
+Andaman & Nicobar Island,2020-07-01,Monthly,21.82,31535317,36.79,Rural
+Andaman & Nicobar Island,2020-07-01,Monthly,31.09,10079860,50.7,Urban
+Chandigarh,2020-07-01,Monthly,12.9,19613148,35.37,Rural
+Chandigarh,2020-07-01,Monthly,16.55,35009865,41.07,Urban
+Dadra and Nagar Haveli,2020-07-01,Monthly,23.04,37785218,46.48,Rural
+Dadra and Nagar Haveli,2020-07-01,Monthly,32.13,21193619,49.23,Urban
+Daman & Diu,2020-07-01,Monthly,12.51,21720655,51.98,Rural
+Daman & Diu,2020-07-01,Monthly,26.58,48238971,42.74,Urban
+Delhi,2020-07-01,Monthly,10.15,10734409,63.38,Rural
+Delhi,2020-07-01,Monthly,26.1,9351184,58.89,Urban
+Jammu & Kashmir,2020-07-01,Monthly,31.63,23034602,55.72,Rural
+Jammu & Kashmir,2020-07-01,Monthly,36.43,1420888,39.28,Urban
+Lakshadweep,2020-07-01,Monthly,27.47,18984955,40.1,Rural
+Lakshadweep,2020-07-01,Monthly,28.27,13977207,47.32,Urban
+Puducherry,2020-07-01,Monthly,26.9,32123936,35.67,Rural
+Puducherry,2020-07-01,Monthly,37.13,44714543,63.7,Urban
+Andhra Pradesh,2020-08-01,Monthly,20.95,11832477,49.71,Rural
+Andhra Pradesh,2020-08-01,Monthly,21.44,18608851,40.37,Urban
+Arunachal Pradesh,2020-08-01,Monthly,32.54,28229553,44.96,Rural
+Arunachal Pradesh,2020-08-01,Monthly,37.49,12791470,45.5,Urban
+Assam,2020-08-01,Monthly,28.92,26372075,49.7,Rural
+Assam,2020-08-01,Monthly,31.11,23797226,64.35,Urban
+Bihar,2020-08-01,Monthly,19.32,31174939,47.6,Rural
+Bihar,2020-08-01,Monthly,29.43,20270546,50.66,Urban
+Chhattisgarh,2020-08-01,Monthly,12.49,29001447,51.46,Rural
+Chhattisgarh,2020-08-01,Monthly,20.89,18122646,52.06,Urban
+Goa,2020-08-01,Monthly,13.17,42689772,38.99,Rural
+Goa,2020-08-01,Monthly,17.85,40897301,61.39,Urban
+Gujarat,2020-08-01,Monthly,22.04,47794079,45.73,Rural
+Gujarat,2020-08-01,Monthly,20.25,41488398,39.84,Urban
+Haryana,2020-08-01,Monthly,28.71,30988305,37.07,Rural
+Haryana,2020-08-01,Monthly,36.58,20501490,45.64,Urban
+Himachal Pradesh,2020-08-01,Monthly,25.73,33010888,57.34,Rural
+Himachal Pradesh,2020-08-01,Monthly,26.96,36457556,57.05,Urban
+Jharkhand,2020-08-01,Monthly,25.6,49674916,62.36,Rural
+Jharkhand,2020-08-01,Monthly,23.87,28992091,50.41,Urban
+Karnataka,2020-08-01,Monthly,13.0,19794744,42.28,Rural
+Karnataka,2020-08-01,Monthly,14.45,27584138,52.54,Urban
+Kerala,2020-08-01,Monthly,34.04,3928785,56.43,Rural
+Kerala,2020-08-01,Monthly,30.13,2612119,50.64,Urban
+Madhya Pradesh,2020-08-01,Monthly,31.85,1143704,44.48,Rural
+Madhya Pradesh,2020-08-01,Monthly,33.29,34493714,53.35,Urban
+Maharashtra,2020-08-01,Monthly,15.11,36951072,43.06,Rural
+Maharashtra,2020-08-01,Monthly,17.67,42801105,44.19,Urban
+Manipur,2020-08-01,Monthly,17.21,26966431,59.95,Rural
+Manipur,2020-08-01,Monthly,19.41,19561310,40.15,Urban
+Meghalaya,2020-08-01,Monthly,17.48,42608947,45.81,Rural
+Meghalaya,2020-08-01,Monthly,22.34,38597374,60.9,Urban
+Mizoram,2020-08-01,Monthly,16.39,20996814,39.61,Rural
+Mizoram,2020-08-01,Monthly,27.42,24165174,54.88,Urban
+Nagaland,2020-08-01,Monthly,26.34,15260995,64.91,Rural
+Nagaland,2020-08-01,Monthly,29.3,26646174,38.99,Urban
+Odisha,2020-08-01,Monthly,22.65,27592372,35.03,Rural
+Odisha,2020-08-01,Monthly,30.01,39624553,60.77,Urban
+Punjab,2020-08-01,Monthly,18.42,35533367,36.21,Rural
+Punjab,2020-08-01,Monthly,24.08,37955893,47.32,Urban
+Rajasthan,2020-08-01,Monthly,20.36,47984860,44.1,Rural
+Rajasthan,2020-08-01,Monthly,31.29,2003510,39.54,Urban
+Sikkim,2020-08-01,Monthly,12.7,46453804,55.15,Rural
+Sikkim,2020-08-01,Monthly,23.83,31147291,41.2,Urban
+Tamil Nadu,2020-08-01,Monthly,18.84,20729269,44.4,Rural
+Tamil Nadu,2020-08-01,Monthly,23.55,33880341,47.16,Urban
+Telangana,2020-08-01,Monthly,18.09,13896471,59.76,Rural
+Telangana,2020-08-01,Monthly,27.41,49236011,61.91,Urban
+Tripura,2020-08-01,Monthly,24.58,8725166,43.02,Rural
+Tripura,2020-08-01,Monthly,28.46,19386641,44.51,Urban
+Uttar Pradesh,2020-08-01,Monthly,29.65,17465417,57.94,Rural
+Uttar Pradesh,2020-08-01,Monthly,26.58,13124055,37.93,Urban
+Uttarakhand,2020-08-01,Monthly,21.97,22904535,41.94,Rural
+Uttarakhand,2020-08-01,Monthly,18.85,40394173,44.36,Urban
+West Bengal,2020-08-01,Monthly,25.97,27043575,42.07,Rural
+West Bengal,2020-08-01,Monthly,32.04,36432211,43.68,Urban
+Andaman & Nicobar Island,2020-08-01,Monthly,26.33,27681333,42.57,Rural
+Andaman & Nicobar Island,2020-08-01,Monthly,32.16,45112108,36.61,Urban
+Chandigarh,2020-08-01,Monthly,19.46,37065451,40.84,Rural
+Chandigarh,2020-08-01,Monthly,23.68,21485417,51.47,Urban
+Dadra and Nagar Haveli,2020-08-01,Monthly,20.1,46367678,49.32,Rural
+Dadra and Nagar Haveli,2020-08-01,Monthly,32.72,7174943,62.97,Urban
+Daman & Diu,2020-08-01,Monthly,22.23,11782063,55.91,Rural
+Daman & Diu,2020-08-01,Monthly,18.08,19380560,44.13,Urban
+Delhi,2020-08-01,Monthly,10.59,2381710,37.13,Rural
+Delhi,2020-08-01,Monthly,19.08,14406769,53.94,Urban
+Jammu & Kashmir,2020-08-01,Monthly,26.58,11723679,52.48,Rural
+Jammu & Kashmir,2020-08-01,Monthly,37.9,23611827,51.33,Urban
+Lakshadweep,2020-08-01,Monthly,33.33,2467256,40.15,Rural
+Lakshadweep,2020-08-01,Monthly,27.73,41667078,61.4,Urban
+Puducherry,2020-08-01,Monthly,25.72,27328410,42.5,Rural
+Puducherry,2020-08-01,Monthly,25.47,30619149,61.08,Urban
+Andhra Pradesh,2020-09-01,Monthly,18.36,23004757,40.87,Rural
+Andhra Pradesh,2020-09-01,Monthly,27.09,35884217,55.21,Urban
+Arunachal Pradesh,2020-09-01,Monthly,23.82,10878917,44.35,Rural
+Arunachal Pradesh,2020-09-01,Monthly,36.59,42245764,62.62,Urban
+Assam,2020-09-01,Monthly,21.96,1975112,51.61,Rural
+Assam,2020-09-01,Monthly,28.78,1614101,57.27,Urban
+Bihar,2020-09-01,Monthly,19.35,38197920,56.17,Rural
+Bihar,2020-09-01,Monthly,24.91,34499260,45.46,Urban
+Chhattisgarh,2020-09-01,Monthly,16.55,6276776,57.48,Rural
+Chhattisgarh,2020-09-01,Monthly,26.55,30873750,57.51,Urban
+Goa,2020-09-01,Monthly,13.62,21256880,48.33,Rural
+Goa,2020-09-01,Monthly,23.16,39199721,61.32,Urban
+Gujarat,2020-09-01,Monthly,18.72,16962977,48.82,Rural
+Gujarat,2020-09-01,Monthly,25.41,36324049,64.61,Urban
+Haryana,2020-09-01,Monthly,30.08,34331693,46.96,Rural
+Haryana,2020-09-01,Monthly,33.88,7227740,56.19,Urban
+Himachal Pradesh,2020-09-01,Monthly,21.8,40537791,62.12,Rural
+Himachal Pradesh,2020-09-01,Monthly,21.5,33273223,44.23,Urban
+Jharkhand,2020-09-01,Monthly,21.7,44426742,41.72,Rural
+Jharkhand,2020-09-01,Monthly,25.91,5928476,61.28,Urban
+Karnataka,2020-09-01,Monthly,18.19,2193502,45.18,Rural
+Karnataka,2020-09-01,Monthly,21.43,41411257,43.94,Urban
+Kerala,2020-09-01,Monthly,26.5,43548791,43.51,Rural
+Kerala,2020-09-01,Monthly,29.75,23046177,62.28,Urban
+Madhya Pradesh,2020-09-01,Monthly,22.78,1006464,63.66,Rural
+Madhya Pradesh,2020-09-01,Monthly,28.36,2161140,39.17,Urban
+Maharashtra,2020-09-01,Monthly,15.77,27557403,58.08,Rural
+Maharashtra,2020-09-01,Monthly,26.82,13679338,35.43,Urban
+Manipur,2020-09-01,Monthly,20.93,16927403,43.67,Rural
+Manipur,2020-09-01,Monthly,19.97,12577795,57.64,Urban
+Meghalaya,2020-09-01,Monthly,17.93,30092273,44.31,Rural
+Meghalaya,2020-09-01,Monthly,21.91,22879583,47.34,Urban
+Mizoram,2020-09-01,Monthly,20.73,11149777,41.62,Rural
+Mizoram,2020-09-01,Monthly,18.44,36919257,41.3,Urban
+Nagaland,2020-09-01,Monthly,19.82,28694298,63.43,Rural
+Nagaland,2020-09-01,Monthly,22.1,5405113,38.26,Urban
+Odisha,2020-09-01,Monthly,27.58,11071586,53.83,Rural
+Odisha,2020-09-01,Monthly,20.6,24175713,48.51,Urban
+Punjab,2020-09-01,Monthly,19.73,39918430,59.25,Rural
+Punjab,2020-09-01,Monthly,18.04,29621824,51.86,Urban
+Rajasthan,2020-09-01,Monthly,25.47,12669729,55.66,Rural
+Rajasthan,2020-09-01,Monthly,28.43,33054203,38.97,Urban
+Sikkim,2020-09-01,Monthly,12.39,10320383,62.99,Rural
+Sikkim,2020-09-01,Monthly,20.87,45914719,45.88,Urban
+Tamil Nadu,2020-09-01,Monthly,22.56,18453553,49.18,Rural
+Tamil Nadu,2020-09-01,Monthly,20.18,8166065,61.51,Urban
+Telangana,2020-09-01,Monthly,17.06,39078537,56.76,Rural
+Telangana,2020-09-01,Monthly,23.07,39423668,46.6,Urban
+Tripura,2020-09-01,Monthly,15.69,20654884,60.47,Rural
+Tripura,2020-09-01,Monthly,23.22,48998971,38.7,Urban
+Uttar Pradesh,2020-09-01,Monthly,23.64,41710838,43.47,Rural
+Uttar Pradesh,2020-09-01,Monthly,25.99,7931344,40.86,Urban
+Uttarakhand,2020-09-01,Monthly,13.29,43192304,38.45,Rural
+Uttarakhand,2020-09-01,Monthly,16.02,9625146,57.14,Urban
+West Bengal,2020-09-01,Monthly,22.88,36341284,61.18,Rural
+West Bengal,2020-09-01,Monthly,19.61,13925465,47.71,Urban
+Andaman & Nicobar Island,2020-09-01,Monthly,21.05,21072116,40.71,Rural
+Andaman & Nicobar Island,2020-09-01,Monthly,32.43,29705554,52.07,Urban
+Chandigarh,2020-09-01,Monthly,18.06,21279862,59.99,Rural
+Chandigarh,2020-09-01,Monthly,26.03,44096931,63.23,Urban
+Dadra and Nagar Haveli,2020-09-01,Monthly,25.31,6539004,57.34,Rural
+Dadra and Nagar Haveli,2020-09-01,Monthly,27.06,19890264,47.06,Urban
+Daman & Diu,2020-09-01,Monthly,20.47,43216581,54.04,Rural
+Daman & Diu,2020-09-01,Monthly,17.07,2615181,51.37,Urban
+Delhi,2020-09-01,Monthly,12.87,24544531,41.48,Rural
+Delhi,2020-09-01,Monthly,24.54,23130585,63.71,Urban
+Jammu & Kashmir,2020-09-01,Monthly,27.87,41477227,51.07,Rural
+Jammu & Kashmir,2020-09-01,Monthly,33.36,38784445,48.4,Urban
+Lakshadweep,2020-09-01,Monthly,24.3,48135997,39.15,Rural
+Lakshadweep,2020-09-01,Monthly,34.13,41228538,63.16,Urban
+Puducherry,2020-09-01,Monthly,26.55,48516431,44.28,Rural
+Puducherry,2020-09-01,Monthly,35.61,1221421,37.05,Urban
+Andhra Pradesh,2020-10-01,Monthly,12.85,14938810,53.42,Rural
+Andhra Pradesh,2020-10-01,Monthly,13.08,19194407,49.2,Urban
+Arunachal Pradesh,2020-10-01,Monthly,21.62,43990186,37.53,Rural
+Arunachal Pradesh,2020-10-01,Monthly,21.65,37547652,40.45,Urban
+Assam,2020-10-01,Monthly,15.74,18599780,38.57,Rural
+Assam,2020-10-01,Monthly,16.92,23435781,41.35,Urban
+Bihar,2020-10-01,Monthly,11.63,29870249,55.01,Rural
+Bihar,2020-10-01,Monthly,15.99,3126861,55.89,Urban
+Chhattisgarh,2020-10-01,Monthly,5.9,40262729,56.78,Rural
+Chhattisgarh,2020-10-01,Monthly,8.7,26340861,59.35,Urban
+Goa,2020-10-01,Monthly,8.4,34201272,64.09,Rural
+Goa,2020-10-01,Monthly,13.86,4129985,38.64,Urban
+Gujarat,2020-10-01,Monthly,7.2,13184842,53.7,Rural
+Gujarat,2020-10-01,Monthly,10.12,24239496,47.24,Urban
+Haryana,2020-10-01,Monthly,16.64,3781652,59.16,Rural
+Haryana,2020-10-01,Monthly,19.21,30383132,46.57,Urban
+Himachal Pradesh,2020-10-01,Monthly,14.3,36398485,51.75,Rural
+Himachal Pradesh,2020-10-01,Monthly,17.49,48213222,61.8,Urban
+Jharkhand,2020-10-01,Monthly,15.55,36607845,36.1,Rural
+Jharkhand,2020-10-01,Monthly,18.5,36211819,60.57,Urban
+Karnataka,2020-10-01,Monthly,3.14,3604325,49.55,Rural
+Karnataka,2020-10-01,Monthly,6.9,16940295,45.12,Urban
+Kerala,2020-10-01,Monthly,16.88,29500768,47.87,Rural
+Kerala,2020-10-01,Monthly,19.12,16860467,60.12,Urban
+Madhya Pradesh,2020-10-01,Monthly,15.61,14409459,46.34,Rural
+Madhya Pradesh,2020-10-01,Monthly,22.92,43242890,58.76,Urban
+Maharashtra,2020-10-01,Monthly,6.36,2398558,36.35,Rural
+Maharashtra,2020-10-01,Monthly,11.12,2045716,42.53,Urban
+Manipur,2020-10-01,Monthly,6.92,7115762,52.33,Rural
+Manipur,2020-10-01,Monthly,11.31,19475629,45.51,Urban
+Meghalaya,2020-10-01,Monthly,8.54,5170163,64.8,Rural
+Meghalaya,2020-10-01,Monthly,14.61,10190617,60.95,Urban
+Mizoram,2020-10-01,Monthly,9.51,25783762,55.56,Rural
+Mizoram,2020-10-01,Monthly,13.3,34400086,42.96,Urban
+Nagaland,2020-10-01,Monthly,10.73,17856056,49.57,Rural
+Nagaland,2020-10-01,Monthly,18.63,5243460,39.94,Urban
+Odisha,2020-10-01,Monthly,8.08,38010105,50.44,Rural
+Odisha,2020-10-01,Monthly,12.59,2731530,57.3,Urban
+Punjab,2020-10-01,Monthly,10.11,46316734,55.49,Rural
+Punjab,2020-10-01,Monthly,16.8,10057483,38.78,Urban
+Rajasthan,2020-10-01,Monthly,14.16,21777956,51.12,Rural
+Rajasthan,2020-10-01,Monthly,17.36,3080563,53.71,Urban
+Sikkim,2020-10-01,Monthly,4.45,12065982,55.09,Rural
+Sikkim,2020-10-01,Monthly,10.36,5861282,44.03,Urban
+Tamil Nadu,2020-10-01,Monthly,7.56,31234634,55.87,Rural
+Tamil Nadu,2020-10-01,Monthly,17.55,48828630,44.79,Urban
+Telangana,2020-10-01,Monthly,10.13,2760399,45.26,Rural
+Telangana,2020-10-01,Monthly,17.3,46027943,51.96,Urban
+Tripura,2020-10-01,Monthly,8.96,18846628,44.05,Rural
+Tripura,2020-10-01,Monthly,12.71,24043592,51.15,Urban
+Uttar Pradesh,2020-10-01,Monthly,19.88,38347524,64.31,Rural
+Uttar Pradesh,2020-10-01,Monthly,18.3,34389158,63.24,Urban
+Uttarakhand,2020-10-01,Monthly,9.8,43699587,53.86,Rural
+Uttarakhand,2020-10-01,Monthly,10.45,11599528,57.96,Urban
+West Bengal,2020-10-01,Monthly,15.75,18914533,44.31,Rural
+West Bengal,2020-10-01,Monthly,15.62,34853621,43.48,Urban
+Andaman & Nicobar Island,2020-10-01,Monthly,13.59,44631164,60.52,Rural
+Andaman & Nicobar Island,2020-10-01,Monthly,18.84,49633341,41.56,Urban
+Chandigarh,2020-10-01,Monthly,4.64,36839230,48.34,Rural
+Chandigarh,2020-10-01,Monthly,12.74,42151145,62.73,Urban
+Dadra and Nagar Haveli,2020-10-01,Monthly,11.68,33181087,45.64,Rural
+Dadra and Nagar Haveli,2020-10-01,Monthly,16.27,46169498,60.97,Urban
+Daman & Diu,2020-10-01,Monthly,9.23,5569146,47.32,Rural
+Daman & Diu,2020-10-01,Monthly,11.43,32581057,63.02,Urban
+Delhi,2020-10-01,Monthly,4.23,2420654,64.37,Rural
+Delhi,2020-10-01,Monthly,11.09,9355425,60.71,Urban
+Jammu & Kashmir,2020-10-01,Monthly,19.03,22437326,48.31,Rural
+Jammu & Kashmir,2020-10-01,Monthly,23.69,48463403,49.26,Urban
+Lakshadweep,2020-10-01,Monthly,21.19,22403259,37.06,Rural
+Lakshadweep,2020-10-01,Monthly,23.65,47876471,56.81,Urban
+Puducherry,2020-10-01,Monthly,18.62,34222862,59.68,Rural
+Puducherry,2020-10-01,Monthly,19.33,48553428,43.73,Urban
+Andhra Pradesh,2020-11-01,Monthly,10.41,23232465,40.27,Rural
+Andhra Pradesh,2020-11-01,Monthly,15.66,20374098,49.15,Urban
+Arunachal Pradesh,2020-11-01,Monthly,16.99,11412577,59.62,Rural
+Arunachal Pradesh,2020-11-01,Monthly,19.28,16485919,49.56,Urban
+Assam,2020-11-01,Monthly,13.94,29116325,45.56,Rural
+Assam,2020-11-01,Monthly,21.96,26451924,37.9,Urban
+Bihar,2020-11-01,Monthly,14.73,35840276,37.38,Rural
+Bihar,2020-11-01,Monthly,14.9,17419897,39.03,Urban
+Chhattisgarh,2020-11-01,Monthly,6.64,39676626,58.51,Rural
+Chhattisgarh,2020-11-01,Monthly,10.5,1562167,61.8,Urban
+Goa,2020-11-01,Monthly,6.12,42474142,61.62,Rural
+Goa,2020-11-01,Monthly,16.36,34034169,49.62,Urban
+Gujarat,2020-11-01,Monthly,9.24,25682651,42.88,Rural
+Gujarat,2020-11-01,Monthly,9.84,6584581,63.56,Urban
+Haryana,2020-11-01,Monthly,20.32,35753961,52.36,Rural
+Haryana,2020-11-01,Monthly,20.64,49325784,48.19,Urban
+Himachal Pradesh,2020-11-01,Monthly,13.49,38976172,61.09,Rural
+Himachal Pradesh,2020-11-01,Monthly,17.05,42907567,63.34,Urban
+Jharkhand,2020-11-01,Monthly,15.3,27559312,53.76,Rural
+Jharkhand,2020-11-01,Monthly,22.36,34628663,37.74,Urban
+Karnataka,2020-11-01,Monthly,3.99,37147482,42.73,Rural
+Karnataka,2020-11-01,Monthly,10.14,24231075,57.46,Urban
+Kerala,2020-11-01,Monthly,17.92,14867431,40.07,Rural
+Kerala,2020-11-01,Monthly,25.9,42090756,36.73,Urban
+Madhya Pradesh,2020-11-01,Monthly,19.36,43976919,55.85,Rural
+Madhya Pradesh,2020-11-01,Monthly,21.33,26383992,55.04,Urban
+Maharashtra,2020-11-01,Monthly,6.72,41870096,61.87,Rural
+Maharashtra,2020-11-01,Monthly,10.12,23637832,58.45,Urban
+Manipur,2020-11-01,Monthly,8.44,43333548,59.3,Rural
+Manipur,2020-11-01,Monthly,11.77,25193456,57.52,Urban
+Meghalaya,2020-11-01,Monthly,6.45,44757670,50.33,Rural
+Meghalaya,2020-11-01,Monthly,11.67,7356895,52.14,Urban
+Mizoram,2020-11-01,Monthly,12.31,37956587,48.5,Rural
+Mizoram,2020-11-01,Monthly,15.64,17077985,46.16,Urban
+Nagaland,2020-11-01,Monthly,8.79,34007610,56.55,Rural
+Nagaland,2020-11-01,Monthly,14.07,26113778,63.74,Urban
+Odisha,2020-11-01,Monthly,10.84,46052863,48.3,Rural
+Odisha,2020-11-01,Monthly,14.44,45964074,40.19,Urban
+Punjab,2020-11-01,Monthly,8.13,11391619,59.65,Rural
+Punjab,2020-11-01,Monthly,11.27,14457080,36.44,Urban
+Rajasthan,2020-11-01,Monthly,17.03,31978633,50.67,Rural
+Rajasthan,2020-11-01,Monthly,20.39,22825552,42.25,Urban
+Sikkim,2020-11-01,Monthly,9.35,45896758,49.88,Rural
+Sikkim,2020-11-01,Monthly,9.92,34144305,52.88,Urban
+Tamil Nadu,2020-11-01,Monthly,11.64,10851205,60.31,Rural
+Tamil Nadu,2020-11-01,Monthly,13.21,2399298,39.01,Urban
+Telangana,2020-11-01,Monthly,14.52,12562817,38.77,Rural
+Telangana,2020-11-01,Monthly,12.35,19798096,43.13,Urban
+Tripura,2020-11-01,Monthly,12.73,30429221,64.29,Rural
+Tripura,2020-11-01,Monthly,18.84,15012674,48.33,Urban
+Uttar Pradesh,2020-11-01,Monthly,14.8,10309239,50.18,Rural
+Uttar Pradesh,2020-11-01,Monthly,23.45,5784973,35.38,Urban
+Uttarakhand,2020-11-01,Monthly,8.92,46664080,56.05,Rural
+Uttarakhand,2020-11-01,Monthly,9.03,13595379,41.78,Urban
+West Bengal,2020-11-01,Monthly,10.82,13182338,43.82,Rural
+West Bengal,2020-11-01,Monthly,17.44,36513047,62.29,Urban
+Andaman & Nicobar Island,2020-11-01,Monthly,17.02,21779977,39.69,Rural
+Andaman & Nicobar Island,2020-11-01,Monthly,21.5,25776015,52.08,Urban
+Chandigarh,2020-11-01,Monthly,3.47,15886781,61.67,Rural
+Chandigarh,2020-11-01,Monthly,9.4,29872553,56.43,Urban
+Dadra and Nagar Haveli,2020-11-01,Monthly,13.84,34391685,40.45,Rural
+Dadra and Nagar Haveli,2020-11-01,Monthly,17.88,45280248,36.58,Urban
+Daman & Diu,2020-11-01,Monthly,6.32,9377900,61.03,Rural
+Daman & Diu,2020-11-01,Monthly,13.72,45033093,44.05,Urban
+Delhi,2020-11-01,Monthly,8.24,33242032,60.03,Rural
+Delhi,2020-11-01,Monthly,12.69,25835123,42.97,Urban
+Jammu & Kashmir,2020-11-01,Monthly,21.4,31680437,37.44,Rural
+Jammu & Kashmir,2020-11-01,Monthly,22.16,49984542,43.9,Urban
+Lakshadweep,2020-11-01,Monthly,17.59,30678949,39.37,Rural
+Lakshadweep,2020-11-01,Monthly,25.32,46893516,49.02,Urban
+Puducherry,2020-11-01,Monthly,15.37,1261420,57.27,Rural
+Puducherry,2020-11-01,Monthly,22.17,14930333,38.37,Urban
+Andhra Pradesh,2020-12-01,Monthly,8.3,44156020,39.01,Rural
+Andhra Pradesh,2020-12-01,Monthly,14.49,38118939,53.31,Urban
+Arunachal Pradesh,2020-12-01,Monthly,21.07,7637448,62.97,Rural
+Arunachal Pradesh,2020-12-01,Monthly,25.98,47709629,42.91,Urban
+Assam,2020-12-01,Monthly,16.04,36448852,47.24,Rural
+Assam,2020-12-01,Monthly,20.34,26858113,36.96,Urban
+Bihar,2020-12-01,Monthly,17.63,15387810,51.18,Rural
+Bihar,2020-12-01,Monthly,18.22,10669504,62.35,Urban
+Chhattisgarh,2020-12-01,Monthly,7.98,8467133,56.04,Rural
+Chhattisgarh,2020-12-01,Monthly,11.88,36332676,60.75,Urban
+Goa,2020-12-01,Monthly,7.66,42248852,36.98,Rural
+Goa,2020-12-01,Monthly,14.05,3941616,64.43,Urban
+Gujarat,2020-12-01,Monthly,8.49,44190526,43.04,Rural
+Gujarat,2020-12-01,Monthly,10.54,2079037,55.01,Urban
+Haryana,2020-12-01,Monthly,15.99,43852161,55.12,Rural
+Haryana,2020-12-01,Monthly,24.6,45152505,52.18,Urban
+Himachal Pradesh,2020-12-01,Monthly,12.34,38148256,51.52,Rural
+Himachal Pradesh,2020-12-01,Monthly,17.25,35912788,42.63,Urban
+Jharkhand,2020-12-01,Monthly,18.92,30550065,45.27,Rural
+Jharkhand,2020-12-01,Monthly,20.7,29546713,57.59,Urban
+Karnataka,2020-12-01,Monthly,7.71,46195812,36.71,Rural
+Karnataka,2020-12-01,Monthly,11.29,9045391,50.76,Urban
+Kerala,2020-12-01,Monthly,16.06,45667482,43.23,Rural
+Kerala,2020-12-01,Monthly,21.26,4665842,42.81,Urban
+Madhya Pradesh,2020-12-01,Monthly,20.72,11689065,41.18,Rural
+Madhya Pradesh,2020-12-01,Monthly,21.92,5768026,55.82,Urban
+Maharashtra,2020-12-01,Monthly,8.56,15375753,50.39,Rural
+Maharashtra,2020-12-01,Monthly,13.37,2913980,59.39,Urban
+Manipur,2020-12-01,Monthly,10.3,1653817,54.81,Rural
+Manipur,2020-12-01,Monthly,15.09,5108949,57.43,Urban
+Meghalaya,2020-12-01,Monthly,11.64,8138512,47.96,Rural
+Meghalaya,2020-12-01,Monthly,8.92,4486444,52.39,Urban
+Mizoram,2020-12-01,Monthly,7.83,5330453,53.64,Rural
+Mizoram,2020-12-01,Monthly,12.24,37891072,35.44,Urban
+Nagaland,2020-12-01,Monthly,16.66,15514418,41.99,Rural
+Nagaland,2020-12-01,Monthly,14.93,31183393,52.81,Urban
+Odisha,2020-12-01,Monthly,13.42,40385484,64.52,Rural
+Odisha,2020-12-01,Monthly,13.56,47377961,36.66,Urban
+Punjab,2020-12-01,Monthly,10.99,17091184,61.87,Rural
+Punjab,2020-12-01,Monthly,11.71,2343054,41.17,Urban
+Rajasthan,2020-12-01,Monthly,15.7,36283619,40.71,Rural
+Rajasthan,2020-12-01,Monthly,17.74,2330363,40.65,Urban
+Sikkim,2020-12-01,Monthly,6.88,4257983,47.7,Rural
+Sikkim,2020-12-01,Monthly,11.19,42588083,60.2,Urban
+Tamil Nadu,2020-12-01,Monthly,10.49,38297617,45.62,Rural
+Tamil Nadu,2020-12-01,Monthly,15.08,26880085,41.88,Urban
+Telangana,2020-12-01,Monthly,10.03,19322504,47.74,Rural
+Telangana,2020-12-01,Monthly,12.21,19372339,35.21,Urban
+Tripura,2020-12-01,Monthly,11.59,30235129,42.31,Rural
+Tripura,2020-12-01,Monthly,19.0,21884776,58.42,Urban
+Uttar Pradesh,2020-12-01,Monthly,20.92,36509638,41.53,Rural
+Uttar Pradesh,2020-12-01,Monthly,17.62,47951812,57.86,Urban
+Uttarakhand,2020-12-01,Monthly,11.96,13186528,49.22,Rural
+Uttarakhand,2020-12-01,Monthly,15.77,25935997,62.37,Urban
+West Bengal,2020-12-01,Monthly,13.48,3740855,58.74,Rural
+West Bengal,2020-12-01,Monthly,19.23,12516163,53.8,Urban
+Andaman & Nicobar Island,2020-12-01,Monthly,11.99,48474562,47.16,Rural
+Andaman & Nicobar Island,2020-12-01,Monthly,19.64,6531052,52.39,Urban
+Chandigarh,2020-12-01,Monthly,10.76,11404915,62.47,Rural
+Chandigarh,2020-12-01,Monthly,10.25,23226820,39.07,Urban
+Dadra and Nagar Haveli,2020-12-01,Monthly,17.14,27167499,58.45,Rural
+Dadra and Nagar Haveli,2020-12-01,Monthly,16.74,46791484,37.65,Urban
+Daman & Diu,2020-12-01,Monthly,7.71,43567192,56.27,Rural
+Daman & Diu,2020-12-01,Monthly,15.16,36858742,36.63,Urban
+Delhi,2020-12-01,Monthly,4.6,38482526,52.42,Rural
+Delhi,2020-12-01,Monthly,13.0,39739788,60.29,Urban
+Jammu & Kashmir,2020-12-01,Monthly,20.03,9970922,45.82,Rural
+Jammu & Kashmir,2020-12-01,Monthly,25.79,1145693,37.12,Urban
+Lakshadweep,2020-12-01,Monthly,19.05,25840217,54.05,Rural
+Lakshadweep,2020-12-01,Monthly,25.93,5379845,58.89,Urban
+Puducherry,2020-12-01,Monthly,17.97,46330881,42.46,Rural
+Puducherry,2020-12-01,Monthly,24.78,16835732,53.8,Urban
+Andhra Pradesh,2021-01-01,Monthly,8.35,36999345,45.36,Rural
+Andhra Pradesh,2021-01-01,Monthly,14.97,26961735,61.46,Urban
+Arunachal Pradesh,2021-01-01,Monthly,23.56,35743570,47.2,Rural
+Arunachal Pradesh,2021-01-01,Monthly,25.19,14963591,55.69,Urban
+Assam,2021-01-01,Monthly,19.14,41926290,50.54,Rural
+Assam,2021-01-01,Monthly,19.88,4485862,57.39,Urban
+Bihar,2021-01-01,Monthly,12.96,3757398,46.49,Rural
+Bihar,2021-01-01,Monthly,17.92,35231367,42.1,Urban
+Chhattisgarh,2021-01-01,Monthly,9.71,36650069,57.17,Rural
+Chhattisgarh,2021-01-01,Monthly,11.32,43899050,48.44,Urban
+Goa,2021-01-01,Monthly,9.53,49405030,50.22,Rural
+Goa,2021-01-01,Monthly,11.86,25363760,51.98,Urban
+Gujarat,2021-01-01,Monthly,10.13,2659537,52.59,Rural
+Gujarat,2021-01-01,Monthly,12.88,21683593,37.45,Urban
+Haryana,2021-01-01,Monthly,17.98,44269365,63.57,Rural
+Haryana,2021-01-01,Monthly,22.91,29107874,54.11,Urban
+Himachal Pradesh,2021-01-01,Monthly,16.87,35619992,53.69,Rural
+Himachal Pradesh,2021-01-01,Monthly,18.98,24711414,41.61,Urban
+Jharkhand,2021-01-01,Monthly,15.48,32339570,62.98,Rural
+Jharkhand,2021-01-01,Monthly,18.54,31296194,37.53,Urban
+Karnataka,2021-01-01,Monthly,9.21,33999920,56.45,Rural
+Karnataka,2021-01-01,Monthly,11.63,42091400,40.24,Urban
+Kerala,2021-01-01,Monthly,22.13,49088004,64.19,Rural
+Kerala,2021-01-01,Monthly,20.84,28609116,61.77,Urban
+Madhya Pradesh,2021-01-01,Monthly,15.19,16629231,41.62,Rural
+Madhya Pradesh,2021-01-01,Monthly,22.22,16724345,41.36,Urban
+Maharashtra,2021-01-01,Monthly,7.88,14699048,35.59,Rural
+Maharashtra,2021-01-01,Monthly,14.97,12092722,45.16,Urban
+Manipur,2021-01-01,Monthly,7.35,26698073,64.41,Rural
+Manipur,2021-01-01,Monthly,14.87,33845567,53.49,Urban
+Meghalaya,2021-01-01,Monthly,5.64,41158600,53.71,Rural
+Meghalaya,2021-01-01,Monthly,12.14,28423552,47.01,Urban
+Mizoram,2021-01-01,Monthly,15.07,11929691,61.93,Rural
+Mizoram,2021-01-01,Monthly,17.32,40908007,45.24,Urban
+Nagaland,2021-01-01,Monthly,12.2,47287149,59.15,Rural
+Nagaland,2021-01-01,Monthly,20.94,34931656,63.23,Urban
+Odisha,2021-01-01,Monthly,9.56,35003366,54.35,Rural
+Odisha,2021-01-01,Monthly,15.02,32103195,51.09,Urban
+Punjab,2021-01-01,Monthly,11.79,45632802,36.49,Rural
+Punjab,2021-01-01,Monthly,14.84,1821939,51.26,Urban
+Rajasthan,2021-01-01,Monthly,14.69,3500120,50.1,Rural
+Rajasthan,2021-01-01,Monthly,21.16,4932613,44.7,Urban
+Sikkim,2021-01-01,Monthly,11.77,43564498,53.39,Rural
+Sikkim,2021-01-01,Monthly,10.99,40569778,54.29,Urban
+Tamil Nadu,2021-01-01,Monthly,11.41,1398008,59.11,Rural
+Tamil Nadu,2021-01-01,Monthly,17.45,44797300,63.03,Urban
+Telangana,2021-01-01,Monthly,10.87,23579415,51.41,Rural
+Telangana,2021-01-01,Monthly,16.73,49739825,42.82,Urban
+Tripura,2021-01-01,Monthly,12.26,5084591,61.24,Rural
+Tripura,2021-01-01,Monthly,15.3,6354993,35.48,Urban
+Uttar Pradesh,2021-01-01,Monthly,18.22,37674884,42.07,Rural
+Uttar Pradesh,2021-01-01,Monthly,23.51,24081937,38.8,Urban
+Uttarakhand,2021-01-01,Monthly,11.2,25338959,48.54,Rural
+Uttarakhand,2021-01-01,Monthly,11.7,1611868,57.77,Urban
+West Bengal,2021-01-01,Monthly,12.92,25886550,50.41,Rural
+West Bengal,2021-01-01,Monthly,20.92,20065229,50.88,Urban
+Andaman & Nicobar Island,2021-01-01,Monthly,15.33,37899281,49.71,Rural
+Andaman & Nicobar Island,2021-01-01,Monthly,22.26,17391910,51.63,Urban
+Chandigarh,2021-01-01,Monthly,8.28,18017562,62.25,Rural
+Chandigarh,2021-01-01,Monthly,12.48,26428563,51.72,Urban
+Dadra and Nagar Haveli,2021-01-01,Monthly,18.1,33417532,48.42,Rural
+Dadra and Nagar Haveli,2021-01-01,Monthly,17.96,9946694,44.69,Urban
+Daman & Diu,2021-01-01,Monthly,8.01,43102512,55.17,Rural
+Daman & Diu,2021-01-01,Monthly,12.95,36333904,40.53,Urban
+Delhi,2021-01-01,Monthly,8.66,27504795,54.92,Rural
+Delhi,2021-01-01,Monthly,9.6,22063635,58.28,Urban
+Jammu & Kashmir,2021-01-01,Monthly,18.21,33729313,52.5,Rural
+Jammu & Kashmir,2021-01-01,Monthly,24.3,25913016,40.95,Urban
+Lakshadweep,2021-01-01,Monthly,23.82,29884951,40.67,Rural
+Lakshadweep,2021-01-01,Monthly,22.51,9169183,40.36,Urban
+Puducherry,2021-01-01,Monthly,18.82,10555821,43.09,Rural
+Puducherry,2021-01-01,Monthly,23.37,12389435,48.61,Urban
+Andhra Pradesh,2021-02-01,Monthly,10.39,19343988,38.3,Rural
+Andhra Pradesh,2021-02-01,Monthly,17.69,39813450,59.07,Urban
+Arunachal Pradesh,2021-02-01,Monthly,21.25,46695371,52.64,Rural
+Arunachal Pradesh,2021-02-01,Monthly,26.14,28101646,61.4,Urban
+Assam,2021-02-01,Monthly,16.95,19248067,55.98,Rural
+Assam,2021-02-01,Monthly,18.46,25543290,59.05,Urban
+Bihar,2021-02-01,Monthly,15.28,5007324,38.54,Rural
+Bihar,2021-02-01,Monthly,21.44,7437885,50.37,Urban
+Chhattisgarh,2021-02-01,Monthly,10.28,8071422,55.18,Rural
+Chhattisgarh,2021-02-01,Monthly,12.09,26928614,36.89,Urban
+Goa,2021-02-01,Monthly,7.52,35161749,49.8,Rural
+Goa,2021-02-01,Monthly,16.81,1974303,42.47,Urban
+Gujarat,2021-02-01,Monthly,7.74,5973064,41.14,Rural
+Gujarat,2021-02-01,Monthly,11.61,39302356,39.27,Urban
+Haryana,2021-02-01,Monthly,16.77,36711530,39.79,Rural
+Haryana,2021-02-01,Monthly,26.31,43994381,51.85,Urban
+Himachal Pradesh,2021-02-01,Monthly,13.7,34295260,41.3,Rural
+Himachal Pradesh,2021-02-01,Monthly,17.05,6870747,46.69,Urban
+Jharkhand,2021-02-01,Monthly,15.93,43655972,38.03,Rural
+Jharkhand,2021-02-01,Monthly,19.56,10380814,55.76,Urban
+Karnataka,2021-02-01,Monthly,6.48,27547512,63.65,Rural
+Karnataka,2021-02-01,Monthly,12.32,6446342,47.08,Urban
+Kerala,2021-02-01,Monthly,23.29,45481116,62.8,Rural
+Kerala,2021-02-01,Monthly,25.43,14114573,47.07,Urban
+Madhya Pradesh,2021-02-01,Monthly,15.86,45432839,42.31,Rural
+Madhya Pradesh,2021-02-01,Monthly,25.99,48612896,59.1,Urban
+Maharashtra,2021-02-01,Monthly,7.54,47323128,58.42,Rural
+Maharashtra,2021-02-01,Monthly,12.73,1723879,40.71,Urban
+Manipur,2021-02-01,Monthly,9.71,12932133,64.58,Rural
+Manipur,2021-02-01,Monthly,15.32,14654424,52.36,Urban
+Meghalaya,2021-02-01,Monthly,11.77,16905769,64.16,Rural
+Meghalaya,2021-02-01,Monthly,12.44,45685691,54.52,Urban
+Mizoram,2021-02-01,Monthly,14.29,27347577,50.01,Rural
+Mizoram,2021-02-01,Monthly,14.78,46257519,40.63,Urban
+Nagaland,2021-02-01,Monthly,12.26,6360678,40.22,Rural
+Nagaland,2021-02-01,Monthly,17.43,11548839,38.47,Urban
+Odisha,2021-02-01,Monthly,13.07,18437717,39.7,Rural
+Odisha,2021-02-01,Monthly,21.47,4764993,36.53,Urban
+Punjab,2021-02-01,Monthly,14.59,15516602,45.5,Rural
+Punjab,2021-02-01,Monthly,18.17,14426433,48.58,Urban
+Rajasthan,2021-02-01,Monthly,19.45,25566789,40.85,Rural
+Rajasthan,2021-02-01,Monthly,23.55,1667538,50.27,Urban
+Sikkim,2021-02-01,Monthly,6.27,5261663,61.03,Rural
+Sikkim,2021-02-01,Monthly,11.61,31144809,48.57,Urban
+Tamil Nadu,2021-02-01,Monthly,10.12,32013300,64.78,Rural
+Tamil Nadu,2021-02-01,Monthly,16.93,28644667,55.16,Urban
+Telangana,2021-02-01,Monthly,14.02,1321199,48.28,Rural
+Telangana,2021-02-01,Monthly,16.77,32638829,46.47,Urban
+Tripura,2021-02-01,Monthly,12.62,45330847,53.03,Rural
+Tripura,2021-02-01,Monthly,19.13,38064366,49.52,Urban
+Uttar Pradesh,2021-02-01,Monthly,19.22,30908080,56.71,Rural
+Uttar Pradesh,2021-02-01,Monthly,22.17,31473044,37.53,Urban
+Uttarakhand,2021-02-01,Monthly,10.91,1209720,47.79,Rural
+Uttarakhand,2021-02-01,Monthly,15.3,13525800,47.26,Urban
+West Bengal,2021-02-01,Monthly,15.0,38391910,47.65,Rural
+West Bengal,2021-02-01,Monthly,17.94,4031863,40.05,Urban
+Andaman & Nicobar Island,2021-02-01,Monthly,12.75,20811148,55.16,Rural
+Andaman & Nicobar Island,2021-02-01,Monthly,20.59,39177622,47.53,Urban
+Chandigarh,2021-02-01,Monthly,7.12,32601658,40.26,Rural
+Chandigarh,2021-02-01,Monthly,10.05,36148794,52.08,Urban
+Dadra and Nagar Haveli,2021-02-01,Monthly,18.81,22817576,62.59,Rural
+Dadra and Nagar Haveli,2021-02-01,Monthly,19.52,26482614,36.95,Urban
+Daman & Diu,2021-02-01,Monthly,9.78,11052700,42.71,Rural
+Daman & Diu,2021-02-01,Monthly,14.66,31590606,39.93,Urban
+Delhi,2021-02-01,Monthly,9.08,44992776,40.78,Rural
+Delhi,2021-02-01,Monthly,14.09,25001805,41.28,Urban
+Jammu & Kashmir,2021-02-01,Monthly,18.86,30300601,61.7,Rural
+Jammu & Kashmir,2021-02-01,Monthly,26.07,12472170,35.84,Urban
+Lakshadweep,2021-02-01,Monthly,21.5,45568130,64.75,Rural
+Lakshadweep,2021-02-01,Monthly,23.32,22761142,51.95,Urban
+Puducherry,2021-02-01,Monthly,17.8,26343981,39.22,Rural
+Puducherry,2021-02-01,Monthly,22.31,23736538,44.89,Urban
+Andhra Pradesh,2021-03-01,Monthly,13.53,32959674,58.89,Rural
+Andhra Pradesh,2021-03-01,Monthly,18.71,31464527,36.79,Urban
+Arunachal Pradesh,2021-03-01,Monthly,22.97,11193756,63.22,Rural
+Arunachal Pradesh,2021-03-01,Monthly,22.0,37425515,41.16,Urban
+Assam,2021-03-01,Monthly,16.38,47910127,46.57,Rural
+Assam,2021-03-01,Monthly,24.44,2983438,50.15,Urban
+Bihar,2021-03-01,Monthly,19.06,38036023,48.08,Rural
+Bihar,2021-03-01,Monthly,18.58,44229393,46.62,Urban
+Chhattisgarh,2021-03-01,Monthly,11.12,2661342,63.24,Rural
+Chhattisgarh,2021-03-01,Monthly,16.75,39773339,53.54,Urban
+Goa,2021-03-01,Monthly,11.86,21684213,43.07,Rural
+Goa,2021-03-01,Monthly,11.51,18563002,54.7,Urban
+Gujarat,2021-03-01,Monthly,6.42,30697658,51.55,Rural
+Gujarat,2021-03-01,Monthly,16.73,4998585,47.91,Urban
+Haryana,2021-03-01,Monthly,18.23,43229669,55.56,Rural
+Haryana,2021-03-01,Monthly,28.68,16487103,55.58,Urban
+Himachal Pradesh,2021-03-01,Monthly,20.05,37442001,60.56,Rural
+Himachal Pradesh,2021-03-01,Monthly,19.37,49951101,63.02,Urban
+Jharkhand,2021-03-01,Monthly,20.63,30612901,58.89,Rural
+Jharkhand,2021-03-01,Monthly,22.9,41059566,62.74,Urban
+Karnataka,2021-03-01,Monthly,8.75,9043732,56.83,Rural
+Karnataka,2021-03-01,Monthly,12.55,2779892,53.68,Urban
+Kerala,2021-03-01,Monthly,18.91,35474675,46.51,Rural
+Kerala,2021-03-01,Monthly,24.3,49660336,53.11,Urban
+Madhya Pradesh,2021-03-01,Monthly,17.64,27635028,38.92,Rural
+Madhya Pradesh,2021-03-01,Monthly,22.84,44868696,39.36,Urban
+Maharashtra,2021-03-01,Monthly,11.5,25494969,60.23,Rural
+Maharashtra,2021-03-01,Monthly,12.84,10232418,59.23,Urban
+Manipur,2021-03-01,Monthly,12.2,7865999,61.22,Rural
+Manipur,2021-03-01,Monthly,12.14,37417182,60.64,Urban
+Meghalaya,2021-03-01,Monthly,11.02,26054520,39.67,Rural
+Meghalaya,2021-03-01,Monthly,13.76,38250890,49.15,Urban
+Mizoram,2021-03-01,Monthly,15.82,48332756,35.74,Rural
+Mizoram,2021-03-01,Monthly,18.79,26734757,45.78,Urban
+Nagaland,2021-03-01,Monthly,17.46,40076412,41.61,Rural
+Nagaland,2021-03-01,Monthly,21.96,37900818,55.08,Urban
+Odisha,2021-03-01,Monthly,18.5,5294329,64.12,Rural
+Odisha,2021-03-01,Monthly,18.02,36513916,43.06,Urban
+Punjab,2021-03-01,Monthly,12.44,12954802,42.22,Rural
+Punjab,2021-03-01,Monthly,17.17,2167498,45.02,Urban
+Rajasthan,2021-03-01,Monthly,16.92,48270353,35.78,Rural
+Rajasthan,2021-03-01,Monthly,19.59,31472592,36.59,Urban
+Sikkim,2021-03-01,Monthly,10.99,20744597,39.65,Rural
+Sikkim,2021-03-01,Monthly,12.95,41858099,38.5,Urban
+Tamil Nadu,2021-03-01,Monthly,14.31,13410534,35.18,Rural
+Tamil Nadu,2021-03-01,Monthly,13.23,27878179,54.1,Urban
+Telangana,2021-03-01,Monthly,16.81,14072770,61.45,Rural
+Telangana,2021-03-01,Monthly,19.92,23283342,61.21,Urban
+Tripura,2021-03-01,Monthly,13.15,2157260,36.47,Rural
+Tripura,2021-03-01,Monthly,16.23,40786906,45.69,Urban
+Uttar Pradesh,2021-03-01,Monthly,18.08,29735023,62.27,Rural
+Uttar Pradesh,2021-03-01,Monthly,21.69,15958251,62.62,Urban
+Uttarakhand,2021-03-01,Monthly,13.49,29575571,41.37,Rural
+Uttarakhand,2021-03-01,Monthly,15.88,26645793,38.5,Urban
+West Bengal,2021-03-01,Monthly,13.85,34753974,61.09,Rural
+West Bengal,2021-03-01,Monthly,21.13,44893540,36.09,Urban
+Andaman & Nicobar Island,2021-03-01,Monthly,13.53,4554382,50.05,Rural
+Andaman & Nicobar Island,2021-03-01,Monthly,22.46,17562351,50.74,Urban
+Chandigarh,2021-03-01,Monthly,10.42,17916781,40.15,Rural
+Chandigarh,2021-03-01,Monthly,15.38,24100170,45.37,Urban
+Dadra and Nagar Haveli,2021-03-01,Monthly,19.3,11528542,54.97,Rural
+Dadra and Nagar Haveli,2021-03-01,Monthly,20.75,30225143,45.14,Urban
+Daman & Diu,2021-03-01,Monthly,12.49,25938881,57.69,Rural
+Daman & Diu,2021-03-01,Monthly,16.59,44903390,55.92,Urban
+Delhi,2021-03-01,Monthly,5.37,25207963,61.89,Rural
+Delhi,2021-03-01,Monthly,14.31,39939633,37.66,Urban
+Jammu & Kashmir,2021-03-01,Monthly,23.0,22452647,52.57,Rural
+Jammu & Kashmir,2021-03-01,Monthly,25.28,40308102,44.62,Urban
+Lakshadweep,2021-03-01,Monthly,20.12,19699008,59.25,Rural
+Lakshadweep,2021-03-01,Monthly,23.77,13390870,44.17,Urban
+Puducherry,2021-03-01,Monthly,16.92,23840605,43.37,Rural
+Puducherry,2021-03-01,Monthly,25.02,45641994,36.9,Urban
+Andhra Pradesh,2021-04-01,Monthly,11.82,14748887,61.23,Rural
+Andhra Pradesh,2021-04-01,Monthly,15.78,48366565,54.66,Urban
+Arunachal Pradesh,2021-04-01,Monthly,19.88,29482724,50.89,Rural
+Arunachal Pradesh,2021-04-01,Monthly,25.84,3226217,45.55,Urban
+Assam,2021-04-01,Monthly,19.55,28217757,43.52,Rural
+Assam,2021-04-01,Monthly,21.78,4561497,54.86,Urban
+Bihar,2021-04-01,Monthly,15.53,38421725,35.75,Rural
+Bihar,2021-04-01,Monthly,18.63,37325466,44.08,Urban
+Chhattisgarh,2021-04-01,Monthly,12.05,48727148,37.96,Rural
+Chhattisgarh,2021-04-01,Monthly,13.53,25803477,41.55,Urban
+Goa,2021-04-01,Monthly,7.66,43719684,52.74,Rural
+Goa,2021-04-01,Monthly,17.65,49785397,47.83,Urban
+Gujarat,2021-04-01,Monthly,9.68,13067196,63.85,Rural
+Gujarat,2021-04-01,Monthly,14.63,28950611,35.12,Urban
+Haryana,2021-04-01,Monthly,16.78,36221540,51.89,Rural
+Haryana,2021-04-01,Monthly,27.07,17450961,61.66,Urban
+Himachal Pradesh,2021-04-01,Monthly,16.89,38471432,52.11,Rural
+Himachal Pradesh,2021-04-01,Monthly,22.64,36905148,57.12,Urban
+Jharkhand,2021-04-01,Monthly,21.97,8061944,56.75,Rural
+Jharkhand,2021-04-01,Monthly,19.76,12569471,44.13,Urban
+Karnataka,2021-04-01,Monthly,6.51,25037435,36.9,Rural
+Karnataka,2021-04-01,Monthly,14.33,35687675,39.92,Urban
+Kerala,2021-04-01,Monthly,20.51,15884399,50.34,Rural
+Kerala,2021-04-01,Monthly,28.54,13840143,39.94,Urban
+Madhya Pradesh,2021-04-01,Monthly,20.53,2250844,44.38,Rural
+Madhya Pradesh,2021-04-01,Monthly,23.96,49383953,47.78,Urban
+Maharashtra,2021-04-01,Monthly,10.55,41392595,61.24,Rural
+Maharashtra,2021-04-01,Monthly,18.65,36297659,60.86,Urban
+Manipur,2021-04-01,Monthly,10.04,34731648,38.2,Rural
+Manipur,2021-04-01,Monthly,15.43,43066702,43.57,Urban
+Meghalaya,2021-04-01,Monthly,13.33,49070000,37.96,Rural
+Meghalaya,2021-04-01,Monthly,15.31,13300059,41.58,Urban
+Mizoram,2021-04-01,Monthly,13.64,22902830,63.74,Rural
+Mizoram,2021-04-01,Monthly,18.46,11056396,44.49,Urban
+Nagaland,2021-04-01,Monthly,17.4,26259300,36.64,Rural
+Nagaland,2021-04-01,Monthly,21.21,1549656,52.93,Urban
+Odisha,2021-04-01,Monthly,17.01,42844417,50.53,Rural
+Odisha,2021-04-01,Monthly,16.95,39959104,47.15,Urban
+Punjab,2021-04-01,Monthly,15.19,17954692,39.7,Rural
+Punjab,2021-04-01,Monthly,15.07,42860474,55.11,Urban
+Rajasthan,2021-04-01,Monthly,17.17,2931441,38.63,Rural
+Rajasthan,2021-04-01,Monthly,19.87,14716680,44.93,Urban
+Sikkim,2021-04-01,Monthly,12.54,46645125,37.15,Rural
+Sikkim,2021-04-01,Monthly,11.24,42297775,46.58,Urban
+Tamil Nadu,2021-04-01,Monthly,13.02,36084764,53.84,Rural
+Tamil Nadu,2021-04-01,Monthly,15.43,15330983,53.87,Urban
+Telangana,2021-04-01,Monthly,13.21,9870046,37.33,Rural
+Telangana,2021-04-01,Monthly,17.56,28871254,56.45,Urban
+Tripura,2021-04-01,Monthly,13.11,14196706,47.83,Rural
+Tripura,2021-04-01,Monthly,19.91,36146143,45.21,Urban
+Uttar Pradesh,2021-04-01,Monthly,20.56,16486047,49.57,Rural
+Uttar Pradesh,2021-04-01,Monthly,24.49,7908008,35.29,Urban
+Uttarakhand,2021-04-01,Monthly,9.67,21978606,62.95,Rural
+Uttarakhand,2021-04-01,Monthly,13.63,38685711,49.49,Urban
+West Bengal,2021-04-01,Monthly,14.15,30095955,46.51,Rural
+West Bengal,2021-04-01,Monthly,20.82,25100149,38.35,Urban
+Andaman & Nicobar Island,2021-04-01,Monthly,14.6,48099838,55.42,Rural
+Andaman & Nicobar Island,2021-04-01,Monthly,24.07,17635015,54.3,Urban
+Chandigarh,2021-04-01,Monthly,8.06,43179476,37.09,Rural
+Chandigarh,2021-04-01,Monthly,10.79,23029587,41.46,Urban
+Dadra and Nagar Haveli,2021-04-01,Monthly,15.42,20689114,50.94,Rural
+Dadra and Nagar Haveli,2021-04-01,Monthly,17.7,29553775,36.45,Urban
+Daman & Diu,2021-04-01,Monthly,10.75,36680460,54.69,Rural
+Daman & Diu,2021-04-01,Monthly,15.09,3326344,55.94,Urban
+Delhi,2021-04-01,Monthly,9.74,23494683,39.77,Rural
+Delhi,2021-04-01,Monthly,10.51,36183472,49.26,Urban
+Jammu & Kashmir,2021-04-01,Monthly,20.68,38681868,59.36,Rural
+Jammu & Kashmir,2021-04-01,Monthly,29.26,5866940,35.14,Urban
+Lakshadweep,2021-04-01,Monthly,19.97,28444669,41.86,Rural
+Lakshadweep,2021-04-01,Monthly,28.03,20313263,58.72,Urban
+Puducherry,2021-04-01,Monthly,19.07,3751821,51.22,Rural
+Puducherry,2021-04-01,Monthly,24.82,1426941,63.68,Urban
+Andhra Pradesh,2021-05-01,Monthly,17.22,7379022,61.12,Rural
+Andhra Pradesh,2021-05-01,Monthly,19.82,17328470,60.28,Urban
+Arunachal Pradesh,2021-05-01,Monthly,23.2,35087469,52.31,Rural
+Arunachal Pradesh,2021-05-01,Monthly,31.42,27167544,51.4,Urban
+Assam,2021-05-01,Monthly,21.6,25129461,38.97,Rural
+Assam,2021-05-01,Monthly,27.35,38331605,51.1,Urban
+Bihar,2021-05-01,Monthly,23.4,28200854,61.32,Rural
+Bihar,2021-05-01,Monthly,20.23,35178567,39.72,Urban
+Chhattisgarh,2021-05-01,Monthly,9.55,29487437,61.89,Rural
+Chhattisgarh,2021-05-01,Monthly,16.61,11740049,62.35,Urban
+Goa,2021-05-01,Monthly,11.91,6897162,59.94,Rural
+Goa,2021-05-01,Monthly,19.71,30603896,46.62,Urban
+Gujarat,2021-05-01,Monthly,9.96,39787193,40.0,Rural
+Gujarat,2021-05-01,Monthly,17.61,26779222,50.13,Urban
+Haryana,2021-05-01,Monthly,26.21,16277887,57.43,Rural
+Haryana,2021-05-01,Monthly,27.74,19439872,44.29,Urban
+Himachal Pradesh,2021-05-01,Monthly,21.95,38877674,56.98,Rural
+Himachal Pradesh,2021-05-01,Monthly,25.94,13505751,39.57,Urban
+Jharkhand,2021-05-01,Monthly,23.06,38121000,48.63,Rural
+Jharkhand,2021-05-01,Monthly,26.82,47003901,42.95,Urban
+Karnataka,2021-05-01,Monthly,12.8,12690251,52.72,Rural
+Karnataka,2021-05-01,Monthly,16.01,11149576,39.52,Urban
+Kerala,2021-05-01,Monthly,29.5,21255408,58.86,Rural
+Kerala,2021-05-01,Monthly,25.37,44250106,61.35,Urban
+Madhya Pradesh,2021-05-01,Monthly,23.15,27088053,48.91,Rural
+Madhya Pradesh,2021-05-01,Monthly,30.68,9586625,42.41,Urban
+Maharashtra,2021-05-01,Monthly,19.08,38782748,38.93,Rural
+Maharashtra,2021-05-01,Monthly,19.26,14090642,46.64,Urban
+Manipur,2021-05-01,Monthly,11.82,46364187,35.58,Rural
+Manipur,2021-05-01,Monthly,22.27,12600244,50.11,Urban
+Meghalaya,2021-05-01,Monthly,12.85,43237808,52.13,Rural
+Meghalaya,2021-05-01,Monthly,14.76,34547455,57.95,Urban
+Mizoram,2021-05-01,Monthly,16.77,12739799,52.7,Rural
+Mizoram,2021-05-01,Monthly,19.56,8518933,44.3,Urban
+Nagaland,2021-05-01,Monthly,14.73,33685284,60.07,Rural
+Nagaland,2021-05-01,Monthly,19.3,10698597,43.26,Urban
+Odisha,2021-05-01,Monthly,20.97,34718376,42.34,Rural
+Odisha,2021-05-01,Monthly,22.82,42505062,56.72,Urban
+Punjab,2021-05-01,Monthly,13.32,10459412,50.51,Rural
+Punjab,2021-05-01,Monthly,22.11,33209731,44.81,Urban
+Rajasthan,2021-05-01,Monthly,15.43,32162476,38.67,Rural
+Rajasthan,2021-05-01,Monthly,24.41,20167127,52.52,Urban
+Sikkim,2021-05-01,Monthly,8.88,11029521,43.48,Rural
+Sikkim,2021-05-01,Monthly,16.87,26483622,57.92,Urban
+Tamil Nadu,2021-05-01,Monthly,11.97,13512020,58.24,Rural
+Tamil Nadu,2021-05-01,Monthly,18.45,6194914,53.78,Urban
+Telangana,2021-05-01,Monthly,18.9,41033055,58.1,Rural
+Telangana,2021-05-01,Monthly,17.27,40686878,43.42,Urban
+Tripura,2021-05-01,Monthly,20.46,26563517,48.85,Rural
+Tripura,2021-05-01,Monthly,22.32,13213092,57.11,Urban
+Uttar Pradesh,2021-05-01,Monthly,18.85,5329394,56.33,Rural
+Uttar Pradesh,2021-05-01,Monthly,23.61,2601207,38.96,Urban
+Uttarakhand,2021-05-01,Monthly,16.53,23980906,61.6,Rural
+Uttarakhand,2021-05-01,Monthly,16.91,14180114,38.03,Urban
+West Bengal,2021-05-01,Monthly,21.72,31701923,50.04,Rural
+West Bengal,2021-05-01,Monthly,22.01,15220331,39.04,Urban
+Andaman & Nicobar Island,2021-05-01,Monthly,15.82,12237698,52.78,Rural
+Andaman & Nicobar Island,2021-05-01,Monthly,21.12,9313264,42.64,Urban
+Chandigarh,2021-05-01,Monthly,15.51,33420096,40.29,Rural
+Chandigarh,2021-05-01,Monthly,18.09,46141494,42.89,Urban
+Dadra and Nagar Haveli,2021-05-01,Monthly,16.24,42415223,54.08,Rural
+Dadra and Nagar Haveli,2021-05-01,Monthly,26.6,20813989,38.38,Urban
+Daman & Diu,2021-05-01,Monthly,16.7,2660102,57.81,Rural
+Daman & Diu,2021-05-01,Monthly,16.46,26998054,48.69,Urban
+Delhi,2021-05-01,Monthly,9.63,30329957,58.45,Rural
+Delhi,2021-05-01,Monthly,11.64,32842064,63.13,Urban
+Jammu & Kashmir,2021-05-01,Monthly,27.56,20156309,42.66,Rural
+Jammu & Kashmir,2021-05-01,Monthly,30.86,3760451,52.08,Urban
+Lakshadweep,2021-05-01,Monthly,22.95,15765065,51.32,Rural
+Lakshadweep,2021-05-01,Monthly,27.61,21121659,39.28,Urban
+Puducherry,2021-05-01,Monthly,24.59,30754903,58.39,Rural
+Puducherry,2021-05-01,Monthly,22.27,27352995,50.96,Urban
+Andhra Pradesh,2021-06-01,Monthly,14.37,15584766,51.06,Rural
+Andhra Pradesh,2021-06-01,Monthly,17.07,43734083,60.6,Urban
+Arunachal Pradesh,2021-06-01,Monthly,27.74,36058761,46.85,Rural
+Arunachal Pradesh,2021-06-01,Monthly,25.88,7971631,62.75,Urban
+Assam,2021-06-01,Monthly,24.08,11922181,35.01,Rural
+Assam,2021-06-01,Monthly,27.01,5830165,37.39,Urban
+Bihar,2021-06-01,Monthly,13.93,22557113,44.62,Rural
+Bihar,2021-06-01,Monthly,25.32,5100321,39.42,Urban
+Chhattisgarh,2021-06-01,Monthly,9.34,42701268,37.84,Rural
+Chhattisgarh,2021-06-01,Monthly,18.55,12960096,52.11,Urban
+Goa,2021-06-01,Monthly,9.63,21181374,59.75,Rural
+Goa,2021-06-01,Monthly,18.99,25908847,43.51,Urban
+Gujarat,2021-06-01,Monthly,15.54,3282373,38.18,Rural
+Gujarat,2021-06-01,Monthly,16.11,20169951,52.63,Urban
+Haryana,2021-06-01,Monthly,25.01,21377416,38.87,Rural
+Haryana,2021-06-01,Monthly,27.37,39998435,46.21,Urban
+Himachal Pradesh,2021-06-01,Monthly,20.43,47282282,43.93,Rural
+Himachal Pradesh,2021-06-01,Monthly,25.31,47525732,64.01,Urban
+Jharkhand,2021-06-01,Monthly,20.09,17773349,55.06,Rural
+Jharkhand,2021-06-01,Monthly,27.32,46298401,48.28,Urban
+Karnataka,2021-06-01,Monthly,14.79,21266766,37.04,Rural
+Karnataka,2021-06-01,Monthly,11.29,23939708,57.14,Urban
+Kerala,2021-06-01,Monthly,20.71,10663464,40.65,Rural
+Kerala,2021-06-01,Monthly,25.07,12095868,45.57,Urban
+Madhya Pradesh,2021-06-01,Monthly,20.64,29094575,50.27,Rural
+Madhya Pradesh,2021-06-01,Monthly,30.72,26998966,49.68,Urban
+Maharashtra,2021-06-01,Monthly,13.56,9740245,55.27,Rural
+Maharashtra,2021-06-01,Monthly,18.58,43120986,44.88,Urban
+Manipur,2021-06-01,Monthly,12.11,45945123,55.36,Rural
+Manipur,2021-06-01,Monthly,14.5,42257621,56.18,Urban
+Meghalaya,2021-06-01,Monthly,11.88,26126308,40.84,Rural
+Meghalaya,2021-06-01,Monthly,18.15,39107068,60.67,Urban
+Mizoram,2021-06-01,Monthly,15.38,16195753,54.0,Rural
+Mizoram,2021-06-01,Monthly,15.29,45770473,43.95,Urban
+Nagaland,2021-06-01,Monthly,15.86,5240012,52.66,Rural
+Nagaland,2021-06-01,Monthly,17.97,40118828,50.06,Urban
+Odisha,2021-06-01,Monthly,19.24,42060593,44.76,Rural
+Odisha,2021-06-01,Monthly,18.48,31583887,35.73,Urban
+Punjab,2021-06-01,Monthly,13.29,49509615,59.31,Rural
+Punjab,2021-06-01,Monthly,19.29,20556276,36.85,Urban
+Rajasthan,2021-06-01,Monthly,16.87,20399496,36.97,Rural
+Rajasthan,2021-06-01,Monthly,25.37,43553366,49.07,Urban
+Sikkim,2021-06-01,Monthly,13.06,49600834,64.12,Rural
+Sikkim,2021-06-01,Monthly,16.21,15459536,37.69,Urban
+Tamil Nadu,2021-06-01,Monthly,14.51,35201554,49.56,Rural
+Tamil Nadu,2021-06-01,Monthly,17.42,34869747,43.97,Urban
+Telangana,2021-06-01,Monthly,13.64,28298766,55.7,Rural
+Telangana,2021-06-01,Monthly,18.28,41908724,39.45,Urban
+Tripura,2021-06-01,Monthly,18.95,36367497,54.91,Rural
+Tripura,2021-06-01,Monthly,22.62,22364497,41.48,Urban
+Uttar Pradesh,2021-06-01,Monthly,20.24,27291842,50.61,Rural
+Uttar Pradesh,2021-06-01,Monthly,28.41,24380568,43.39,Urban
+Uttarakhand,2021-06-01,Monthly,10.06,40524109,57.61,Rural
+Uttarakhand,2021-06-01,Monthly,21.36,28764911,56.24,Urban
+West Bengal,2021-06-01,Monthly,19.04,30629610,40.85,Rural
+West Bengal,2021-06-01,Monthly,24.08,24729273,43.04,Urban
+Andaman & Nicobar Island,2021-06-01,Monthly,18.69,28733052,44.61,Rural
+Andaman & Nicobar Island,2021-06-01,Monthly,28.35,8736085,46.02,Urban
+Chandigarh,2021-06-01,Monthly,13.6,37655436,61.05,Rural
+Chandigarh,2021-06-01,Monthly,16.92,21964658,53.43,Urban
+Dadra and Nagar Haveli,2021-06-01,Monthly,17.96,33750125,55.97,Rural
+Dadra and Nagar Haveli,2021-06-01,Monthly,26.96,35394700,48.4,Urban
+Daman & Diu,2021-06-01,Monthly,11.73,30141728,61.33,Rural
+Daman & Diu,2021-06-01,Monthly,18.76,21208759,52.98,Urban
+Delhi,2021-06-01,Monthly,13.93,38463740,40.11,Rural
+Delhi,2021-06-01,Monthly,13.12,42240159,37.35,Urban
+Jammu & Kashmir,2021-06-01,Monthly,20.3,28275395,59.99,Rural
+Jammu & Kashmir,2021-06-01,Monthly,25.42,21542660,58.77,Urban
+Lakshadweep,2021-06-01,Monthly,21.17,38509631,53.2,Rural
+Lakshadweep,2021-06-01,Monthly,32.38,38807891,41.73,Urban
+Puducherry,2021-06-01,Monthly,20.33,11279977,42.18,Rural
+Puducherry,2021-06-01,Monthly,28.24,41831618,44.74,Urban
+Andhra Pradesh,2021-07-01,Monthly,17.27,40579377,45.65,Rural
+Andhra Pradesh,2021-07-01,Monthly,20.23,32140320,43.22,Urban
+Arunachal Pradesh,2021-07-01,Monthly,24.77,40345172,38.58,Rural
+Arunachal Pradesh,2021-07-01,Monthly,24.69,1850122,48.68,Urban
+Assam,2021-07-01,Monthly,20.49,48953688,40.76,Rural
+Assam,2021-07-01,Monthly,21.04,21794857,57.45,Urban
+Bihar,2021-07-01,Monthly,20.81,19539203,59.89,Rural
+Bihar,2021-07-01,Monthly,23.82,36105074,52.18,Urban
+Chhattisgarh,2021-07-01,Monthly,12.27,23473124,48.49,Rural
+Chhattisgarh,2021-07-01,Monthly,14.62,34919148,41.99,Urban
+Goa,2021-07-01,Monthly,11.62,2310646,46.78,Rural
+Goa,2021-07-01,Monthly,15.93,18669959,36.65,Urban
+Gujarat,2021-07-01,Monthly,13.29,48459283,53.67,Rural
+Gujarat,2021-07-01,Monthly,16.16,6000783,35.25,Urban
+Haryana,2021-07-01,Monthly,20.8,45638031,53.91,Rural
+Haryana,2021-07-01,Monthly,28.5,16960724,56.6,Urban
+Himachal Pradesh,2021-07-01,Monthly,19.74,35090796,47.52,Rural
+Himachal Pradesh,2021-07-01,Monthly,25.77,27788986,53.25,Urban
+Jharkhand,2021-07-01,Monthly,19.56,3042361,43.43,Rural
+Jharkhand,2021-07-01,Monthly,25.37,21647249,58.6,Urban
+Karnataka,2021-07-01,Monthly,9.14,26260526,45.09,Rural
+Karnataka,2021-07-01,Monthly,12.42,3929386,43.87,Urban
+Kerala,2021-07-01,Monthly,26.61,34623951,48.45,Rural
+Kerala,2021-07-01,Monthly,27.13,44139728,62.79,Urban
+Madhya Pradesh,2021-07-01,Monthly,25.81,5233384,56.89,Rural
+Madhya Pradesh,2021-07-01,Monthly,23.63,40406805,54.52,Urban
+Maharashtra,2021-07-01,Monthly,16.81,3873382,52.31,Rural
+Maharashtra,2021-07-01,Monthly,13.19,49827949,64.51,Urban
+Manipur,2021-07-01,Monthly,13.8,17094140,36.69,Rural
+Manipur,2021-07-01,Monthly,12.5,25049484,44.98,Urban
+Meghalaya,2021-07-01,Monthly,11.5,8058175,54.21,Rural
+Meghalaya,2021-07-01,Monthly,13.12,31448840,55.56,Urban
+Mizoram,2021-07-01,Monthly,17.54,48515328,57.6,Rural
+Mizoram,2021-07-01,Monthly,20.22,11897502,49.31,Urban
+Nagaland,2021-07-01,Monthly,18.57,10181252,50.01,Rural
+Nagaland,2021-07-01,Monthly,19.87,1841618,54.28,Urban
+Odisha,2021-07-01,Monthly,17.3,18812556,40.24,Rural
+Odisha,2021-07-01,Monthly,19.31,24858375,50.83,Urban
+Punjab,2021-07-01,Monthly,15.45,45401924,37.21,Rural
+Punjab,2021-07-01,Monthly,14.89,1216194,40.17,Urban
+Rajasthan,2021-07-01,Monthly,20.52,11584422,43.17,Rural
+Rajasthan,2021-07-01,Monthly,20.23,41219109,56.57,Urban
+Sikkim,2021-07-01,Monthly,11.99,33084226,52.79,Rural
+Sikkim,2021-07-01,Monthly,19.78,27832808,48.86,Urban
+Tamil Nadu,2021-07-01,Monthly,16.62,35964556,64.9,Rural
+Tamil Nadu,2021-07-01,Monthly,20.48,18587802,51.81,Urban
+Telangana,2021-07-01,Monthly,16.21,29026421,57.86,Rural
+Telangana,2021-07-01,Monthly,20.32,10348148,44.8,Urban
+Tripura,2021-07-01,Monthly,16.37,37398942,63.62,Rural
+Tripura,2021-07-01,Monthly,16.87,2858777,39.26,Urban
+Uttar Pradesh,2021-07-01,Monthly,22.01,24770368,35.16,Rural
+Uttar Pradesh,2021-07-01,Monthly,26.5,28748801,39.19,Urban
+Uttarakhand,2021-07-01,Monthly,10.13,48831146,59.19,Rural
+Uttarakhand,2021-07-01,Monthly,14.13,28785034,35.02,Urban
+West Bengal,2021-07-01,Monthly,19.87,36933652,50.49,Rural
+West Bengal,2021-07-01,Monthly,22.44,8341127,37.36,Urban
+Andaman & Nicobar Island,2021-07-01,Monthly,19.53,19710135,64.69,Rural
+Andaman & Nicobar Island,2021-07-01,Monthly,20.73,32163841,40.14,Urban
+Chandigarh,2021-07-01,Monthly,13.42,9731896,48.37,Rural
+Chandigarh,2021-07-01,Monthly,16.16,15952923,50.58,Urban
+Dadra and Nagar Haveli,2021-07-01,Monthly,19.22,39310929,61.75,Rural
+Dadra and Nagar Haveli,2021-07-01,Monthly,20.15,20202574,37.43,Urban
+Daman & Diu,2021-07-01,Monthly,13.02,29694421,46.34,Rural
+Daman & Diu,2021-07-01,Monthly,13.5,2171758,45.16,Urban
+Delhi,2021-07-01,Monthly,10.32,9023556,45.03,Rural
+Delhi,2021-07-01,Monthly,11.74,24876708,59.1,Urban
+Jammu & Kashmir,2021-07-01,Monthly,24.2,31261475,61.38,Rural
+Jammu & Kashmir,2021-07-01,Monthly,24.32,32138855,43.81,Urban
+Lakshadweep,2021-07-01,Monthly,22.72,31175764,52.44,Rural
+Lakshadweep,2021-07-01,Monthly,28.86,3449851,63.64,Urban
+Puducherry,2021-07-01,Monthly,21.36,17040416,36.13,Rural
+Puducherry,2021-07-01,Monthly,22.76,9482216,55.12,Urban
+Andhra Pradesh,2021-08-01,Monthly,13.07,3801818,35.63,Rural
+Andhra Pradesh,2021-08-01,Monthly,14.96,42406448,53.45,Urban
+Arunachal Pradesh,2021-08-01,Monthly,20.69,37598842,42.6,Rural
+Arunachal Pradesh,2021-08-01,Monthly,29.58,34793258,52.0,Urban
+Assam,2021-08-01,Monthly,17.28,38921641,51.7,Rural
+Assam,2021-08-01,Monthly,24.92,34105995,63.32,Urban
+Bihar,2021-08-01,Monthly,15.61,3251347,47.4,Rural
+Bihar,2021-08-01,Monthly,19.39,7702245,50.85,Urban
+Chhattisgarh,2021-08-01,Monthly,12.64,22040744,52.05,Rural
+Chhattisgarh,2021-08-01,Monthly,15.94,21360866,38.95,Urban
+Goa,2021-08-01,Monthly,12.51,31289845,49.82,Rural
+Goa,2021-08-01,Monthly,12.84,39599848,44.1,Urban
+Gujarat,2021-08-01,Monthly,11.11,49442602,39.06,Rural
+Gujarat,2021-08-01,Monthly,15.4,8012022,41.94,Urban
+Haryana,2021-08-01,Monthly,17.29,19875167,40.49,Rural
+Haryana,2021-08-01,Monthly,25.63,1287555,45.74,Urban
+Himachal Pradesh,2021-08-01,Monthly,15.57,24722901,54.42,Rural
+Himachal Pradesh,2021-08-01,Monthly,19.52,31806181,57.4,Urban
+Jharkhand,2021-08-01,Monthly,18.15,43015948,59.68,Rural
+Jharkhand,2021-08-01,Monthly,21.28,15854762,63.35,Urban
+Karnataka,2021-08-01,Monthly,10.39,42279386,59.05,Rural
+Karnataka,2021-08-01,Monthly,13.29,27794485,49.49,Urban
+Kerala,2021-08-01,Monthly,25.96,40466516,61.55,Rural
+Kerala,2021-08-01,Monthly,27.63,11297650,58.45,Urban
+Madhya Pradesh,2021-08-01,Monthly,22.49,23985303,43.77,Rural
+Madhya Pradesh,2021-08-01,Monthly,27.37,41589915,49.77,Urban
+Maharashtra,2021-08-01,Monthly,16.08,11413824,55.39,Rural
+Maharashtra,2021-08-01,Monthly,15.2,15410440,55.42,Urban
+Manipur,2021-08-01,Monthly,8.59,31975456,48.09,Rural
+Manipur,2021-08-01,Monthly,18.82,28068277,37.39,Urban
+Meghalaya,2021-08-01,Monthly,15.87,18680026,53.86,Rural
+Meghalaya,2021-08-01,Monthly,12.22,6169619,59.65,Urban
+Mizoram,2021-08-01,Monthly,14.31,33670368,38.66,Rural
+Mizoram,2021-08-01,Monthly,18.39,31648348,64.95,Urban
+Nagaland,2021-08-01,Monthly,19.77,31912181,62.04,Rural
+Nagaland,2021-08-01,Monthly,17.43,28525616,62.13,Urban
+Odisha,2021-08-01,Monthly,18.07,4275654,37.37,Rural
+Odisha,2021-08-01,Monthly,21.88,15918181,61.81,Urban
+Punjab,2021-08-01,Monthly,14.34,42599453,42.32,Rural
+Punjab,2021-08-01,Monthly,19.83,36796451,44.45,Urban
+Rajasthan,2021-08-01,Monthly,16.76,46240374,43.25,Rural
+Rajasthan,2021-08-01,Monthly,17.46,20220121,42.02,Urban
+Sikkim,2021-08-01,Monthly,7.03,12796776,56.95,Rural
+Sikkim,2021-08-01,Monthly,15.46,27267844,41.33,Urban
+Tamil Nadu,2021-08-01,Monthly,14.59,4229065,44.69,Rural
+Tamil Nadu,2021-08-01,Monthly,18.89,4430460,58.77,Urban
+Telangana,2021-08-01,Monthly,16.14,37020939,53.26,Rural
+Telangana,2021-08-01,Monthly,19.4,35330817,43.19,Urban
+Tripura,2021-08-01,Monthly,14.02,47086355,57.06,Rural
+Tripura,2021-08-01,Monthly,17.99,7846090,37.87,Urban
+Uttar Pradesh,2021-08-01,Monthly,22.07,29082991,59.63,Rural
+Uttar Pradesh,2021-08-01,Monthly,21.76,10158430,36.19,Urban
+Uttarakhand,2021-08-01,Monthly,16.42,11685090,50.66,Rural
+Uttarakhand,2021-08-01,Monthly,14.63,16520967,49.2,Urban
+West Bengal,2021-08-01,Monthly,18.16,36803551,59.04,Rural
+West Bengal,2021-08-01,Monthly,19.65,49681267,57.35,Urban
+Andaman & Nicobar Island,2021-08-01,Monthly,14.01,32154708,37.97,Rural
+Andaman & Nicobar Island,2021-08-01,Monthly,20.85,49788334,59.36,Urban
+Chandigarh,2021-08-01,Monthly,10.12,21005625,36.23,Rural
+Chandigarh,2021-08-01,Monthly,15.02,42883168,38.02,Urban
+Dadra and Nagar Haveli,2021-08-01,Monthly,20.19,31107648,45.75,Rural
+Dadra and Nagar Haveli,2021-08-01,Monthly,19.72,10228420,49.42,Urban
+Daman & Diu,2021-08-01,Monthly,10.97,48906429,46.9,Rural
+Daman & Diu,2021-08-01,Monthly,19.73,43291777,49.43,Urban
+Delhi,2021-08-01,Monthly,10.54,22040202,47.45,Rural
+Delhi,2021-08-01,Monthly,14.79,14242686,60.0,Urban
+Jammu & Kashmir,2021-08-01,Monthly,21.65,45507918,62.93,Rural
+Jammu & Kashmir,2021-08-01,Monthly,31.58,9977914,39.26,Urban
+Lakshadweep,2021-08-01,Monthly,20.73,20230255,50.91,Rural
+Lakshadweep,2021-08-01,Monthly,25.55,29462405,36.56,Urban
+Puducherry,2021-08-01,Monthly,23.5,34234685,51.83,Rural
+Puducherry,2021-08-01,Monthly,22.52,34012055,62.16,Urban
+Andhra Pradesh,2021-09-01,Monthly,7.59,17010986,59.22,Rural
+Andhra Pradesh,2021-09-01,Monthly,8.79,48914328,36.42,Urban
+Arunachal Pradesh,2021-09-01,Monthly,14.36,48428722,47.84,Rural
+Arunachal Pradesh,2021-09-01,Monthly,19.03,43836195,57.27,Urban
+Assam,2021-09-01,Monthly,10.95,36817999,58.59,Rural
+Assam,2021-09-01,Monthly,16.2,11459177,54.9,Urban
+Bihar,2021-09-01,Monthly,7.81,2119816,42.27,Rural
+Bihar,2021-09-01,Monthly,12.55,6168949,50.9,Urban
+Chhattisgarh,2021-09-01,Monthly,3.59,37780682,64.55,Rural
+Chhattisgarh,2021-09-01,Monthly,5.74,9789784,45.14,Urban
+Goa,2021-09-01,Monthly,2.64,47226296,61.02,Rural
+Goa,2021-09-01,Monthly,6.48,20576161,58.35,Urban
+Gujarat,2021-09-01,Monthly,1.8,41170675,55.44,Rural
+Gujarat,2021-09-01,Monthly,5.58,5448388,44.32,Urban
+Haryana,2021-09-01,Monthly,14.06,29473481,61.26,Rural
+Haryana,2021-09-01,Monthly,17.57,40700092,56.11,Urban
+Himachal Pradesh,2021-09-01,Monthly,8.09,24862148,35.67,Rural
+Himachal Pradesh,2021-09-01,Monthly,14.3,30415614,44.16,Urban
+Jharkhand,2021-09-01,Monthly,10.14,32041722,51.03,Rural
+Jharkhand,2021-09-01,Monthly,15.61,49540668,40.9,Urban
+Karnataka,2021-09-01,Monthly,0.99,46331489,46.55,Rural
+Karnataka,2021-09-01,Monthly,6.49,26855341,58.5,Urban
+Kerala,2021-09-01,Monthly,13.78,6634222,37.74,Rural
+Kerala,2021-09-01,Monthly,16.19,17654389,36.57,Urban
+Madhya Pradesh,2021-09-01,Monthly,11.85,32326650,53.58,Rural
+Madhya Pradesh,2021-09-01,Monthly,17.82,44986459,59.08,Urban
+Maharashtra,2021-09-01,Monthly,2.15,15932920,43.64,Rural
+Maharashtra,2021-09-01,Monthly,7.57,8013383,40.94,Urban
+Manipur,2021-09-01,Monthly,2.92,8782634,37.07,Rural
+Manipur,2021-09-01,Monthly,7.82,33469815,64.73,Urban
+Meghalaya,2021-09-01,Monthly,2.11,29747708,50.6,Rural
+Meghalaya,2021-09-01,Monthly,7.36,24377929,35.59,Urban
+Mizoram,2021-09-01,Monthly,5.29,47712017,41.22,Rural
+Mizoram,2021-09-01,Monthly,8.35,13012272,45.52,Urban
+Nagaland,2021-09-01,Monthly,8.43,7442399,52.32,Rural
+Nagaland,2021-09-01,Monthly,13.24,15569226,55.51,Urban
+Odisha,2021-09-01,Monthly,6.57,24250265,42.65,Rural
+Odisha,2021-09-01,Monthly,10.01,9734143,63.41,Urban
+Punjab,2021-09-01,Monthly,5.63,10171667,64.43,Rural
+Punjab,2021-09-01,Monthly,8.7,21069455,35.48,Urban
+Rajasthan,2021-09-01,Monthly,7.61,29132051,38.18,Rural
+Rajasthan,2021-09-01,Monthly,14.06,5917970,44.4,Urban
+Sikkim,2021-09-01,Monthly,3.48,32910396,40.78,Rural
+Sikkim,2021-09-01,Monthly,5.93,17616198,42.48,Urban
+Tamil Nadu,2021-09-01,Monthly,3.99,16145496,45.79,Rural
+Tamil Nadu,2021-09-01,Monthly,8.41,4446010,57.84,Urban
+Telangana,2021-09-01,Monthly,6.05,8129343,37.91,Rural
+Telangana,2021-09-01,Monthly,8.27,5924191,42.6,Urban
+Tripura,2021-09-01,Monthly,8.03,24612300,48.6,Rural
+Tripura,2021-09-01,Monthly,10.07,3315138,41.48,Urban
+Uttar Pradesh,2021-09-01,Monthly,12.33,4983027,58.73,Rural
+Uttar Pradesh,2021-09-01,Monthly,15.83,27332571,64.36,Urban
+Uttarakhand,2021-09-01,Monthly,4.35,8794087,40.42,Rural
+Uttarakhand,2021-09-01,Monthly,7.29,22587590,53.41,Urban
+West Bengal,2021-09-01,Monthly,8.35,28322543,36.04,Rural
+West Bengal,2021-09-01,Monthly,11.34,32695058,35.42,Urban
+Andaman & Nicobar Island,2021-09-01,Monthly,8.02,10104687,59.47,Rural
+Andaman & Nicobar Island,2021-09-01,Monthly,14.13,1954227,45.27,Urban
+Chandigarh,2021-09-01,Monthly,1.82,34612463,39.91,Rural
+Chandigarh,2021-09-01,Monthly,7.38,11306743,47.67,Urban
+Dadra and Nagar Haveli,2021-09-01,Monthly,8.93,32921068,41.77,Rural
+Dadra and Nagar Haveli,2021-09-01,Monthly,13.15,41865414,61.21,Urban
+Daman & Diu,2021-09-01,Monthly,3.8,16233162,38.83,Rural
+Daman & Diu,2021-09-01,Monthly,5.7,11019577,55.17,Urban
+Delhi,2021-09-01,Monthly,1.51,25522289,58.54,Rural
+Delhi,2021-09-01,Monthly,6.36,8992388,50.63,Urban
+Jammu & Kashmir,2021-09-01,Monthly,14.26,13918652,54.33,Rural
+Jammu & Kashmir,2021-09-01,Monthly,18.26,20952817,59.86,Urban
+Lakshadweep,2021-09-01,Monthly,13.67,24844479,42.21,Rural
+Lakshadweep,2021-09-01,Monthly,18.88,39998987,52.59,Urban
+Puducherry,2021-09-01,Monthly,12.61,31433622,49.3,Rural
+Puducherry,2021-09-01,Monthly,16.54,22687889,54.2,Urban
+Andhra Pradesh,2021-10-01,Monthly,5.6,3306648,57.4,Rural
+Andhra Pradesh,2021-10-01,Monthly,10.27,46560154,38.16,Urban
+Arunachal Pradesh,2021-10-01,Monthly,13.39,17018797,56.35,Rural
+Arunachal Pradesh,2021-10-01,Monthly,16.97,34510772,59.76,Urban
+Assam,2021-10-01,Monthly,10.66,43920509,40.31,Rural
+Assam,2021-10-01,Monthly,15.64,30162052,59.09,Urban
+Bihar,2021-10-01,Monthly,10.02,41079870,43.54,Rural
+Bihar,2021-10-01,Monthly,12.61,9577482,45.06,Urban
+Chhattisgarh,2021-10-01,Monthly,3.75,32671087,51.63,Rural
+Chhattisgarh,2021-10-01,Monthly,8.2,35028250,35.8,Urban
+Goa,2021-10-01,Monthly,3.1,26828467,60.57,Rural
+Goa,2021-10-01,Monthly,6.63,7553855,57.88,Urban
+Gujarat,2021-10-01,Monthly,0.94,7562344,50.93,Rural
+Gujarat,2021-10-01,Monthly,6.12,21661701,50.83,Urban
+Haryana,2021-10-01,Monthly,13.79,44712859,48.42,Rural
+Haryana,2021-10-01,Monthly,17.35,37999515,60.89,Urban
+Himachal Pradesh,2021-10-01,Monthly,8.35,32390940,48.11,Rural
+Himachal Pradesh,2021-10-01,Monthly,12.85,27905373,53.23,Urban
+Jharkhand,2021-10-01,Monthly,8.87,35733850,50.01,Rural
+Jharkhand,2021-10-01,Monthly,16.3,19696614,47.7,Urban
+Karnataka,2021-10-01,Monthly,0.5,29588402,37.0,Rural
+Karnataka,2021-10-01,Monthly,4.83,7630064,42.74,Urban
+Kerala,2021-10-01,Monthly,14.44,22976255,43.74,Rural
+Kerala,2021-10-01,Monthly,18.07,7964587,37.71,Urban
+Madhya Pradesh,2021-10-01,Monthly,11.52,27244114,57.39,Rural
+Madhya Pradesh,2021-10-01,Monthly,16.32,16999346,58.64,Urban
+Maharashtra,2021-10-01,Monthly,4.05,43232028,60.75,Rural
+Maharashtra,2021-10-01,Monthly,8.79,16937214,46.01,Urban
+Manipur,2021-10-01,Monthly,3.73,11897788,51.15,Rural
+Manipur,2021-10-01,Monthly,6.69,6831398,59.97,Urban
+Meghalaya,2021-10-01,Monthly,2.87,18064465,50.29,Rural
+Meghalaya,2021-10-01,Monthly,7.97,22302821,50.7,Urban
+Mizoram,2021-10-01,Monthly,5.35,10095769,36.44,Rural
+Mizoram,2021-10-01,Monthly,9.37,43024187,44.55,Urban
+Nagaland,2021-10-01,Monthly,8.26,15061279,52.15,Rural
+Nagaland,2021-10-01,Monthly,11.29,16644301,53.91,Urban
+Odisha,2021-10-01,Monthly,6.41,9877241,44.28,Rural
+Odisha,2021-10-01,Monthly,11.22,33228402,55.94,Urban
+Punjab,2021-10-01,Monthly,2.41,19623468,48.5,Rural
+Punjab,2021-10-01,Monthly,8.5,28957887,56.83,Urban
+Rajasthan,2021-10-01,Monthly,8.64,16943412,36.59,Rural
+Rajasthan,2021-10-01,Monthly,13.23,43808088,42.8,Urban
+Sikkim,2021-10-01,Monthly,1.22,3503821,60.76,Rural
+Sikkim,2021-10-01,Monthly,6.91,35793101,42.26,Urban
+Tamil Nadu,2021-10-01,Monthly,5.02,49184496,55.84,Rural
+Tamil Nadu,2021-10-01,Monthly,8.35,18382966,62.54,Urban
+Telangana,2021-10-01,Monthly,5.81,45343097,46.46,Rural
+Telangana,2021-10-01,Monthly,9.93,16847008,41.11,Urban
+Tripura,2021-10-01,Monthly,7.57,39177319,43.11,Rural
+Tripura,2021-10-01,Monthly,11.78,29633590,54.16,Urban
+Uttar Pradesh,2021-10-01,Monthly,12.22,47940274,35.46,Rural
+Uttar Pradesh,2021-10-01,Monthly,14.24,6923808,35.68,Urban
+Uttarakhand,2021-10-01,Monthly,3.5,23468573,37.56,Rural
+Uttarakhand,2021-10-01,Monthly,7.68,41662368,58.46,Urban
+West Bengal,2021-10-01,Monthly,7.43,25177452,42.44,Rural
+West Bengal,2021-10-01,Monthly,10.83,26411080,47.59,Urban
+Andaman & Nicobar Island,2021-10-01,Monthly,8.74,11363368,41.95,Rural
+Andaman & Nicobar Island,2021-10-01,Monthly,12.77,41128075,37.59,Urban
+Chandigarh,2021-10-01,Monthly,1.22,16614708,63.16,Rural
+Chandigarh,2021-10-01,Monthly,5.2,28058432,64.34,Urban
+Dadra and Nagar Haveli,2021-10-01,Monthly,9.02,29550592,44.48,Rural
+Dadra and Nagar Haveli,2021-10-01,Monthly,13.12,12243499,51.62,Urban
+Daman & Diu,2021-10-01,Monthly,3.44,39097141,39.6,Rural
+Daman & Diu,2021-10-01,Monthly,7.03,25561413,35.01,Urban
+Delhi,2021-10-01,Monthly,2.03,29707964,62.69,Rural
+Delhi,2021-10-01,Monthly,5.55,39978098,54.55,Urban
+Jammu & Kashmir,2021-10-01,Monthly,14.58,30278276,39.46,Rural
+Jammu & Kashmir,2021-10-01,Monthly,18.69,34147260,63.68,Urban
+Lakshadweep,2021-10-01,Monthly,13.95,11496324,39.88,Rural
+Lakshadweep,2021-10-01,Monthly,18.66,21439883,47.73,Urban
+Puducherry,2021-10-01,Monthly,11.62,27486809,49.63,Rural
+Puducherry,2021-10-01,Monthly,14.89,44578375,48.32,Urban
+Andhra Pradesh,2021-11-01,Monthly,6.49,44623911,64.06,Rural
+Andhra Pradesh,2021-11-01,Monthly,10.8,5973198,35.54,Urban
+Arunachal Pradesh,2021-11-01,Monthly,15.16,44316408,39.57,Rural
+Arunachal Pradesh,2021-11-01,Monthly,18.24,21478555,39.09,Urban
+Assam,2021-11-01,Monthly,10.89,14379659,54.85,Rural
+Assam,2021-11-01,Monthly,15.75,20145619,55.23,Urban
+Bihar,2021-11-01,Monthly,9.54,32910918,45.06,Rural
+Bihar,2021-11-01,Monthly,13.95,15410703,59.09,Urban
+Chhattisgarh,2021-11-01,Monthly,1.78,9332715,64.08,Rural
+Chhattisgarh,2021-11-01,Monthly,5.64,28922268,37.73,Urban
+Goa,2021-11-01,Monthly,2.05,37317481,55.39,Rural
+Goa,2021-11-01,Monthly,8.31,20729934,45.7,Urban
+Gujarat,2021-11-01,Monthly,0.71,34942120,40.12,Rural
+Gujarat,2021-11-01,Monthly,4.82,30180222,63.96,Urban
+Haryana,2021-11-01,Monthly,13.65,47314118,37.38,Rural
+Haryana,2021-11-01,Monthly,17.35,15808323,62.0,Urban
+Himachal Pradesh,2021-11-01,Monthly,7.75,11932559,48.32,Rural
+Himachal Pradesh,2021-11-01,Monthly,12.8,13170205,43.61,Urban
+Jharkhand,2021-11-01,Monthly,11.14,32619220,43.04,Rural
+Jharkhand,2021-11-01,Monthly,14.28,3906868,40.18,Urban
+Karnataka,2021-11-01,Monthly,0.58,19677273,39.76,Rural
+Karnataka,2021-11-01,Monthly,4.85,1784514,61.55,Urban
+Kerala,2021-11-01,Monthly,14.12,7760510,39.14,Rural
+Kerala,2021-11-01,Monthly,17.07,45460833,57.88,Urban
+Madhya Pradesh,2021-11-01,Monthly,14.01,16483602,39.35,Rural
+Madhya Pradesh,2021-11-01,Monthly,16.48,11437221,47.09,Urban
+Maharashtra,2021-11-01,Monthly,3.87,25232266,50.89,Rural
+Maharashtra,2021-11-01,Monthly,8.0,18266184,46.0,Urban
+Manipur,2021-11-01,Monthly,4.57,47251037,39.64,Rural
+Manipur,2021-11-01,Monthly,7.23,15361816,47.24,Urban
+Meghalaya,2021-11-01,Monthly,2.39,11691219,46.09,Rural
+Meghalaya,2021-11-01,Monthly,7.93,6069398,62.33,Urban
+Mizoram,2021-11-01,Monthly,5.92,21515379,60.02,Rural
+Mizoram,2021-11-01,Monthly,8.97,13402783,43.31,Urban
+Nagaland,2021-11-01,Monthly,7.71,11070126,42.2,Rural
+Nagaland,2021-11-01,Monthly,12.61,18063388,36.04,Urban
+Odisha,2021-11-01,Monthly,5.45,38923967,59.01,Rural
+Odisha,2021-11-01,Monthly,10.19,17745865,50.15,Urban
+Punjab,2021-11-01,Monthly,4.54,16643927,47.75,Rural
+Punjab,2021-11-01,Monthly,9.44,43183780,51.4,Urban
+Rajasthan,2021-11-01,Monthly,9.11,40195767,48.2,Rural
+Rajasthan,2021-11-01,Monthly,15.65,45930048,56.56,Urban
+Sikkim,2021-11-01,Monthly,2.16,28953010,63.82,Rural
+Sikkim,2021-11-01,Monthly,6.19,25624205,38.36,Urban
+Tamil Nadu,2021-11-01,Monthly,4.02,28354995,41.11,Rural
+Tamil Nadu,2021-11-01,Monthly,6.62,1855817,61.41,Urban
+Telangana,2021-11-01,Monthly,4.26,19735290,61.96,Rural
+Telangana,2021-11-01,Monthly,8.65,40708914,51.63,Urban
+Tripura,2021-11-01,Monthly,8.5,25081166,54.61,Rural
+Tripura,2021-11-01,Monthly,11.49,43295505,59.32,Urban
+Uttar Pradesh,2021-11-01,Monthly,10.5,14153865,52.82,Rural
+Uttar Pradesh,2021-11-01,Monthly,15.68,34400656,51.01,Urban
+Uttarakhand,2021-11-01,Monthly,3.11,18330576,45.11,Rural
+Uttarakhand,2021-11-01,Monthly,7.87,32615003,47.5,Urban
+West Bengal,2021-11-01,Monthly,6.82,3399009,50.71,Rural
+West Bengal,2021-11-01,Monthly,12.74,39033065,54.75,Urban
+Andaman & Nicobar Island,2021-11-01,Monthly,10.95,42856578,36.89,Rural
+Andaman & Nicobar Island,2021-11-01,Monthly,13.34,32185607,49.14,Urban
+Chandigarh,2021-11-01,Monthly,1.94,2087241,53.83,Rural
+Chandigarh,2021-11-01,Monthly,5.45,14564005,42.12,Urban
+Dadra and Nagar Haveli,2021-11-01,Monthly,9.23,42551450,60.91,Rural
+Dadra and Nagar Haveli,2021-11-01,Monthly,11.83,10377877,37.03,Urban
+Daman & Diu,2021-11-01,Monthly,3.77,36424315,56.52,Rural
+Daman & Diu,2021-11-01,Monthly,7.59,21644399,47.8,Urban
+Delhi,2021-11-01,Monthly,3.16,36861668,62.02,Rural
+Delhi,2021-11-01,Monthly,5.82,48928611,44.4,Urban
+Jammu & Kashmir,2021-11-01,Monthly,13.36,22915933,60.97,Rural
+Jammu & Kashmir,2021-11-01,Monthly,18.55,25362507,53.7,Urban
+Lakshadweep,2021-11-01,Monthly,13.33,5590585,43.52,Rural
+Lakshadweep,2021-11-01,Monthly,18.74,19100236,39.59,Urban
+Puducherry,2021-11-01,Monthly,12.06,38259027,46.58,Rural
+Puducherry,2021-11-01,Monthly,17.14,3006811,48.44,Urban
+Andhra Pradesh,2021-12-01,Monthly,6.34,28073134,52.98,Rural
+Andhra Pradesh,2021-12-01,Monthly,9.7,4889453,47.96,Urban
+Arunachal Pradesh,2021-12-01,Monthly,14.58,21355903,53.52,Rural
+Arunachal Pradesh,2021-12-01,Monthly,18.02,46790115,38.12,Urban
+Assam,2021-12-01,Monthly,10.5,7142453,58.32,Rural
+Assam,2021-12-01,Monthly,15.86,18049883,63.74,Urban
+Bihar,2021-12-01,Monthly,9.3,23475454,41.3,Rural
+Bihar,2021-12-01,Monthly,14.06,33216367,57.1,Urban
+Chhattisgarh,2021-12-01,Monthly,3.55,14776030,61.96,Rural
+Chhattisgarh,2021-12-01,Monthly,7.28,35972569,52.71,Urban
+Goa,2021-12-01,Monthly,3.65,6868590,42.64,Rural
+Goa,2021-12-01,Monthly,6.09,27076730,51.69,Urban
+Gujarat,2021-12-01,Monthly,2.54,6884724,45.17,Rural
+Gujarat,2021-12-01,Monthly,5.97,8251204,41.92,Urban
+Haryana,2021-12-01,Monthly,12.83,11550121,59.36,Rural
+Haryana,2021-12-01,Monthly,18.31,31156915,44.27,Urban
+Himachal Pradesh,2021-12-01,Monthly,10.3,13912007,35.48,Rural
+Himachal Pradesh,2021-12-01,Monthly,15.19,33942697,56.97,Urban
+Jharkhand,2021-12-01,Monthly,11.37,23278404,63.94,Rural
+Jharkhand,2021-12-01,Monthly,14.66,40610527,39.22,Urban
+Karnataka,2021-12-01,Monthly,1.14,33305783,39.11,Rural
+Karnataka,2021-12-01,Monthly,6.91,30077102,49.51,Urban
+Kerala,2021-12-01,Monthly,15.2,36645355,42.75,Rural
+Kerala,2021-12-01,Monthly,18.35,27989158,64.76,Urban
+Madhya Pradesh,2021-12-01,Monthly,13.61,37926453,41.56,Rural
+Madhya Pradesh,2021-12-01,Monthly,17.29,28101096,36.22,Urban
+Maharashtra,2021-12-01,Monthly,4.02,49648783,37.61,Rural
+Maharashtra,2021-12-01,Monthly,7.97,23636109,45.39,Urban
+Manipur,2021-12-01,Monthly,4.84,35606068,57.78,Rural
+Manipur,2021-12-01,Monthly,8.56,7631430,52.31,Urban
+Meghalaya,2021-12-01,Monthly,3.31,37202197,44.04,Rural
+Meghalaya,2021-12-01,Monthly,7.62,43298471,56.09,Urban
+Mizoram,2021-12-01,Monthly,5.32,45758303,44.87,Rural
+Mizoram,2021-12-01,Monthly,8.66,4561669,60.26,Urban
+Nagaland,2021-12-01,Monthly,8.07,8155738,35.25,Rural
+Nagaland,2021-12-01,Monthly,12.7,27049918,55.0,Urban
+Odisha,2021-12-01,Monthly,6.41,7004327,62.61,Rural
+Odisha,2021-12-01,Monthly,10.48,10807664,45.57,Urban
+Punjab,2021-12-01,Monthly,5.75,36930236,61.29,Rural
+Punjab,2021-12-01,Monthly,7.9,15681983,38.79,Urban
+Rajasthan,2021-12-01,Monthly,9.86,34788157,48.17,Rural
+Rajasthan,2021-12-01,Monthly,12.73,43753712,49.11,Urban
+Sikkim,2021-12-01,Monthly,2.35,48875190,47.6,Rural
+Sikkim,2021-12-01,Monthly,7.16,48298477,53.66,Urban
+Tamil Nadu,2021-12-01,Monthly,6.42,8017191,58.52,Rural
+Tamil Nadu,2021-12-01,Monthly,9.36,21871114,55.86,Urban
+Telangana,2021-12-01,Monthly,7.63,37316540,55.76,Rural
+Telangana,2021-12-01,Monthly,8.82,47593954,56.49,Urban
+Tripura,2021-12-01,Monthly,7.42,46340134,62.74,Rural
+Tripura,2021-12-01,Monthly,11.49,14439546,39.61,Urban
+Uttar Pradesh,2021-12-01,Monthly,12.57,49748140,48.29,Rural
+Uttar Pradesh,2021-12-01,Monthly,15.9,13565280,62.42,Urban
+Uttarakhand,2021-12-01,Monthly,2.38,32236471,56.75,Rural
+Uttarakhand,2021-12-01,Monthly,8.58,46599339,47.87,Urban
+West Bengal,2021-12-01,Monthly,7.47,21852189,59.95,Rural
+West Bengal,2021-12-01,Monthly,12.14,22652023,49.82,Urban
+Andaman & Nicobar Island,2021-12-01,Monthly,10.17,26156918,44.75,Rural
+Andaman & Nicobar Island,2021-12-01,Monthly,12.12,9059777,62.38,Urban
+Chandigarh,2021-12-01,Monthly,2.47,2013295,53.8,Rural
+Chandigarh,2021-12-01,Monthly,6.52,16983239,38.35,Urban
+Dadra and Nagar Haveli,2021-12-01,Monthly,9.57,36252022,58.31,Rural
+Dadra and Nagar Haveli,2021-12-01,Monthly,12.86,35960517,41.47,Urban
+Daman & Diu,2021-12-01,Monthly,3.61,26462332,59.88,Rural
+Daman & Diu,2021-12-01,Monthly,6.95,27987760,57.05,Urban
+Delhi,2021-12-01,Monthly,2.52,10770488,39.73,Rural
+Delhi,2021-12-01,Monthly,6.95,3498544,35.18,Urban
+Jammu & Kashmir,2021-12-01,Monthly,15.42,49541499,38.25,Rural
+Jammu & Kashmir,2021-12-01,Monthly,18.77,38244771,56.81,Urban
+Lakshadweep,2021-12-01,Monthly,14.64,30750577,54.31,Rural
+Lakshadweep,2021-12-01,Monthly,18.59,43438695,36.89,Urban
+Puducherry,2021-12-01,Monthly,11.75,25873195,48.87,Rural
+Puducherry,2021-12-01,Monthly,17.72,23206264,60.91,Urban

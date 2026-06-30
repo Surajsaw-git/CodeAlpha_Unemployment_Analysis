@@ -1,0 +1,46 @@
+{
+  "shape": [
+    2592,
+    15
+  ],
+  "n_states": 36,
+  "date_min": "2019-01-01 00:00:00",
+  "date_max": "2021-12-01 00:00:00",
+  "missing": 0,
+  "duplicates": 0,
+  "mean_unemp": 15.096,
+  "max_unemp": 40.33,
+  "min_unemp": 0.5,
+  "descriptive_stats": {
+    "Estimated Unemployment Rate (%)": {
+      "count": 2592.0,
+      "mean": 15.096,
+      "std": 7.671,
+      "min": 0.5,
+      "25%": 9.11,
+      "50%": 14.315,
+      "75%": 19.7525,
+      "max": 40.33
+    },
+    "Estimated Labour Participation Rate (%)": {
+      "count": 2592.0,
+      "mean": 49.6207,
+      "std": 8.5952,
+      "min": 35.01,
+      "25%": 42.27,
+      "50%": 49.63,
+      "75%": 57.0425,
+      "max": 64.99
+    },
+    "Estimated Employed": {
+      "count": 2592.0,
+      "mean": 25682399.4576,
+      "std": 13960788.9106,
+      "min": 1006464.0,
+      "25%": 13587854.25,
+      "50%": 25910931.5,
+      "75%": 37660298.0,
+      "max": 49984542.0
+    }
+  }
+}

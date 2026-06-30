@@ -1,0 +1,16 @@
+Column,Missing_Count,Missing_Pct,Dtype
+Region,0,0.0,str
+Date,0,0.0,datetime64[us]
+Frequency,0,0.0,str
+Estimated Unemployment Rate (%),0,0.0,float64
+Estimated Employed,0,0.0,int64
+Estimated Labour Participation Rate (%),0,0.0,float64
+Area,0,0.0,str
+Year,0,0.0,int32
+Month,0,0.0,int32
+Month_Name,0,0.0,str
+Quarter_Num,0,0.0,int32
+Quarter,0,0.0,str
+Date_Ordinal,0,0.0,int64
+Covid_Period,0,0.0,str
+Is_Covid,0,0.0,bool

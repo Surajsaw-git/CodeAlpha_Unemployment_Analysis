@@ -1,0 +1,46 @@
+{
+  "covid_analysis": {
+    "period_statistics": {
+      "Before COVID": {
+        "mean": 10.612,
+        "std": 4.8242,
+        "min": 0.5,
+        "max": 22.61,
+        "median": 10.325,
+        "count": 1008
+      },
+      "During COVID": {
+        "mean": 17.9494,
+        "std": 7.782,
+        "min": 0.5,
+        "max": 40.33,
+        "median": 17.675,
+        "count": 1584
+      }
+    },
+    "covid_delta_pp": 7.3374,
+    "covid_increase_pct": 69.14,
+    "worst_covid_month": "May 2020",
+    "recovery_trend": "Insufficient post-COVID data"
+  },
+  "monthly_avg": {
+    "1": 12.1406,
+    "2": 12.8745,
+    "3": 18.3009,
+    "4": 18.2324,
+    "5": 19.37,
+    "6": 18.3349,
+    "7": 17.885,
+    "8": 17.2654,
+    "9": 13.8049,
+    "10": 10.5912,
+    "11": 10.9207,
+    "12": 11.4314
+  },
+  "yearly_avg": {
+    "2019": 10.5549,
+    "2020": 19.903,
+    "2021": 14.83
+  },
+  "generated_at": "2026-06-30T12:30:39.410464"
+}
